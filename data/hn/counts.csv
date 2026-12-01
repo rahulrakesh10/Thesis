@@ -1,0 +1,49 @@
+event,window,start,end_exclusive,type,term,api_hits
+AlphaGo,before,2015-12-09,2016-03-09,story,AI,512
+AlphaGo,before,2015-12-09,2016-03-09,story,artificial intelligence,218
+AlphaGo,before,2015-12-09,2016-03-09,comment,AI,2471
+AlphaGo,before,2015-12-09,2016-03-09,comment,artificial intelligence,152
+AlphaGo,immediate,2016-03-09,2016-06-09,story,AI,743
+AlphaGo,immediate,2016-03-09,2016-06-09,story,artificial intelligence,254
+AlphaGo,immediate,2016-03-09,2016-06-09,story,AlphaGo,132
+AlphaGo,immediate,2016-03-09,2016-06-09,comment,AI,3280
+AlphaGo,immediate,2016-03-09,2016-06-09,comment,artificial intelligence,166
+AlphaGo,immediate,2016-03-09,2016-06-09,comment,AlphaGo,1028
+AlphaGo,long,2017-03-09,2017-06-09,story,AI,1165
+AlphaGo,long,2017-03-09,2017-06-09,story,artificial intelligence,271
+AlphaGo,long,2017-03-09,2017-06-09,story,AlphaGo,59
+AlphaGo,long,2017-03-09,2017-06-09,comment,AI,3596
+AlphaGo,long,2017-03-09,2017-06-09,comment,artificial intelligence,239
+AlphaGo,long,2017-03-09,2017-06-09,comment,AlphaGo,302
+ChatGPT,before,2022-08-30,2022-11-30,story,AI,2349
+ChatGPT,before,2022-08-30,2022-11-30,story,artificial intelligence,127
+ChatGPT,before,2022-08-30,2022-11-30,comment,AI,10359
+ChatGPT,before,2022-08-30,2022-11-30,comment,artificial intelligence,290
+ChatGPT,immediate,2022-11-30,2023-03-01,story,AI,4257
+ChatGPT,immediate,2022-11-30,2023-03-01,story,artificial intelligence,271
+ChatGPT,immediate,2022-11-30,2023-03-01,story,ChatGPT,2631
+ChatGPT,immediate,2022-11-30,2023-03-01,comment,AI,21901
+ChatGPT,immediate,2022-11-30,2023-03-01,comment,artificial intelligence,501
+ChatGPT,immediate,2022-11-30,2023-03-01,comment,ChatGPT,15024
+ChatGPT,long,2023-11-30,2024-03-01,story,AI,6394
+ChatGPT,long,2023-11-30,2024-03-01,story,artificial intelligence,302
+ChatGPT,long,2023-11-30,2024-03-01,story,ChatGPT,876
+ChatGPT,long,2023-11-30,2024-03-01,comment,AI,24848
+ChatGPT,long,2023-11-30,2024-03-01,comment,artificial intelligence,441
+ChatGPT,long,2023-11-30,2024-03-01,comment,ChatGPT,5904
+DeepSeek,before,2024-10-20,2025-01-20,story,AI,7242
+DeepSeek,before,2024-10-20,2025-01-20,story,artificial intelligence,252
+DeepSeek,before,2024-10-20,2025-01-20,comment,AI,23485
+DeepSeek,before,2024-10-20,2025-01-20,comment,artificial intelligence,325
+DeepSeek,immediate,2025-01-20,2025-04-20,story,AI,9288
+DeepSeek,immediate,2025-01-20,2025-04-20,story,artificial intelligence,287
+DeepSeek,immediate,2025-01-20,2025-04-20,story,DeepSeek,1072
+DeepSeek,immediate,2025-01-20,2025-04-20,comment,AI,206187
+DeepSeek,immediate,2025-01-20,2025-04-20,comment,artificial intelligence,461
+DeepSeek,immediate,2025-01-20,2025-04-20,comment,DeepSeek,4215
+DeepSeek,long,2026-01-20,2026-04-20,story,AI,20232
+DeepSeek,long,2026-01-20,2026-04-20,story,artificial intelligence,267
+DeepSeek,long,2026-01-20,2026-04-20,story,DeepSeek,148
+DeepSeek,long,2026-01-20,2026-04-20,comment,AI,517130
+DeepSeek,long,2026-01-20,2026-04-20,comment,artificial intelligence,408
+DeepSeek,long,2026-01-20,2026-04-20,comment,DeepSeek,656

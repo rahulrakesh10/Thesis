@@ -1,0 +1,10 @@
+event,window,items,stories,comments,distinct_authors,days,items_per_day,items_per_author,items_vs_before,distinct_authors_vs_before
+AlphaGo,before,2959,544,2415,1739,91,32.5,1.7,1.0,1.0
+AlphaGo,immediate,4788,813,3975,2638,92,52.0,1.82,1.62,1.52
+AlphaGo,long,4729,1099,3630,2829,92,51.4,1.67,1.6,1.63
+ChatGPT,before,11179,1813,9366,5876,92,121.5,1.9,1.0,1.0
+ChatGPT,immediate,38483,5500,32983,13631,91,422.9,2.82,3.44,2.32
+ChatGPT,long,33412,5930,27482,12960,92,363.2,2.58,2.99,2.21
+DeepSeek,before,27681,6048,21633,11835,92,300.9,2.34,1.0,1.0
+DeepSeek,immediate,43050,8413,34637,16141,90,478.3,2.67,1.56,1.36
+DeepSeek,long,82456,17102,65354,28345,90,916.2,2.91,2.98,2.4
