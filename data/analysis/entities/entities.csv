@@ -1,0 +1,3807 @@
+source,event,window,label,entity,docs,per_1k_docs,rank_in_label
+hn,AlphaGo,before,ORG,AI,458,154.78,1
+hn,AlphaGo,before,ORG,Google,170,57.45,2
+hn,AlphaGo,before,ORG,ML,49,16.56,3
+hn,AlphaGo,before,ORG,AGI,48,16.22,4
+hn,AlphaGo,before,ORG,IBM,31,10.48,5
+hn,AlphaGo,before,ORG,Apple,27,9.12,6
+hn,AlphaGo,before,ORG,NLP,24,8.11,7
+hn,AlphaGo,before,ORG,AlphaGo,19,6.42,8
+hn,AlphaGo,before,ORG,Stanford,17,5.75,9
+hn,AlphaGo,before,ORG,Artificial Intelligence,17,5.75,10
+hn,AlphaGo,before,ORG,Android,17,5.75,11
+hn,AlphaGo,before,ORG,Microsoft,16,5.41,12
+hn,AlphaGo,before,ORG,MIT,16,5.41,13
+hn,AlphaGo,before,ORG,Amazon,16,5.41,14
+hn,AlphaGo,before,ORG,Turing,15,5.07,15
+hn,AlphaGo,before,ORG,CS,14,4.73,16
+hn,AlphaGo,before,ORG,UI,13,4.39,17
+hn,AlphaGo,before,ORG,IoT,13,4.39,18
+hn,AlphaGo,before,ORG,API,13,4.39,19
+hn,AlphaGo,before,ORG,CPU,12,4.06,20
+hn,AlphaGo,before,ORG,AI/ML,11,3.72,21
+hn,AlphaGo,before,ORG,Wikipedia,10,3.38,22
+hn,AlphaGo,before,ORG,Bostrom,10,3.38,23
+hn,AlphaGo,before,ORG,JavaScript,9,3.04,24
+hn,AlphaGo,before,ORG,Google AI,9,3.04,25
+hn,AlphaGo,before,ORG,Searle,8,2.7,26
+hn,AlphaGo,before,ORG,OpenAI,8,2.7,27
+hn,AlphaGo,before,ORG,Cortana,8,2.7,28
+hn,AlphaGo,before,ORG,Toyota,7,2.37,29
+hn,AlphaGo,before,ORG,RAM,7,2.37,30
+hn,AlphaGo,before,ORG,CSS,7,2.37,31
+hn,AlphaGo,before,ORG,AWS,7,2.37,32
+hn,AlphaGo,before,ORG,Tesla,6,2.03,33
+hn,AlphaGo,before,ORG,PHP,6,2.03,34
+hn,AlphaGo,before,ORG,Ng,6,2.03,35
+hn,AlphaGo,before,ORG,MCTS,6,2.03,36
+hn,AlphaGo,before,ORG,HGI,6,2.03,37
+hn,AlphaGo,before,ORG,Chess,6,2.03,38
+hn,AlphaGo,before,ORG,CTO,6,2.03,39
+hn,AlphaGo,before,ORG,Atari,6,2.03,40
+hn,AlphaGo,before,GPE,AI,1886,637.38,1
+hn,AlphaGo,before,GPE,US,40,13.52,2
+hn,AlphaGo,before,GPE,OpenAI,12,4.06,3
+hn,AlphaGo,before,GPE,San Francisco,9,3.04,4
+hn,AlphaGo,before,GPE,India,9,3.04,5
+hn,AlphaGo,before,GPE,UK,8,2.7,6
+hn,AlphaGo,before,GPE,U.S,8,2.7,7
+hn,AlphaGo,before,GPE,Skynet,8,2.7,8
+hn,AlphaGo,before,GPE,China,8,2.7,9
+hn,AlphaGo,before,GPE,Siri,7,2.37,10
+hn,AlphaGo,before,GPE,NRA,7,2.37,11
+hn,AlphaGo,before,GPE,Canada,7,2.37,12
+hn,AlphaGo,before,GPE,VR,6,2.03,13
+hn,AlphaGo,before,GPE,Strong,6,2.03,14
+hn,AlphaGo,before,GPE,ML,5,1.69,15
+hn,AlphaGo,before,GPE,Japan,5,1.69,16
+hn,AlphaGo,before,GPE,California,5,1.69,17
+hn,AlphaGo,before,GPE,Bostrom,5,1.69,18
+hn,AlphaGo,before,GPE,USA,4,1.35,19
+hn,AlphaGo,before,GPE,Small Steps,4,1.35,20
+hn,AlphaGo,before,GPE,Russia,4,1.35,21
+hn,AlphaGo,before,GPE,Flask,4,1.35,22
+hn,AlphaGo,before,GPE,Vancouver,3,1.01,23
+hn,AlphaGo,before,GPE,VA,3,1.01,24
+hn,AlphaGo,before,GPE,United States,3,1.01,25
+hn,AlphaGo,before,GPE,React,3,1.01,26
+hn,AlphaGo,before,GPE,PostgreSQL,3,1.01,27
+hn,AlphaGo,before,GPE,Palo Alto,3,1.01,28
+hn,AlphaGo,before,GPE,Pakistan,3,1.01,29
+hn,AlphaGo,before,GPE,Node,3,1.01,30
+hn,AlphaGo,before,GPE,Newton,3,1.01,31
+hn,AlphaGo,before,GPE,Michigan,3,1.01,32
+hn,AlphaGo,before,GPE,MA,3,1.01,33
+hn,AlphaGo,before,GPE,LA,3,1.01,34
+hn,AlphaGo,before,GPE,Hollywood,3,1.01,35
+hn,AlphaGo,before,GPE,Giovanni,3,1.01,36
+hn,AlphaGo,before,GPE,nanotech,2,0.68,37
+hn,AlphaGo,before,GPE,Xperia,2,0.68,38
+hn,AlphaGo,before,GPE,Watson,2,0.68,39
+hn,AlphaGo,before,GPE,Us,2,0.68,40
+hn,AlphaGo,before,WORK_OF_ART,AI,50,16.9,1
+hn,AlphaGo,before,WORK_OF_ART,VR,11,3.72,2
+hn,AlphaGo,before,WORK_OF_ART,PhD,10,3.38,3
+hn,AlphaGo,before,WORK_OF_ART,Terminator,5,1.69,4
+hn,AlphaGo,before,WORK_OF_ART,Machine Learning,2,0.68,5
+hn,AlphaGo,before,WORK_OF_ART,Grid,2,0.68,6
+hn,AlphaGo,before,WORK_OF_ART,Deep Blue,2,0.68,7
+hn,AlphaGo,before,WORK_OF_ART,Chess or Go,2,0.68,8
+hn,AlphaGo,before,WORK_OF_ART,a Startup Hub,1,0.34,9
+hn,AlphaGo,before,WORK_OF_ART,World Peace,1,0.34,10
+hn,AlphaGo,before,WORK_OF_ART,Winner Take All,1,0.34,11
+hn,AlphaGo,before,WORK_OF_ART,VP of Engineering,1,0.34,12
+hn,AlphaGo,before,WORK_OF_ART,VI,1,0.34,13
+hn,AlphaGo,before,WORK_OF_ART,Trojan Wars of Machine Learning,1,0.34,14
+hn,AlphaGo,before,WORK_OF_ART,Tree Huggers: Use,1,0.34,15
+hn,AlphaGo,before,WORK_OF_ART,Trans Fat,1,0.34,16
+hn,AlphaGo,before,WORK_OF_ART,ToyTalk,1,0.34,17
+hn,AlphaGo,before,WORK_OF_ART,Theorem Proving in Large Formal Mathematics,1,0.34,18
+hn,AlphaGo,before,WORK_OF_ART,Synthetic Thought,1,0.34,19
+hn,AlphaGo,before,WORK_OF_ART,Superintelligence: Paths,1,0.34,20
+hn,AlphaGo,before,WORK_OF_ART,Superhuman AI,1,0.34,21
+hn,AlphaGo,before,WORK_OF_ART,Supercollider,1,0.34,22
+hn,AlphaGo,before,WORK_OF_ART,Summer Challenge,1,0.34,23
+hn,AlphaGo,before,WORK_OF_ART,Strong AI,1,0.34,24
+hn,AlphaGo,before,WORK_OF_ART,Stoic Guru,1,0.34,25
+hn,AlphaGo,before,WORK_OF_ART,Startup,1,0.34,26
+hn,AlphaGo,before,WORK_OF_ART,Star Trek,1,0.34,27
+hn,AlphaGo,before,WORK_OF_ART,Society of Mind,1,0.34,28
+hn,AlphaGo,before,WORK_OF_ART,Silently and Very Fast,1,0.34,29
+hn,AlphaGo,before,WORK_OF_ART,Search,1,0.34,30
+hn,AlphaGo,before,WORK_OF_ART,Science,1,0.34,31
+hn,AlphaGo,before,WORK_OF_ART,Scheme and C,1,0.34,32
+hn,AlphaGo,before,WORK_OF_ART,Scarred by War,1,0.34,33
+hn,AlphaGo,before,WORK_OF_ART,Résumé/CV,1,0.34,34
+hn,AlphaGo,before,WORK_OF_ART,Roots of Lisp,1,0.34,35
+hn,AlphaGo,before,WORK_OF_ART,Realtime,1,0.34,36
+hn,AlphaGo,before,WORK_OF_ART,Rails,1,0.34,37
+hn,AlphaGo,before,WORK_OF_ART,Programming Game AI,1,0.34,38
+hn,AlphaGo,before,WORK_OF_ART,Probabilistic Inference,1,0.34,39
+hn,AlphaGo,before,WORK_OF_ART,Power of Math,1,0.34,40
+hn,AlphaGo,before,PERSON,Watson,29,9.8,1
+hn,AlphaGo,before,PERSON,Marvin Minsky,21,7.1,2
+hn,AlphaGo,before,PERSON,Bostrom,20,6.76,3
+hn,AlphaGo,before,PERSON,Elon Musk,16,5.41,4
+hn,AlphaGo,before,PERSON,Yudkowsky,14,4.73,5
+hn,AlphaGo,before,PERSON,Twitter,13,4.39,6
+hn,AlphaGo,before,PERSON,OpenAI,12,4.06,7
+hn,AlphaGo,before,PERSON,Machine Learning,12,4.06,8
+hn,AlphaGo,before,PERSON,Andrew Ng,11,3.72,9
+hn,AlphaGo,before,PERSON,Minsky,10,3.38,10
+hn,AlphaGo,before,PERSON,Mark Zuckerberg,10,3.38,11
+hn,AlphaGo,before,PERSON,Java,10,3.38,12
+hn,AlphaGo,before,PERSON,Zuckerberg,9,3.04,13
+hn,AlphaGo,before,PERSON,Nick Bostrom,9,3.04,14
+hn,AlphaGo,before,PERSON,Artificial Intelligence,9,3.04,15
+hn,AlphaGo,before,PERSON,Jarvis,8,2.7,16
+hn,AlphaGo,before,PERSON,Email,8,2.7,17
+hn,AlphaGo,before,PERSON,Stephen Hawking,7,2.37,18
+hn,AlphaGo,before,PERSON,Moore,7,2.37,19
+hn,AlphaGo,before,PERSON,Kasparov,7,2.37,20
+hn,AlphaGo,before,PERSON,Django,7,2.37,21
+hn,AlphaGo,before,PERSON,devs,6,2.03,22
+hn,AlphaGo,before,PERSON,Skyrim,6,2.03,23
+hn,AlphaGo,before,PERSON,Sam Altman,6,2.03,24
+hn,AlphaGo,before,PERSON,Ray Kurzweil,6,2.03,25
+hn,AlphaGo,before,PERSON,DeepMind AI,6,2.03,26
+hn,AlphaGo,before,PERSON,Deep Blue,6,2.03,27
+hn,AlphaGo,before,PERSON,Zuck,5,1.69,28
+hn,AlphaGo,before,PERSON,Stuart Russell,5,1.69,29
+hn,AlphaGo,before,PERSON,Einstein,5,1.69,30
+hn,AlphaGo,before,PERSON,Deep Learning,5,1.69,31
+hn,AlphaGo,before,PERSON,Bing,5,1.69,32
+hn,AlphaGo,before,PERSON,Andy Rubin,5,1.69,33
+hn,AlphaGo,before,PERSON,Yann LeCun,4,1.35,34
+hn,AlphaGo,before,PERSON,Siri,4,1.35,35
+hn,AlphaGo,before,PERSON,Scala,4,1.35,36
+hn,AlphaGo,before,PERSON,Roko,4,1.35,37
+hn,AlphaGo,before,PERSON,Pedro Domingos,4,1.35,38
+hn,AlphaGo,before,PERSON,John Searle,4,1.35,39
+hn,AlphaGo,before,PERSON,Jaron Lanier,4,1.35,40
+hn,AlphaGo,before,NORP,Chinese,18,6.08,1
+hn,AlphaGo,before,NORP,Bayesian,9,3.04,2
+hn,AlphaGo,before,NORP,Prolog,6,2.03,3
+hn,AlphaGo,before,NORP,American,6,2.03,4
+hn,AlphaGo,before,NORP,European,5,1.69,5
+hn,AlphaGo,before,NORP,chinese,4,1.35,6
+hn,AlphaGo,before,NORP,Tesla,4,1.35,7
+hn,AlphaGo,before,NORP,Japanese,4,1.35,8
+hn,AlphaGo,before,NORP,British,4,1.35,9
+hn,AlphaGo,before,NORP,Americans,4,1.35,10
+hn,AlphaGo,before,NORP,Tcl,3,1.01,11
+hn,AlphaGo,before,NORP,Russian,3,1.01,12
+hn,AlphaGo,before,NORP,Canadian,3,1.01,13
+hn,AlphaGo,before,NORP,Asian,3,1.01,14
+hn,AlphaGo,before,NORP,singularitarian,2,0.68,15
+hn,AlphaGo,before,NORP,non-zero,2,0.68,16
+hn,AlphaGo,before,NORP,Stockfish,2,0.68,17
+hn,AlphaGo,before,NORP,Spanish,2,0.68,18
+hn,AlphaGo,before,NORP,Russians,2,0.68,19
+hn,AlphaGo,before,NORP,Roman,2,0.68,20
+hn,AlphaGo,before,NORP,Promethean,2,0.68,21
+hn,AlphaGo,before,NORP,Pedestrians,2,0.68,22
+hn,AlphaGo,before,NORP,Pascalian,2,0.68,23
+hn,AlphaGo,before,NORP,Nostradamus,2,0.68,24
+hn,AlphaGo,before,NORP,Martian,2,0.68,25
+hn,AlphaGo,before,NORP,Humans,2,0.68,26
+hn,AlphaGo,before,NORP,Europeans,2,0.68,27
+hn,AlphaGo,before,NORP,small(hoverboards,1,0.34,28
+hn,AlphaGo,before,NORP,singularitarians,1,0.34,29
+hn,AlphaGo,before,NORP,republican,1,0.34,30
+hn,AlphaGo,before,NORP,non-von-neumann,1,0.34,31
+hn,AlphaGo,before,NORP,non-Kantian,1,0.34,32
+hn,AlphaGo,before,NORP,martian,1,0.34,33
+hn,AlphaGo,before,NORP,legalese,1,0.34,34
+hn,AlphaGo,before,NORP,iTunes,1,0.34,35
+hn,AlphaGo,before,NORP,european,1,0.34,36
+hn,AlphaGo,before,NORP,english,1,0.34,37
+hn,AlphaGo,before,NORP,democratic,1,0.34,38
+hn,AlphaGo,before,NORP,creepy,1,0.34,39
+hn,AlphaGo,before,NORP,american,1,0.34,40
+hn,AlphaGo,before,LOC,Earth,19,6.42,1
+hn,AlphaGo,before,LOC,Mars,15,5.07,2
+hn,AlphaGo,before,LOC,Europe,8,2.7,3
+hn,AlphaGo,before,LOC,NYC,7,2.37,4
+hn,AlphaGo,before,LOC,Silicon Valley,3,1.01,5
+hn,AlphaGo,before,LOC,North America,3,1.01,6
+hn,AlphaGo,before,LOC,middle east,2,0.68,7
+hn,AlphaGo,before,LOC,West,2,0.68,8
+hn,AlphaGo,before,LOC,Jupiter,2,0.68,9
+hn,AlphaGo,before,LOC,Echo,2,0.68,10
+hn,AlphaGo,before,LOC,Asia,2,0.68,11
+hn,AlphaGo,before,LOC,Africa,2,0.68,12
+hn,AlphaGo,before,LOC,nova,1,0.34,13
+hn,AlphaGo,before,LOC,Windows 10,1,0.34,14
+hn,AlphaGo,before,LOC,Windows,1,0.34,15
+hn,AlphaGo,before,LOC,WebRTC,1,0.34,16
+hn,AlphaGo,before,LOC,Valley,1,0.34,17
+hn,AlphaGo,before,LOC,Swift,1,0.34,18
+hn,AlphaGo,before,LOC,Southern California,1,0.34,19
+hn,AlphaGo,before,LOC,South America,1,0.34,20
+hn,AlphaGo,before,LOC,SVM,1,0.34,21
+hn,AlphaGo,before,LOC,Paperman,1,0.34,22
+hn,AlphaGo,before,LOC,North,1,0.34,23
+hn,AlphaGo,before,LOC,Middle East,1,0.34,24
+hn,AlphaGo,before,LOC,Maker Faire,1,0.34,25
+hn,AlphaGo,before,LOC,MIDAS,1,0.34,26
+hn,AlphaGo,before,LOC,Lost Decade,1,0.34,27
+hn,AlphaGo,before,LOC,Han Solo,1,0.34,28
+hn,AlphaGo,before,LOC,Halo,1,0.34,29
+hn,AlphaGo,before,LOC,Google Maps,1,0.34,30
+hn,AlphaGo,before,LOC,Google Docs,1,0.34,31
+hn,AlphaGo,before,LOC,Funding LEO Pharma,1,0.34,32
+hn,AlphaGo,before,LOC,Friendly AI,1,0.34,33
+hn,AlphaGo,before,LOC,Farm Town,1,0.34,34
+hn,AlphaGo,before,LOC,East Coast,1,0.34,35
+hn,AlphaGo,before,LOC,Earth Two,1,0.34,36
+hn,AlphaGo,before,LOC,Earth One,1,0.34,37
+hn,AlphaGo,before,LOC,Brian.fm,1,0.34,38
+hn,AlphaGo,before,LOC,Amazon Echo,1,0.34,39
+hn,AlphaGo,before,LOC,663th,1,0.34,40
+hn,AlphaGo,before,EVENT,AI Revolution: The Road to Superintelligence,2,0.68,1
+hn,AlphaGo,before,EVENT,"this ""Bayesian revolution",1,0.34,2
+hn,AlphaGo,before,EVENT,Year of AI Made Real,1,0.34,3
+hn,AlphaGo,before,EVENT,Year of AI,1,0.34,4
+hn,AlphaGo,before,EVENT,Wimbledon,1,0.34,5
+hn,AlphaGo,before,EVENT,WWII,1,0.34,6
+hn,AlphaGo,before,EVENT,WW 3,1,0.34,7
+hn,AlphaGo,before,EVENT,Villager Seconds,1,0.34,8
+hn,AlphaGo,before,EVENT,US Tech Company Compensation Threaten Canada,1,0.34,9
+hn,AlphaGo,before,EVENT,Summer Challenge,1,0.34,10
+hn,AlphaGo,before,EVENT,Second Industrial Revolution,1,0.34,11
+hn,AlphaGo,before,EVENT,Open Goals,1,0.34,12
+hn,AlphaGo,before,EVENT,Node.js Open,1,0.34,13
+hn,AlphaGo,before,EVENT,New Years,1,0.34,14
+hn,AlphaGo,before,EVENT,New World,1,0.34,15
+hn,AlphaGo,before,EVENT,JS/HTML/CSS - Able,1,0.34,16
+hn,AlphaGo,before,EVENT,Gear VR IE,1,0.34,17
+hn,AlphaGo,before,EVENT,Foresight 2010,1,0.34,18
+hn,AlphaGo,before,EVENT,Cup,1,0.34,19
+hn,AlphaGo,before,EVENT,Culture Series,1,0.34,20
+hn,AlphaGo,before,EVENT,AI/IoT revolution,1,0.34,21
+hn,AlphaGo,before,EVENT,"""Peak of Inflated Expectations",1,0.34,22
+hn,AlphaGo,before,EVENT,"""Chinese Room",1,0.34,23
+hn,AlphaGo,before,PRODUCT,Excel,6,2.03,1
+hn,AlphaGo,before,PRODUCT,CA,6,2.03,2
+hn,AlphaGo,before,PRODUCT,VC,5,1.69,3
+hn,AlphaGo,before,PRODUCT,Skyrim,5,1.69,4
+hn,AlphaGo,before,PRODUCT,YouTube,4,1.35,5
+hn,AlphaGo,before,PRODUCT,DeepMind,3,1.01,6
+hn,AlphaGo,before,PRODUCT,WikiData,2,0.68,7
+hn,AlphaGo,before,PRODUCT,Swift,2,0.68,8
+hn,AlphaGo,before,PRODUCT,Linux,2,0.68,9
+hn,AlphaGo,before,PRODUCT,Google Cloud,2,0.68,10
+hn,AlphaGo,before,PRODUCT,Google Car,2,0.68,11
+hn,AlphaGo,before,PRODUCT,Deep Blue 4 to 2,2,0.68,12
+hn,AlphaGo,before,PRODUCT,Deep,2,0.68,13
+hn,AlphaGo,before,PRODUCT,Classic,2,0.68,14
+hn,AlphaGo,before,PRODUCT,CA + San Francisco,2,0.68,15
+hn,AlphaGo,before,PRODUCT,AGI,2,0.68,16
+hn,AlphaGo,before,PRODUCT,401k,2,0.68,17
+hn,AlphaGo,before,PRODUCT,100x,2,0.68,18
+hn,AlphaGo,before,PRODUCT,while(player,1,0.34,19
+hn,AlphaGo,before,PRODUCT,integer,1,0.34,20
+hn,AlphaGo,before,PRODUCT,iPads,1,0.34,21
+hn,AlphaGo,before,PRODUCT,google,1,0.34,22
+hn,AlphaGo,before,PRODUCT,discovery,1,0.34,23
+hn,AlphaGo,before,PRODUCT,business+market+life+AI,1,0.34,24
+hn,AlphaGo,before,PRODUCT,ZigBee,1,0.34,25
+hn,AlphaGo,before,PRODUCT,Windows 19,1,0.34,26
+hn,AlphaGo,before,PRODUCT,VR,1,0.34,27
+hn,AlphaGo,before,PRODUCT,Twitter,1,0.34,28
+hn,AlphaGo,before,PRODUCT,Stats 101,1,0.34,29
+hn,AlphaGo,before,PRODUCT,StankDawg,1,0.34,30
+hn,AlphaGo,before,PRODUCT,Rule 110,1,0.34,31
+hn,AlphaGo,before,PRODUCT,Photoshop,1,0.34,32
+hn,AlphaGo,before,PRODUCT,OpenLook,1,0.34,33
+hn,AlphaGo,before,PRODUCT,Oculus Rift,1,0.34,34
+hn,AlphaGo,before,PRODUCT,O-1,1,0.34,35
+hn,AlphaGo,before,PRODUCT,Norvig,1,0.34,36
+hn,AlphaGo,before,PRODUCT,NewsFeed,1,0.34,37
+hn,AlphaGo,before,PRODUCT,NCube Hypercube,1,0.34,38
+hn,AlphaGo,before,PRODUCT,Moore,1,0.34,39
+hn,AlphaGo,before,PRODUCT,M-79,1,0.34,40
+hn,AlphaGo,before,LAW,section 1.1,1,0.34,1
+hn,AlphaGo,before,LAW,chapter six,1,0.34,2
+hn,AlphaGo,before,LAW,chapter 2,1,0.34,3
+hn,AlphaGo,before,LAW,Startup,1,0.34,4
+hn,AlphaGo,before,LAW,Rift DK2,1,0.34,5
+hn,AlphaGo,before,LAW,News App,1,0.34,6
+hn,AlphaGo,before,LAW,Episode 1,1,0.34,7
+hn,AlphaGo,before,LAW,Constitutional,1,0.34,8
+hn,AlphaGo,before,LAW,Apple II,1,0.34,9
+hn,AlphaGo,before,LAW,"""Wise Old Man",1,0.34,10
+hn,AlphaGo,before,LAW,"""Ok Google",1,0.34,11
+hn,AlphaGo,before,LAW,"""Laws of Thought",1,0.34,12
+hn,AlphaGo,immediate,ORG,AlphaGo,969,202.42,1
+hn,AlphaGo,immediate,ORG,AI,539,112.6,2
+hn,AlphaGo,immediate,ORG,Google,272,56.82,3
+hn,AlphaGo,immediate,ORG,Microsoft,85,17.76,4
+hn,AlphaGo,immediate,ORG,ML,59,12.33,5
+hn,AlphaGo,immediate,ORG,AGI,58,12.12,6
+hn,AlphaGo,immediate,ORG,Apple,56,11.7,7
+hn,AlphaGo,immediate,ORG,IBM,54,11.28,8
+hn,AlphaGo,immediate,ORG,NLP,40,8.36,9
+hn,AlphaGo,immediate,ORG,MCTS,39,8.15,10
+hn,AlphaGo,immediate,ORG,Alphago,32,6.68,11
+hn,AlphaGo,immediate,ORG,CS,29,6.06,12
+hn,AlphaGo,immediate,ORG,Chess,27,5.64,13
+hn,AlphaGo,immediate,ORG,API,27,5.64,14
+hn,AlphaGo,immediate,ORG,GPU,25,5.22,15
+hn,AlphaGo,immediate,ORG,Amazon,25,5.22,16
+hn,AlphaGo,immediate,ORG,Artificial Intelligence,24,5.01,17
+hn,AlphaGo,immediate,ORG,CPU,22,4.6,18
+hn,AlphaGo,immediate,ORG,AI/ML,22,4.6,19
+hn,AlphaGo,immediate,ORG,Turing,21,4.39,20
+hn,AlphaGo,immediate,ORG,MIT,21,4.39,21
+hn,AlphaGo,immediate,ORG,Android,17,3.55,22
+hn,AlphaGo,immediate,ORG,UI,16,3.34,23
+hn,AlphaGo,immediate,ORG,ML/AI,16,3.34,24
+hn,AlphaGo,immediate,ORG,Atari,16,3.34,25
+hn,AlphaGo,immediate,ORG,APM,16,3.34,26
+hn,AlphaGo,immediate,ORG,Boston Dynamics,15,3.13,27
+hn,AlphaGo,immediate,ORG,Tay,13,2.72,28
+hn,AlphaGo,immediate,ORG,StarCraft,13,2.72,29
+hn,AlphaGo,immediate,ORG,IMHO,13,2.72,30
+hn,AlphaGo,immediate,ORG,Alexa,13,2.72,31
+hn,AlphaGo,immediate,ORG,Starcraft,12,2.51,32
+hn,AlphaGo,immediate,ORG,Stanford,12,2.51,33
+hn,AlphaGo,immediate,ORG,Software,12,2.51,34
+hn,AlphaGo,immediate,ORG,DARPA,12,2.51,35
+hn,AlphaGo,immediate,ORG,Tesla,11,2.3,36
+hn,AlphaGo,immediate,ORG,IoT,11,2.3,37
+hn,AlphaGo,immediate,ORG,Wikipedia,10,2.09,38
+hn,AlphaGo,immediate,ORG,Google AI,10,2.09,39
+hn,AlphaGo,immediate,ORG,CRUD,10,2.09,40
+hn,AlphaGo,immediate,PERSON,Lee Sedol,207,43.24,1
+hn,AlphaGo,immediate,PERSON,Lee,61,12.74,2
+hn,AlphaGo,immediate,PERSON,Sedol,49,10.24,3
+hn,AlphaGo,immediate,PERSON,Watson,38,7.94,4
+hn,AlphaGo,immediate,PERSON,DeepMind,32,6.68,5
+hn,AlphaGo,immediate,PERSON,Ke Jie,31,6.48,6
+hn,AlphaGo,immediate,PERSON,Twitter,30,6.27,7
+hn,AlphaGo,immediate,PERSON,Tay,27,5.64,8
+hn,AlphaGo,immediate,PERSON,Deep Blue,27,5.64,9
+hn,AlphaGo,immediate,PERSON,Monte Carlo,25,5.22,10
+hn,AlphaGo,immediate,PERSON,Fan Hui,21,4.39,11
+hn,AlphaGo,immediate,PERSON,Starcraft,18,3.76,12
+hn,AlphaGo,immediate,PERSON,Machine Learning,16,3.34,13
+hn,AlphaGo,immediate,PERSON,Java,16,3.34,14
+hn,AlphaGo,immediate,PERSON,Deepmind,15,3.13,15
+hn,AlphaGo,immediate,PERSON,Javascript,13,2.72,16
+hn,AlphaGo,immediate,PERSON,Hitler,13,2.72,17
+hn,AlphaGo,immediate,PERSON,Moore,12,2.51,18
+hn,AlphaGo,immediate,PERSON,Monte Carlo Tree Search,12,2.51,19
+hn,AlphaGo,immediate,PERSON,Viv,11,2.3,20
+hn,AlphaGo,immediate,PERSON,Kasparov,10,2.09,21
+hn,AlphaGo,immediate,PERSON,Elon Musk,10,2.09,22
+hn,AlphaGo,immediate,PERSON,Michael Redmond,9,1.88,23
+hn,AlphaGo,immediate,PERSON,Siri,8,1.67,24
+hn,AlphaGo,immediate,PERSON,Docker,8,1.67,25
+hn,AlphaGo,immediate,PERSON,Deep Learning,8,1.67,26
+hn,AlphaGo,immediate,PERSON,C++,8,1.67,27
+hn,AlphaGo,immediate,PERSON,Asimov,8,1.67,28
+hn,AlphaGo,immediate,PERSON,AlphaGo,8,1.67,29
+hn,AlphaGo,immediate,PERSON,John McCarthy,7,1.46,30
+hn,AlphaGo,immediate,PERSON,Coursera,7,1.46,31
+hn,AlphaGo,immediate,PERSON,Yudkowsky,6,1.25,32
+hn,AlphaGo,immediate,PERSON,Yann LeCun,6,1.25,33
+hn,AlphaGo,immediate,PERSON,OpenAI,6,1.25,34
+hn,AlphaGo,immediate,PERSON,Andrew Ng,6,1.25,35
+hn,AlphaGo,immediate,PERSON,max,5,1.04,36
+hn,AlphaGo,immediate,PERSON,Redmond,5,1.04,37
+hn,AlphaGo,immediate,PERSON,Nick Bostrom,5,1.04,38
+hn,AlphaGo,immediate,PERSON,Geoffrey Hinton,5,1.04,39
+hn,AlphaGo,immediate,PERSON,Django,5,1.04,40
+hn,AlphaGo,immediate,GPE,AI,2407,502.82,1
+hn,AlphaGo,immediate,GPE,US,50,10.44,2
+hn,AlphaGo,immediate,GPE,China,20,4.18,3
+hn,AlphaGo,immediate,GPE,VR,13,2.72,4
+hn,AlphaGo,immediate,GPE,San Francisco,12,2.51,5
+hn,AlphaGo,immediate,GPE,Siri,11,2.3,6
+hn,AlphaGo,immediate,GPE,Japan,11,2.3,7
+hn,AlphaGo,immediate,GPE,UK,10,2.09,8
+hn,AlphaGo,immediate,GPE,Strong,10,2.09,9
+hn,AlphaGo,immediate,GPE,OpenAI,8,1.67,10
+hn,AlphaGo,immediate,GPE,London,8,1.67,11
+hn,AlphaGo,immediate,GPE,Seoul,7,1.46,12
+hn,AlphaGo,immediate,GPE,SF,7,1.46,13
+hn,AlphaGo,immediate,GPE,Nvidia,7,1.46,14
+hn,AlphaGo,immediate,GPE,ML,7,1.46,15
+hn,AlphaGo,immediate,GPE,Germany,7,1.46,16
+hn,AlphaGo,immediate,GPE,Artificial Intelligence,7,1.46,17
+hn,AlphaGo,immediate,GPE,United States,6,1.25,18
+hn,AlphaGo,immediate,GPE,U.S,6,1.25,19
+hn,AlphaGo,immediate,GPE,Skynet,6,1.25,20
+hn,AlphaGo,immediate,GPE,Watson,5,1.04,21
+hn,AlphaGo,immediate,GPE,South Korea,5,1.04,22
+hn,AlphaGo,immediate,GPE,Node,5,1.04,23
+hn,AlphaGo,immediate,GPE,MS,5,1.04,24
+hn,AlphaGo,immediate,GPE,Boston,5,1.04,25
+hn,AlphaGo,immediate,GPE,Seattle,4,0.84,26
+hn,AlphaGo,immediate,GPE,React,4,0.84,27
+hn,AlphaGo,immediate,GPE,PostgreSQL,4,0.84,28
+hn,AlphaGo,immediate,GPE,Norvig,4,0.84,29
+hn,AlphaGo,immediate,GPE,Netflix,4,0.84,30
+hn,AlphaGo,immediate,GPE,Korea,4,0.84,31
+hn,AlphaGo,immediate,GPE,India,4,0.84,32
+hn,AlphaGo,immediate,GPE,Demis,4,0.84,33
+hn,AlphaGo,immediate,GPE,Deepmind,4,0.84,34
+hn,AlphaGo,immediate,GPE,DeepMind,4,0.84,35
+hn,AlphaGo,immediate,GPE,California,4,0.84,36
+hn,AlphaGo,immediate,GPE,node,3,0.63,37
+hn,AlphaGo,immediate,GPE,Weibo,3,0.63,38
+hn,AlphaGo,immediate,GPE,VA,3,0.63,39
+hn,AlphaGo,immediate,GPE,USA,3,0.63,40
+hn,AlphaGo,immediate,LOC,Silicon Valley,14,2.92,1
+hn,AlphaGo,immediate,LOC,Mars,13,2.72,2
+hn,AlphaGo,immediate,LOC,Earth,8,1.67,3
+hn,AlphaGo,immediate,LOC,NYC,5,1.04,4
+hn,AlphaGo,immediate,LOC,Europe,5,1.04,5
+hn,AlphaGo,immediate,LOC,Bay Area,4,0.84,6
+hn,AlphaGo,immediate,LOC,Windows,3,0.63,7
+hn,AlphaGo,immediate,LOC,WebRTC,3,0.63,8
+hn,AlphaGo,immediate,LOC,Sedol,3,0.63,9
+hn,AlphaGo,immediate,LOC,Watts,2,0.42,10
+hn,AlphaGo,immediate,LOC,Northern Virginia,2,0.42,11
+hn,AlphaGo,immediate,LOC,Echo,2,0.42,12
+hn,AlphaGo,immediate,LOC,Deep Mind,2,0.42,13
+hn,AlphaGo,immediate,LOC,Amazon Echo,2,0.42,14
+hn,AlphaGo,immediate,LOC,watts,1,0.21,15
+hn,AlphaGo,immediate,LOC,red zone,1,0.21,16
+hn,AlphaGo,immediate,LOC,pod bay,1,0.21,17
+hn,AlphaGo,immediate,LOC,midwest,1,0.21,18
+hn,AlphaGo,immediate,LOC,europe,1,0.21,19
+hn,AlphaGo,immediate,LOC,Windows 95,1,0.21,20
+hn,AlphaGo,immediate,LOC,Windows 10,1,0.21,21
+hn,AlphaGo,immediate,LOC,West Coast,1,0.21,22
+hn,AlphaGo,immediate,LOC,Watson AI,1,0.21,23
+hn,AlphaGo,immediate,LOC,Takemiya,1,0.21,24
+hn,AlphaGo,immediate,LOC,Staffjoy,1,0.21,25
+hn,AlphaGo,immediate,LOC,South Park,1,0.21,26
+hn,AlphaGo,immediate,LOC,South,1,0.21,27
+hn,AlphaGo,immediate,LOC,Siberia,1,0.21,28
+hn,AlphaGo,immediate,LOC,Schaft,1,0.21,29
+hn,AlphaGo,immediate,LOC,Sand,1,0.21,30
+hn,AlphaGo,immediate,LOC,San Andreas,1,0.21,31
+hn,AlphaGo,immediate,LOC,Samaritan,1,0.21,32
+hn,AlphaGo,immediate,LOC,Robotics + AI,1,0.21,33
+hn,AlphaGo,immediate,LOC,Red West,1,0.21,34
+hn,AlphaGo,immediate,LOC,Reality,1,0.21,35
+hn,AlphaGo,immediate,LOC,Pinterest,1,0.21,36
+hn,AlphaGo,immediate,LOC,North Face,1,0.21,37
+hn,AlphaGo,immediate,LOC,Metacritic,1,0.21,38
+hn,AlphaGo,immediate,LOC,Kiseido Go Server,1,0.21,39
+hn,AlphaGo,immediate,LOC,Grey Area,1,0.21,40
+hn,AlphaGo,immediate,PRODUCT,DeepMind,32,6.68,1
+hn,AlphaGo,immediate,PRODUCT,CA,7,1.46,2
+hn,AlphaGo,immediate,PRODUCT,YouTube,5,1.04,3
+hn,AlphaGo,immediate,PRODUCT,Magic,5,1.04,4
+hn,AlphaGo,immediate,PRODUCT,VC,3,0.63,5
+hn,AlphaGo,immediate,PRODUCT,Monte Carlo,3,0.63,6
+hn,AlphaGo,immediate,PRODUCT,Minecraft,3,0.63,7
+hn,AlphaGo,immediate,PRODUCT,100x,3,0.63,8
+hn,AlphaGo,immediate,PRODUCT,google,2,0.42,9
+hn,AlphaGo,immediate,PRODUCT,Tensorflow,2,0.42,10
+hn,AlphaGo,immediate,PRODUCT,Excel,2,0.42,11
+hn,AlphaGo,immediate,PRODUCT,DeepBlue,2,0.42,12
+hn,AlphaGo,immediate,PRODUCT,AlphaGo AI,2,0.42,13
+hn,AlphaGo,immediate,PRODUCT,101,2,0.42,14
+hn,AlphaGo,immediate,PRODUCT,|1|2|3| |1|2|3|,1,0.21,15
+hn,AlphaGo,immediate,PRODUCT,program+scratch,1,0.21,16
+hn,AlphaGo,immediate,PRODUCT,pre-)sales,1,0.21,17
+hn,AlphaGo,immediate,PRODUCT,hardware+code,1,0.21,18
+hn,AlphaGo,immediate,PRODUCT,cooking+nutrition,1,0.21,19
+hn,AlphaGo,immediate,PRODUCT,Windows 95,1,0.21,20
+hn,AlphaGo,immediate,PRODUCT,Voyage,1,0.21,21
+hn,AlphaGo,immediate,PRODUCT,USS Carl Vinson,1,0.21,22
+hn,AlphaGo,immediate,PRODUCT,Twitter,1,0.21,23
+hn,AlphaGo,immediate,PRODUCT,Tensorflow 2,1,0.21,24
+hn,AlphaGo,immediate,PRODUCT,Swift,1,0.21,25
+hn,AlphaGo,immediate,PRODUCT,StarCraft II,1,0.21,26
+hn,AlphaGo,immediate,PRODUCT,StarCraft 2,1,0.21,27
+hn,AlphaGo,immediate,PRODUCT,Star Trek,1,0.21,28
+hn,AlphaGo,immediate,PRODUCT,Skyrim,1,0.21,29
+hn,AlphaGo,immediate,PRODUCT,Ship,1,0.21,30
+hn,AlphaGo,immediate,PRODUCT,Sensibleness 1,1,0.21,31
+hn,AlphaGo,immediate,PRODUCT,Scipio,1,0.21,32
+hn,AlphaGo,immediate,PRODUCT,Scale,1,0.21,33
+hn,AlphaGo,immediate,PRODUCT,Reminds,1,0.21,34
+hn,AlphaGo,immediate,PRODUCT,Red Mars,1,0.21,35
+hn,AlphaGo,immediate,PRODUCT,Project Tango,1,0.21,36
+hn,AlphaGo,immediate,PRODUCT,Photoshop,1,0.21,37
+hn,AlphaGo,immediate,PRODUCT,P8,1,0.21,38
+hn,AlphaGo,immediate,PRODUCT,Nordic,1,0.21,39
+hn,AlphaGo,immediate,PRODUCT,NewsBlur,1,0.21,40
+hn,AlphaGo,immediate,WORK_OF_ART,AI,68,14.21,1
+hn,AlphaGo,immediate,WORK_OF_ART,PhD,16,3.34,2
+hn,AlphaGo,immediate,WORK_OF_ART,VR,10,2.09,3
+hn,AlphaGo,immediate,WORK_OF_ART,Deep Blue,9,1.88,4
+hn,AlphaGo,immediate,WORK_OF_ART,Nature,6,1.25,5
+hn,AlphaGo,immediate,WORK_OF_ART,Ph.D,5,1.04,6
+hn,AlphaGo,immediate,WORK_OF_ART,Deep Learning,4,0.84,7
+hn,AlphaGo,immediate,WORK_OF_ART,AlphaGo,4,0.84,8
+hn,AlphaGo,immediate,WORK_OF_ART,terminator,3,0.63,9
+hn,AlphaGo,immediate,WORK_OF_ART,Terminator,3,0.63,10
+hn,AlphaGo,immediate,WORK_OF_ART,Google Now,3,0.63,11
+hn,AlphaGo,immediate,WORK_OF_ART,AI Winter,3,0.63,12
+hn,AlphaGo,immediate,WORK_OF_ART,Star Trek,2,0.42,13
+hn,AlphaGo,immediate,WORK_OF_ART,Rails,2,0.42,14
+hn,AlphaGo,immediate,WORK_OF_ART,Natural Language Processing,2,0.42,15
+hn,AlphaGo,immediate,WORK_OF_ART,Moore's Law,2,0.42,16
+hn,AlphaGo,immediate,WORK_OF_ART,Maps and Waze,2,0.42,17
+hn,AlphaGo,immediate,WORK_OF_ART,MBA,2,0.42,18
+hn,AlphaGo,immediate,WORK_OF_ART,Long Prehistory of Artificial Intelligence,2,0.42,19
+hn,AlphaGo,immediate,WORK_OF_ART,Facebook Is Building AI That Builds AI,2,0.42,20
+hn,AlphaGo,immediate,WORK_OF_ART,pod bay doors,1,0.21,21
+hn,AlphaGo,immediate,WORK_OF_ART,ko[1,1,0.21,22
+hn,AlphaGo,immediate,WORK_OF_ART,Zeros 1,1,0.21,23
+hn,AlphaGo,immediate,WORK_OF_ART,Young Lady,1,0.21,24
+hn,AlphaGo,immediate,WORK_OF_ART,Young Go Prodigies,1,0.21,25
+hn,AlphaGo,immediate,WORK_OF_ART,Xiaoice,1,0.21,26
+hn,AlphaGo,immediate,WORK_OF_ART,Worse Is Better,1,0.21,27
+hn,AlphaGo,immediate,WORK_OF_ART,Worlds,1,0.21,28
+hn,AlphaGo,immediate,WORK_OF_ART,Woken Furies,1,0.21,29
+hn,AlphaGo,immediate,WORK_OF_ART,"Weak"" AI",1,0.21,30
+hn,AlphaGo,immediate,WORK_OF_ART,Watson,1,0.21,31
+hn,AlphaGo,immediate,WORK_OF_ART,WW1,1,0.21,32
+hn,AlphaGo,immediate,WORK_OF_ART,Vic-20,1,0.21,33
+hn,AlphaGo,immediate,WORK_OF_ART,Uber for X,1,0.21,34
+hn,AlphaGo,immediate,WORK_OF_ART,Two Faces of Tomorrow,1,0.21,35
+hn,AlphaGo,immediate,WORK_OF_ART,"Twitter, Line",1,0.21,36
+hn,AlphaGo,immediate,WORK_OF_ART,Turing Test,1,0.21,37
+hn,AlphaGo,immediate,WORK_OF_ART,True AI,1,0.21,38
+hn,AlphaGo,immediate,WORK_OF_ART,Tree Search,1,0.21,39
+hn,AlphaGo,immediate,WORK_OF_ART,Towards Perfect Play,1,0.21,40
+hn,AlphaGo,immediate,NORP,Chinese,24,5.01,1
+hn,AlphaGo,immediate,NORP,European,16,3.34,2
+hn,AlphaGo,immediate,NORP,Japanese,12,2.51,3
+hn,AlphaGo,immediate,NORP,American,11,2.3,4
+hn,AlphaGo,immediate,NORP,Prolog,7,1.46,5
+hn,AlphaGo,immediate,NORP,English,6,1.25,6
+hn,AlphaGo,immediate,NORP,Bayesian,6,1.25,7
+hn,AlphaGo,immediate,NORP,Korean,5,1.04,8
+hn,AlphaGo,immediate,NORP,creepy,4,0.84,9
+hn,AlphaGo,immediate,NORP,Hui,4,0.84,10
+hn,AlphaGo,immediate,NORP,Culture,4,0.84,11
+hn,AlphaGo,immediate,NORP,Trisolarians,3,0.63,12
+hn,AlphaGo,immediate,NORP,Nazi,3,0.63,13
+hn,AlphaGo,immediate,NORP,Humans,3,0.63,14
+hn,AlphaGo,immediate,NORP,French,3,0.63,15
+hn,AlphaGo,immediate,NORP,nonhumans,2,0.42,16
+hn,AlphaGo,immediate,NORP,french,2,0.42,17
+hn,AlphaGo,immediate,NORP,corpora - Regular,2,0.42,18
+hn,AlphaGo,immediate,NORP,american,2,0.42,19
+hn,AlphaGo,immediate,NORP,agrarian,2,0.42,20
+hn,AlphaGo,immediate,NORP,Westerners,2,0.42,21
+hn,AlphaGo,immediate,NORP,Western,2,0.42,22
+hn,AlphaGo,immediate,NORP,Valve,2,0.42,23
+hn,AlphaGo,immediate,NORP,Transhumanism,2,0.42,24
+hn,AlphaGo,immediate,NORP,Totalitarian,2,0.42,25
+hn,AlphaGo,immediate,NORP,Tesla,2,0.42,26
+hn,AlphaGo,immediate,NORP,Stockfish,2,0.42,27
+hn,AlphaGo,immediate,NORP,South Korean,2,0.42,28
+hn,AlphaGo,immediate,NORP,Russian,2,0.42,29
+hn,AlphaGo,immediate,NORP,Pedestrians,2,0.42,30
+hn,AlphaGo,immediate,NORP,Nordic,2,0.42,31
+hn,AlphaGo,immediate,NORP,Nigerians,2,0.42,32
+hn,AlphaGo,immediate,NORP,Koreans,2,0.42,33
+hn,AlphaGo,immediate,NORP,Indian,2,0.42,34
+hn,AlphaGo,immediate,NORP,FXAA,2,0.42,35
+hn,AlphaGo,immediate,NORP,ConvNets,2,0.42,36
+hn,AlphaGo,immediate,NORP,Canadian,2,0.42,37
+hn,AlphaGo,immediate,NORP,Betalist,2,0.42,38
+hn,AlphaGo,immediate,NORP,Asian,2,0.42,39
+hn,AlphaGo,immediate,NORP,Apples,2,0.42,40
+hn,AlphaGo,immediate,EVENT,Hugo,3,0.63,1
+hn,AlphaGo,immediate,EVENT,Game 5,3,0.63,2
+hn,AlphaGo,immediate,EVENT,Game 4,3,0.63,3
+hn,AlphaGo,immediate,EVENT,Game 2,3,0.63,4
+hn,AlphaGo,immediate,EVENT,AI Revolution,3,0.63,5
+hn,AlphaGo,immediate,EVENT,VR,2,0.42,6
+hn,AlphaGo,immediate,EVENT,Cold War,2,0.42,7
+hn,AlphaGo,immediate,EVENT,hugo,1,0.21,8
+hn,AlphaGo,immediate,EVENT,gulf war,1,0.21,9
+hn,AlphaGo,immediate,EVENT,a Third Industrial Revolution,1,0.21,10
+hn,AlphaGo,immediate,EVENT,War Games,1,0.21,11
+hn,AlphaGo,immediate,EVENT,Valentines Day,1,0.21,12
+hn,AlphaGo,immediate,EVENT,Transportation AI Revolution,1,0.21,13
+hn,AlphaGo,immediate,EVENT,Terminator 2,1,0.21,14
+hn,AlphaGo,immediate,EVENT,Second Industrial Revolution,1,0.21,15
+hn,AlphaGo,immediate,EVENT,Politics/War,1,0.21,16
+hn,AlphaGo,immediate,EVENT,National Restaurant Show,1,0.21,17
+hn,AlphaGo,immediate,EVENT,Korean World Champion,1,0.21,18
+hn,AlphaGo,immediate,EVENT,Horizon 2020,1,0.21,19
+hn,AlphaGo,immediate,EVENT,Holocaust,1,0.21,20
+hn,AlphaGo,immediate,EVENT,Gulf War 1,1,0.21,21
+hn,AlphaGo,immediate,EVENT,Green Revolution,1,0.21,22
+hn,AlphaGo,immediate,EVENT,Google Summer of Code,1,0.21,23
+hn,AlphaGo,immediate,EVENT,Game 1,1,0.21,24
+hn,AlphaGo,immediate,EVENT,Fortune 500,1,0.21,25
+hn,AlphaGo,immediate,EVENT,CCC 2015,1,0.21,26
+hn,AlphaGo,immediate,EVENT,Brood War,1,0.21,27
+hn,AlphaGo,immediate,EVENT,Black 78,1,0.21,28
+hn,AlphaGo,immediate,EVENT,AI War,1,0.21,29
+hn,AlphaGo,immediate,EVENT,AI Revolution: The Road to Superintelligence,1,0.21,30
+hn,AlphaGo,immediate,EVENT,"""Grunge Rock Pop"" AI",1,0.21,31
+hn,AlphaGo,immediate,LAW,Turing Test,4,0.84,1
+hn,AlphaGo,immediate,LAW,Starcraft 1,2,0.42,2
+hn,AlphaGo,immediate,LAW,Protocol,2,0.42,3
+hn,AlphaGo,immediate,LAW,XML / JSON,1,0.21,4
+hn,AlphaGo,immediate,LAW,White 78,1,0.21,5
+hn,AlphaGo,immediate,LAW,Value Network,1,0.21,6
+hn,AlphaGo,immediate,LAW,Remote 0b01@0b01.com,1,0.21,7
+hn,AlphaGo,immediate,LAW,Posse Comitatus Act,1,0.21,8
+hn,AlphaGo,immediate,LAW,Player 1,1,0.21,9
+hn,AlphaGo,immediate,LAW,Liberties 8 Number of liberties,1,0.21,10
+hn,AlphaGo,immediate,LAW,Human Connection,1,0.21,11
+hn,AlphaGo,immediate,LAW,Game 4,1,0.21,12
+hn,AlphaGo,immediate,LAW,Dean of Science at MIT,1,0.21,13
+hn,AlphaGo,immediate,LAW,Coursera 2,1,0.21,14
+hn,AlphaGo,immediate,LAW,Babylon 5,1,0.21,15
+hn,AlphaGo,immediate,LAW,Apple II,1,0.21,16
+hn,AlphaGo,immediate,LAW,ARRAY 1 2,1,0.21,17
+hn,AlphaGo,immediate,LAW,A Trip Planning App Problems,1,0.21,18
+hn,AlphaGo,immediate,LAW,"""Perfect Game",1,0.21,19
+hn,AlphaGo,immediate,LAW,"""Concurrent/Parallel/Distributed",1,0.21,20
+hn,AlphaGo,long,GPE,AI,2660,562.49,1
+hn,AlphaGo,long,GPE,US,65,13.74,2
+hn,AlphaGo,long,GPE,China,35,7.4,3
+hn,AlphaGo,long,GPE,San Francisco,21,4.44,4
+hn,AlphaGo,long,GPE,Siri,17,3.59,5
+hn,AlphaGo,long,GPE,Japan,15,3.17,6
+hn,AlphaGo,long,GPE,UK,13,2.75,7
+hn,AlphaGo,long,GPE,Python,13,2.75,8
+hn,AlphaGo,long,GPE,Toronto,12,2.54,9
+hn,AlphaGo,long,GPE,London,12,2.54,10
+hn,AlphaGo,long,GPE,Canada,12,2.54,11
+hn,AlphaGo,long,GPE,America,12,2.54,12
+hn,AlphaGo,long,GPE,SF,11,2.33,13
+hn,AlphaGo,long,GPE,Paris,11,2.33,14
+hn,AlphaGo,long,GPE,Nvidia,11,2.33,15
+hn,AlphaGo,long,GPE,U.S,10,2.11,16
+hn,AlphaGo,long,GPE,ML,10,2.11,17
+hn,AlphaGo,long,GPE,Strong,8,1.69,18
+hn,AlphaGo,long,GPE,Seattle,8,1.69,19
+hn,AlphaGo,long,GPE,United States,7,1.48,20
+hn,AlphaGo,long,GPE,USA,7,1.48,21
+hn,AlphaGo,long,GPE,Reddit,7,1.48,22
+hn,AlphaGo,long,GPE,MA,7,1.48,23
+hn,AlphaGo,long,GPE,India,7,1.48,24
+hn,AlphaGo,long,GPE,VR,6,1.27,25
+hn,AlphaGo,long,GPE,Skynet,6,1.27,26
+hn,AlphaGo,long,GPE,React,6,1.27,27
+hn,AlphaGo,long,GPE,New York,6,1.27,28
+hn,AlphaGo,long,GPE,Cambridge,6,1.27,29
+hn,AlphaGo,long,GPE,California,6,1.27,30
+hn,AlphaGo,long,GPE,SV,5,1.06,31
+hn,AlphaGo,long,GPE,Russia,5,1.06,32
+hn,AlphaGo,long,GPE,PostgreSQL,5,1.06,33
+hn,AlphaGo,long,GPE,Montreal,5,1.06,34
+hn,AlphaGo,long,GPE,Linux,5,1.06,35
+hn,AlphaGo,long,GPE,Germany,5,1.06,36
+hn,AlphaGo,long,GPE,F.E.A.R,5,1.06,37
+hn,AlphaGo,long,GPE,Tokyo,4,0.85,38
+hn,AlphaGo,long,GPE,Spain,4,0.85,39
+hn,AlphaGo,long,GPE,San Francisco Bay Area,4,0.85,40
+hn,AlphaGo,long,PERSON,Lee Sedol,33,6.98,1
+hn,AlphaGo,long,PERSON,Ke Jie,32,6.77,2
+hn,AlphaGo,long,PERSON,Watson,31,6.56,3
+hn,AlphaGo,long,PERSON,Machine Learning,30,6.34,4
+hn,AlphaGo,long,PERSON,Deep Learning,23,4.86,5
+hn,AlphaGo,long,PERSON,Andrew Ng,22,4.65,6
+hn,AlphaGo,long,PERSON,Java,19,4.02,7
+hn,AlphaGo,long,PERSON,Elon Musk,15,3.17,8
+hn,AlphaGo,long,PERSON,Artificial Intelligence,14,2.96,9
+hn,AlphaGo,long,PERSON,OpenAI,13,2.75,10
+hn,AlphaGo,long,PERSON,Kasparov,13,2.75,11
+hn,AlphaGo,long,PERSON,DeepMind,13,2.75,12
+hn,AlphaGo,long,PERSON,Twitter,11,2.33,13
+hn,AlphaGo,long,PERSON,Javascript,11,2.33,14
+hn,AlphaGo,long,PERSON,devs,10,2.11,15
+hn,AlphaGo,long,PERSON,Yann LeCun,9,1.9,16
+hn,AlphaGo,long,PERSON,Coursera,9,1.9,17
+hn,AlphaGo,long,PERSON,Siri,8,1.69,18
+hn,AlphaGo,long,PERSON,Docker,8,1.69,19
+hn,AlphaGo,long,PERSON,Deep Blue,8,1.69,20
+hn,AlphaGo,long,PERSON,C++,8,1.69,21
+hn,AlphaGo,long,PERSON,Stuart Russell,7,1.48,22
+hn,AlphaGo,long,PERSON,Peter Norvig,7,1.48,23
+hn,AlphaGo,long,PERSON,al,6,1.27,24
+hn,AlphaGo,long,PERSON,Penrose,6,1.27,25
+hn,AlphaGo,long,PERSON,Musk,6,1.27,26
+hn,AlphaGo,long,PERSON,Moore,6,1.27,27
+hn,AlphaGo,long,PERSON,Garry Kasparov,6,1.27,28
+hn,AlphaGo,long,PERSON,Einstein,6,1.27,29
+hn,AlphaGo,long,PERSON,Deep Mind,6,1.27,30
+hn,AlphaGo,long,PERSON,AR,6,1.27,31
+hn,AlphaGo,long,PERSON,Trump,5,1.06,32
+hn,AlphaGo,long,PERSON,Starcraft,5,1.06,33
+hn,AlphaGo,long,PERSON,Python,5,1.06,34
+hn,AlphaGo,long,PERSON,Moravec,5,1.06,35
+hn,AlphaGo,long,PERSON,Monte Carlo,5,1.06,36
+hn,AlphaGo,long,PERSON,Marvin Minsky,5,1.06,37
+hn,AlphaGo,long,PERSON,Markov,5,1.06,38
+hn,AlphaGo,long,PERSON,Kaggle,5,1.06,39
+hn,AlphaGo,long,PERSON,Kafka,5,1.06,40
+hn,AlphaGo,long,LOC,Earth,18,3.81,1
+hn,AlphaGo,long,LOC,Mars,12,2.54,2
+hn,AlphaGo,long,LOC,Silicon Valley,11,2.33,3
+hn,AlphaGo,long,LOC,Europe,9,1.9,4
+hn,AlphaGo,long,LOC,NYC,6,1.27,5
+hn,AlphaGo,long,LOC,Americas,4,0.85,6
+hn,AlphaGo,long,LOC,Watts,3,0.63,7
+hn,AlphaGo,long,LOC,Valley,3,0.63,8
+hn,AlphaGo,long,LOC,Asia,3,0.63,9
+hn,AlphaGo,long,LOC,Africa,3,0.63,10
+hn,AlphaGo,long,LOC,bay area,2,0.42,11
+hn,AlphaGo,long,LOC,Windows,2,0.42,12
+hn,AlphaGo,long,LOC,Sanskrit,2,0.42,13
+hn,AlphaGo,long,LOC,Perks,2,0.42,14
+hn,AlphaGo,long,LOC,Hudson,2,0.42,15
+hn,AlphaGo,long,LOC,Chinese Rooms,2,0.42,16
+hn,AlphaGo,long,LOC,Bay Area,2,0.42,17
+hn,AlphaGo,long,LOC,Amazon Echo,2,0.42,18
+hn,AlphaGo,long,LOC,south america,1,0.21,19
+hn,AlphaGo,long,LOC,a Raspberry PI,1,0.21,20
+hn,AlphaGo,long,LOC,Windows Store,1,0.21,21
+hn,AlphaGo,long,LOC,Wild Week,1,0.21,22
+hn,AlphaGo,long,LOC,Western Europe,1,0.21,23
+hn,AlphaGo,long,LOC,West,1,0.21,24
+hn,AlphaGo,long,LOC,Swift,1,0.21,25
+hn,AlphaGo,long,LOC,Sunshine Coast,1,0.21,26
+hn,AlphaGo,long,LOC,Southeast Asia,1,0.21,27
+hn,AlphaGo,long,LOC,Snowden,1,0.21,28
+hn,AlphaGo,long,LOC,Silicon valley,1,0.21,29
+hn,AlphaGo,long,LOC,Shuttleworth,1,0.21,30
+hn,AlphaGo,long,LOC,Semantic,1,0.21,31
+hn,AlphaGo,long,LOC,Scandinavia,1,0.21,32
+hn,AlphaGo,long,LOC,SVM,1,0.21,33
+hn,AlphaGo,long,LOC,SF Bay Area,1,0.21,34
+hn,AlphaGo,long,LOC,Roman,1,0.21,35
+hn,AlphaGo,long,LOC,Robotics,1,0.21,36
+hn,AlphaGo,long,LOC,Rigetti,1,0.21,37
+hn,AlphaGo,long,LOC,Red Pill,1,0.21,38
+hn,AlphaGo,long,LOC,Quest,1,0.21,39
+hn,AlphaGo,long,LOC,Project Gutenberg,1,0.21,40
+hn,AlphaGo,long,ORG,AI,541,114.4,1
+hn,AlphaGo,long,ORG,AlphaGo,283,59.84,2
+hn,AlphaGo,long,ORG,Google,249,52.65,3
+hn,AlphaGo,long,ORG,ML,134,28.34,4
+hn,AlphaGo,long,ORG,Apple,70,14.8,5
+hn,AlphaGo,long,ORG,AGI,66,13.96,6
+hn,AlphaGo,long,ORG,Amazon,56,11.84,7
+hn,AlphaGo,long,ORG,AI/ML,48,10.15,8
+hn,AlphaGo,long,ORG,IBM,41,8.67,9
+hn,AlphaGo,long,ORG,ONSITE,37,7.82,10
+hn,AlphaGo,long,ORG,Microsoft,37,7.82,11
+hn,AlphaGo,long,ORG,ML/AI,37,7.82,12
+hn,AlphaGo,long,ORG,NLP,35,7.4,13
+hn,AlphaGo,long,ORG,Artificial Intelligence,32,6.77,14
+hn,AlphaGo,long,ORG,UI,28,5.92,15
+hn,AlphaGo,long,ORG,API,28,5.92,16
+hn,AlphaGo,long,ORG,AWS,26,5.5,17
+hn,AlphaGo,long,ORG,GPU,25,5.29,18
+hn,AlphaGo,long,ORG,Alexa,23,4.86,19
+hn,AlphaGo,long,ORG,CS,22,4.65,20
+hn,AlphaGo,long,ORG,Turing,21,4.44,21
+hn,AlphaGo,long,ORG,CPU,21,4.44,22
+hn,AlphaGo,long,ORG,Baidu,21,4.44,23
+hn,AlphaGo,long,ORG,Android,20,4.23,24
+hn,AlphaGo,long,ORG,IoT,18,3.81,25
+hn,AlphaGo,long,ORG,TensorFlow,17,3.59,26
+hn,AlphaGo,long,ORG,MIT,15,3.17,27
+hn,AlphaGo,long,ORG,SQL,14,2.96,28
+hn,AlphaGo,long,ORG,Intel,14,2.96,29
+hn,AlphaGo,long,ORG,IMHO,13,2.75,30
+hn,AlphaGo,long,ORG,FPS,13,2.75,31
+hn,AlphaGo,long,ORG,Tesla,12,2.54,32
+hn,AlphaGo,long,ORG,TPU,11,2.33,33
+hn,AlphaGo,long,ORG,DARPA,11,2.33,34
+hn,AlphaGo,long,ORG,Clojure,11,2.33,35
+hn,AlphaGo,long,ORG,Chess,11,2.33,36
+hn,AlphaGo,long,ORG,OpenAI,10,2.11,37
+hn,AlphaGo,long,ORG,Kurzweil,10,2.11,38
+hn,AlphaGo,long,ORG,Ford,10,2.11,39
+hn,AlphaGo,long,ORG,A.I,10,2.11,40
+hn,AlphaGo,long,NORP,Chinese,42,8.88,1
+hn,AlphaGo,long,NORP,Prolog,13,2.75,2
+hn,AlphaGo,long,NORP,Japanese,13,2.75,3
+hn,AlphaGo,long,NORP,American,10,2.11,4
+hn,AlphaGo,long,NORP,creepy,8,1.69,5
+hn,AlphaGo,long,NORP,Tesla,8,1.69,6
+hn,AlphaGo,long,NORP,English,7,1.48,7
+hn,AlphaGo,long,NORP,Canadian,6,1.27,8
+hn,AlphaGo,long,NORP,Americans,6,1.27,9
+hn,AlphaGo,long,NORP,Indian,5,1.06,10
+hn,AlphaGo,long,NORP,European,5,1.06,11
+hn,AlphaGo,long,NORP,Bayesian,4,0.85,12
+hn,AlphaGo,long,NORP,Corner,3,0.63,13
+hn,AlphaGo,long,NORP,Chromebooks,3,0.63,14
+hn,AlphaGo,long,NORP,British,3,0.63,15
+hn,AlphaGo,long,NORP,socialists,2,0.42,16
+hn,AlphaGo,long,NORP,democratic,2,0.42,17
+hn,AlphaGo,long,NORP,chinese,2,0.42,18
+hn,AlphaGo,long,NORP,asian,2,0.42,19
+hn,AlphaGo,long,NORP,South African,2,0.42,20
+hn,AlphaGo,long,NORP,Russians,2,0.42,21
+hn,AlphaGo,long,NORP,Republican,2,0.42,22
+hn,AlphaGo,long,NORP,Multics,2,0.42,23
+hn,AlphaGo,long,NORP,Mathematicians,2,0.42,24
+hn,AlphaGo,long,NORP,Korean,2,0.42,25
+hn,AlphaGo,long,NORP,Humans,2,0.42,26
+hn,AlphaGo,long,NORP,French,2,0.42,27
+hn,AlphaGo,long,NORP,Freakonomics,2,0.42,28
+hn,AlphaGo,long,NORP,Finatra,2,0.42,29
+hn,AlphaGo,long,NORP,Darwinian,2,0.42,30
+hn,AlphaGo,long,NORP,ConvNets,2,0.42,31
+hn,AlphaGo,long,NORP,C++,2,0.42,32
+hn,AlphaGo,long,NORP,west european,1,0.21,33
+hn,AlphaGo,long,NORP,vietnamese,1,0.21,34
+hn,AlphaGo,long,NORP,south asian,1,0.21,35
+hn,AlphaGo,long,NORP,prolog,1,0.21,36
+hn,AlphaGo,long,NORP,polish,1,0.21,37
+hn,AlphaGo,long,NORP,non-U.S,1,0.21,38
+hn,AlphaGo,long,NORP,neo-Confucian,1,0.21,39
+hn,AlphaGo,long,NORP,koan,1,0.21,40
+hn,AlphaGo,long,WORK_OF_ART,AI,70,14.8,1
+hn,AlphaGo,long,WORK_OF_ART,PhD,18,3.81,2
+hn,AlphaGo,long,WORK_OF_ART,VR,15,3.17,3
+hn,AlphaGo,long,WORK_OF_ART,Ph.D,5,1.06,4
+hn,AlphaGo,long,WORK_OF_ART,Waymo,4,0.85,5
+hn,AlphaGo,long,WORK_OF_ART,Nature,4,0.85,6
+hn,AlphaGo,long,WORK_OF_ART,Matrix,4,0.85,7
+hn,AlphaGo,long,WORK_OF_ART,Deep Blue,4,0.85,8
+hn,AlphaGo,long,WORK_OF_ART,Working at Stacktical,3,0.63,9
+hn,AlphaGo,long,WORK_OF_ART,Terminator,3,0.63,10
+hn,AlphaGo,long,WORK_OF_ART,Rails,3,0.63,11
+hn,AlphaGo,long,WORK_OF_ART,Moore's Law,3,0.63,12
+hn,AlphaGo,long,WORK_OF_ART,"Collective AI"" Houndify platform",3,0.63,13
+hn,AlphaGo,long,WORK_OF_ART,Robotics and Artificial Intelligence Will Transform Agriculture,2,0.42,14
+hn,AlphaGo,long,WORK_OF_ART,Queuing and Kubernetes,2,0.42,15
+hn,AlphaGo,long,WORK_OF_ART,Product and Design. - Help,2,0.42,16
+hn,AlphaGo,long,WORK_OF_ART,Methods of Rationality,2,0.42,17
+hn,AlphaGo,long,WORK_OF_ART,Master,2,0.42,18
+hn,AlphaGo,long,WORK_OF_ART,Future of Go Summit,2,0.42,19
+hn,AlphaGo,long,WORK_OF_ART,Bible,2,0.42,20
+hn,AlphaGo,long,WORK_OF_ART,a Mac Pro,1,0.21,21
+hn,AlphaGo,long,WORK_OF_ART,a Convolution Network,1,0.21,22
+hn,AlphaGo,long,WORK_OF_ART,Zinfandel,1,0.21,23
+hn,AlphaGo,long,WORK_OF_ART,Zerg Example,1,0.21,24
+hn,AlphaGo,long,WORK_OF_ART,Weapons of Math Destruction,1,0.21,25
+hn,AlphaGo,long,WORK_OF_ART,Use of Weapons,1,0.21,26
+hn,AlphaGo,long,WORK_OF_ART,Turning Test,1,0.21,27
+hn,AlphaGo,long,WORK_OF_ART,Turing Test,1,0.21,28
+hn,AlphaGo,long,WORK_OF_ART,Tree Search,1,0.21,29
+hn,AlphaGo,long,WORK_OF_ART,Towards Deep Developmental Learning,1,0.21,30
+hn,AlphaGo,long,WORK_OF_ART,Swedish Startup Uses AI,1,0.21,31
+hn,AlphaGo,long,WORK_OF_ART,Superintelligence,1,0.21,32
+hn,AlphaGo,long,WORK_OF_ART,Summer of Hope,1,0.21,33
+hn,AlphaGo,long,WORK_OF_ART,Stop the Bleed,1,0.21,34
+hn,AlphaGo,long,WORK_OF_ART,Startup School,1,0.21,35
+hn,AlphaGo,long,WORK_OF_ART,Start The Fire,1,0.21,36
+hn,AlphaGo,long,WORK_OF_ART,Star Trek: The Next Generation,1,0.21,37
+hn,AlphaGo,long,WORK_OF_ART,Star Trek TNG,1,0.21,38
+hn,AlphaGo,long,WORK_OF_ART,Star Trek,1,0.21,39
+hn,AlphaGo,long,WORK_OF_ART,Smartest Guys,1,0.21,40
+hn,AlphaGo,long,LAW,Turing Test,3,0.63,1
+hn,AlphaGo,long,LAW,chapter 9.1,1,0.21,2
+hn,AlphaGo,long,LAW,a Series A. Less than three months,1,0.21,3
+hn,AlphaGo,long,LAW,Turning Test,1,0.21,4
+hn,AlphaGo,long,LAW,Turing Lock,1,0.21,5
+hn,AlphaGo,long,LAW,Topic 5,1,0.21,6
+hn,AlphaGo,long,LAW,Swift 4,1,0.21,7
+hn,AlphaGo,long,LAW,Section 9,1,0.21,8
+hn,AlphaGo,long,LAW,Section 2.2,1,0.21,9
+hn,AlphaGo,long,LAW,Player 1 and Player 2,1,0.21,10
+hn,AlphaGo,long,LAW,OSI 1-7,1,0.21,11
+hn,AlphaGo,long,LAW,Nexus 5,1,0.21,12
+hn,AlphaGo,long,LAW,Lightning Protocol,1,0.21,13
+hn,AlphaGo,long,LAW,Formula 1,1,0.21,14
+hn,AlphaGo,long,LAW,ETA 5 minutes,1,0.21,15
+hn,AlphaGo,long,LAW,Clojure Inquisition,1,0.21,16
+hn,AlphaGo,long,LAW,Chapter 11,1,0.21,17
+hn,AlphaGo,long,LAW,Apple II,1,0.21,18
+hn,AlphaGo,long,LAW,"""New Hope",1,0.21,19
+hn,AlphaGo,long,EVENT,AI Revolution,4,0.85,1
+hn,AlphaGo,long,EVENT,Zestimate AI Competition on Kaggle,1,0.21,2
+hn,AlphaGo,long,EVENT,World War III,1,0.21,3
+hn,AlphaGo,long,EVENT,World Rally Championship,1,0.21,4
+hn,AlphaGo,long,EVENT,World Championship,1,0.21,5
+hn,AlphaGo,long,EVENT,World Champion,1,0.21,6
+hn,AlphaGo,long,EVENT,Westworld series,1,0.21,7
+hn,AlphaGo,long,EVENT,Watergate,1,0.21,8
+hn,AlphaGo,long,EVENT,VR/AR/AI,1,0.21,9
+hn,AlphaGo,long,EVENT,VR,1,0.21,10
+hn,AlphaGo,long,EVENT,Summer of Heat,1,0.21,11
+hn,AlphaGo,long,EVENT,Series,1,0.21,12
+hn,AlphaGo,long,EVENT,SF/NYC,1,0.21,13
+hn,AlphaGo,long,EVENT,K / year,1,0.21,14
+hn,AlphaGo,long,EVENT,Great Depression,1,0.21,15
+hn,AlphaGo,long,EVENT,Golden Dozen,1,0.21,16
+hn,AlphaGo,long,EVENT,Brood War,1,0.21,17
+hn,AlphaGo,long,EVENT,Black Ops,1,0.21,18
+hn,AlphaGo,long,EVENT,American Revolution,1,0.21,19
+hn,AlphaGo,long,EVENT,AI winter,1,0.21,20
+hn,AlphaGo,long,EVENT,AI Spring of Hope,1,0.21,21
+hn,AlphaGo,long,EVENT,"""Big 4",1,0.21,22
+hn,AlphaGo,long,PRODUCT,CA,19,4.02,1
+hn,AlphaGo,long,PRODUCT,DeepMind,12,2.54,2
+hn,AlphaGo,long,PRODUCT,YouTube,7,1.48,3
+hn,AlphaGo,long,PRODUCT,VC,7,1.48,4
+hn,AlphaGo,long,PRODUCT,JavaScript,5,1.06,5
+hn,AlphaGo,long,PRODUCT,GitHub,5,1.06,6
+hn,AlphaGo,long,PRODUCT,Photoshop,4,0.85,7
+hn,AlphaGo,long,PRODUCT,Linux,4,0.85,8
+hn,AlphaGo,long,PRODUCT,Google DeepMind,3,0.63,9
+hn,AlphaGo,long,PRODUCT,Deep,3,0.63,10
+hn,AlphaGo,long,PRODUCT,google,2,0.42,11
+hn,AlphaGo,long,PRODUCT,Windows,2,0.42,12
+hn,AlphaGo,long,PRODUCT,WikiData,2,0.42,13
+hn,AlphaGo,long,PRODUCT,Tensorflow,2,0.42,14
+hn,AlphaGo,long,PRODUCT,Swift,2,0.42,15
+hn,AlphaGo,long,PRODUCT,P100,2,0.42,16
+hn,AlphaGo,long,PRODUCT,Google,2,0.42,17
+hn,AlphaGo,long,PRODUCT,GMs,2,0.42,18
+hn,AlphaGo,long,PRODUCT,DeepBlue,2,0.42,19
+hn,AlphaGo,long,PRODUCT,Deep Blue,2,0.42,20
+hn,AlphaGo,long,PRODUCT,AVs,2,0.42,21
+hn,AlphaGo,long,PRODUCT,100x,2,0.42,22
+hn,AlphaGo,long,PRODUCT,robotics+AI,1,0.21,23
+hn,AlphaGo,long,PRODUCT,minima,1,0.21,24
+hn,AlphaGo,long,PRODUCT,google n-gram,1,0.21,25
+hn,AlphaGo,long,PRODUCT,Youtube,1,0.21,26
+hn,AlphaGo,long,PRODUCT,XML-JSON,1,0.21,27
+hn,AlphaGo,long,PRODUCT,X86,1,0.21,28
+hn,AlphaGo,long,PRODUCT,Voyager,1,0.21,29
+hn,AlphaGo,long,PRODUCT,Turtles,1,0.21,30
+hn,AlphaGo,long,PRODUCT,Trident D5,1,0.21,31
+hn,AlphaGo,long,PRODUCT,Timeful,1,0.21,32
+hn,AlphaGo,long,PRODUCT,Tier 1,1,0.21,33
+hn,AlphaGo,long,PRODUCT,Thunderbird,1,0.21,34
+hn,AlphaGo,long,PRODUCT,Three Laws,1,0.21,35
+hn,AlphaGo,long,PRODUCT,Termites,1,0.21,36
+hn,AlphaGo,long,PRODUCT,TensorFlow Résumé/CV,1,0.21,37
+hn,AlphaGo,long,PRODUCT,TI-89,1,0.21,38
+hn,AlphaGo,long,PRODUCT,TI-82,1,0.21,39
+hn,AlphaGo,long,PRODUCT,Sweetspots,1,0.21,40
+hn,ChatGPT,before,ORG,AI,1914,171.23,1
+hn,ChatGPT,before,ORG,Google,329,29.43,2
+hn,ChatGPT,before,ORG,ML,266,23.8,3
+hn,ChatGPT,before,ORG,AGI,154,13.78,4
+hn,ChatGPT,before,ORG,GPT-3,137,12.26,5
+hn,ChatGPT,before,ORG,AI/ML,119,10.65,6
+hn,ChatGPT,before,ORG,Microsoft,117,10.47,7
+hn,ChatGPT,before,ORG,Copilot,94,8.41,8
+hn,ChatGPT,before,ORG,GPU,88,7.87,9
+hn,ChatGPT,before,ORG,Apple,80,7.16,10
+hn,ChatGPT,before,ORG,Amazon,69,6.17,11
+hn,ChatGPT,before,ORG,API,68,6.08,12
+hn,ChatGPT,before,ORG,Stable Diffusion,60,5.37,13
+hn,ChatGPT,before,ORG,UI,56,5.01,14
+hn,ChatGPT,before,ORG,ML/AI,56,5.01,15
+hn,ChatGPT,before,ORG,IP,54,4.83,16
+hn,ChatGPT,before,ORG,Meta,53,4.74,17
+hn,ChatGPT,before,ORG,AWS,49,4.38,18
+hn,ChatGPT,before,ORG,Tesla,48,4.29,19
+hn,ChatGPT,before,ORG,OpenAI,47,4.2,20
+hn,ChatGPT,before,ORG,EU,44,3.94,21
+hn,ChatGPT,before,ORG,EA,43,3.85,22
+hn,ChatGPT,before,ORG,TikTok,41,3.67,23
+hn,ChatGPT,before,ORG,GitHub,40,3.58,24
+hn,ChatGPT,before,ORG,Stability AI,37,3.31,25
+hn,ChatGPT,before,ORG,Alexa,37,3.31,26
+hn,ChatGPT,before,ORG,AMD,33,2.95,27
+hn,ChatGPT,before,ORG,Wikipedia,29,2.59,28
+hn,ChatGPT,before,ORG,IMHO,29,2.59,29
+hn,ChatGPT,before,ORG,Disney,29,2.59,30
+hn,ChatGPT,before,ORG,YouTube,28,2.5,31
+hn,ChatGPT,before,ORG,Turing,27,2.42,32
+hn,ChatGPT,before,ORG,NLP,27,2.42,33
+hn,ChatGPT,before,ORG,Intel,27,2.42,34
+hn,ChatGPT,before,ORG,GPT3,27,2.42,35
+hn,ChatGPT,before,ORG,GPT,27,2.42,36
+hn,ChatGPT,before,ORG,GPL,27,2.42,37
+hn,ChatGPT,before,ORG,SQL,26,2.33,38
+hn,ChatGPT,before,ORG,REMOTE,26,2.33,39
+hn,ChatGPT,before,ORG,MIT,26,2.33,40
+hn,ChatGPT,before,GPE,AI,6655,595.37,1
+hn,ChatGPT,before,GPE,US,187,16.73,2
+hn,ChatGPT,before,GPE,China,96,8.59,3
+hn,ChatGPT,before,GPE,Nvidia,61,5.46,4
+hn,ChatGPT,before,GPE,UK,31,2.77,5
+hn,ChatGPT,before,GPE,React,31,2.77,6
+hn,ChatGPT,before,GPE,OpenAI,26,2.33,7
+hn,ChatGPT,before,GPE,Github,24,2.15,8
+hn,ChatGPT,before,GPE,France,24,2.15,9
+hn,ChatGPT,before,GPE,Canada,24,2.15,10
+hn,ChatGPT,before,GPE,San Francisco,20,1.79,11
+hn,ChatGPT,before,GPE,London,20,1.79,12
+hn,ChatGPT,before,GPE,Japan,20,1.79,13
+hn,ChatGPT,before,GPE,USA,19,1.7,14
+hn,ChatGPT,before,GPE,Ukraine,18,1.61,15
+hn,ChatGPT,before,GPE,Russia,18,1.61,16
+hn,ChatGPT,before,GPE,U.S,17,1.52,17
+hn,ChatGPT,before,GPE,India,17,1.52,18
+hn,ChatGPT,before,GPE,Netflix,16,1.43,19
+hn,ChatGPT,before,GPE,Marcus,16,1.43,20
+hn,ChatGPT,before,GPE,Taiwan,15,1.34,21
+hn,ChatGPT,before,GPE,Australia,15,1.34,22
+hn,ChatGPT,before,GPE,Hollywood,14,1.25,23
+hn,ChatGPT,before,GPE,America,14,1.25,24
+hn,ChatGPT,before,GPE,United States,13,1.16,25
+hn,ChatGPT,before,GPE,California,13,1.16,26
+hn,ChatGPT,before,GPE,n’t,12,1.07,27
+hn,ChatGPT,before,GPE,Spotify,12,1.07,28
+hn,ChatGPT,before,GPE,Python,12,1.07,29
+hn,ChatGPT,before,GPE,Germany,12,1.07,30
+hn,ChatGPT,before,GPE,Boston,12,1.07,31
+hn,ChatGPT,before,GPE,VR,11,0.98,32
+hn,ChatGPT,before,GPE,Strong,11,0.98,33
+hn,ChatGPT,before,GPE,SF,11,0.98,34
+hn,ChatGPT,before,GPE,Node.js,10,0.89,35
+hn,ChatGPT,before,GPE,MS,9,0.81,36
+hn,ChatGPT,before,GPE,Italy,9,0.81,37
+hn,ChatGPT,before,GPE,Chicago,9,0.81,38
+hn,ChatGPT,before,GPE,Reddit,8,0.72,39
+hn,ChatGPT,before,GPE,NY,8,0.72,40
+hn,ChatGPT,before,WORK_OF_ART,AI,184,16.46,1
+hn,ChatGPT,before,WORK_OF_ART,PhD,35,3.13,2
+hn,ChatGPT,before,WORK_OF_ART,VR,21,1.88,3
+hn,ChatGPT,before,WORK_OF_ART,Picasso,10,0.89,4
+hn,ChatGPT,before,WORK_OF_ART,Star Trek,9,0.81,5
+hn,ChatGPT,before,WORK_OF_ART,Terminator,7,0.63,6
+hn,ChatGPT,before,WORK_OF_ART,Deep Learning,7,0.63,7
+hn,ChatGPT,before,WORK_OF_ART,Bible,7,0.63,8
+hn,ChatGPT,before,WORK_OF_ART,Waymo,6,0.54,9
+hn,ChatGPT,before,WORK_OF_ART,Stable Diffusion,6,0.54,10
+hn,ChatGPT,before,WORK_OF_ART,Ph.D,5,0.45,11
+hn,ChatGPT,before,WORK_OF_ART,Synthetic AI,4,0.36,12
+hn,ChatGPT,before,WORK_OF_ART,Product of the Year award * Served,4,0.36,13
+hn,ChatGPT,before,WORK_OF_ART,AI/ML,4,0.36,14
+hn,ChatGPT,before,WORK_OF_ART,AI Safety,4,0.36,15
+hn,ChatGPT,before,WORK_OF_ART,Science,3,0.27,16
+hn,ChatGPT,before,WORK_OF_ART,Nobel,3,0.27,17
+hn,ChatGPT,before,WORK_OF_ART,Matrix,3,0.27,18
+hn,ChatGPT,before,WORK_OF_ART,Linear Algebra,3,0.27,19
+hn,ChatGPT,before,WORK_OF_ART,Generative AI,3,0.27,20
+hn,ChatGPT,before,WORK_OF_ART,AI Grant,3,0.27,21
+hn,ChatGPT,before,WORK_OF_ART,VR/AR,2,0.18,22
+hn,ChatGPT,before,WORK_OF_ART,Text Formatting: Human,2,0.18,23
+hn,ChatGPT,before,WORK_OF_ART,Starry Night,2,0.18,24
+hn,ChatGPT,before,WORK_OF_ART,Roomba,2,0.18,25
+hn,ChatGPT,before,WORK_OF_ART,Prompt Engineering,2,0.18,26
+hn,ChatGPT,before,WORK_OF_ART,Open,2,0.18,27
+hn,ChatGPT,before,WORK_OF_ART,Moore's Law,2,0.18,28
+hn,ChatGPT,before,WORK_OF_ART,Mona Lisa,2,0.18,29
+hn,ChatGPT,before,WORK_OF_ART,Midjourney,2,0.18,30
+hn,ChatGPT,before,WORK_OF_ART,Machine Learning,2,0.18,31
+hn,ChatGPT,before,WORK_OF_ART,Jeopardy,2,0.18,32
+hn,ChatGPT,before,WORK_OF_ART,Hey Siri,2,0.18,33
+hn,ChatGPT,before,WORK_OF_ART,Hey Google,2,0.18,34
+hn,ChatGPT,before,WORK_OF_ART,Explore All Current Openings,2,0.18,35
+hn,ChatGPT,before,WORK_OF_ART,Eradication of Difference,2,0.18,36
+hn,ChatGPT,before,WORK_OF_ART,Created by AI,2,0.18,37
+hn,ChatGPT,before,WORK_OF_ART,Computer Science,2,0.18,38
+hn,ChatGPT,before,WORK_OF_ART,Artificial Intelligence: A Modern Approach,2,0.18,39
+hn,ChatGPT,before,WORK_OF_ART,Artificial Intelligence,2,0.18,40
+hn,ChatGPT,before,PERSON,Twitter,111,9.93,1
+hn,ChatGPT,before,PERSON,Midjourney,55,4.92,2
+hn,ChatGPT,before,PERSON,Stable Diffusion,48,4.29,3
+hn,ChatGPT,before,PERSON,Java,42,3.76,4
+hn,ChatGPT,before,PERSON,devs,41,3.67,5
+hn,ChatGPT,before,PERSON,Copilot,36,3.22,6
+hn,ChatGPT,before,PERSON,Remote,35,3.13,7
+hn,ChatGPT,before,PERSON,OpenAI,32,2.86,8
+hn,ChatGPT,before,PERSON,Email,30,2.68,9
+hn,ChatGPT,before,PERSON,Tesla,24,2.15,10
+hn,ChatGPT,before,PERSON,Getty,22,1.97,11
+hn,ChatGPT,before,PERSON,Elon Musk,22,1.97,12
+hn,ChatGPT,before,PERSON,C++,22,1.97,13
+hn,ChatGPT,before,PERSON,Steve Jobs,19,1.7,14
+hn,ChatGPT,before,PERSON,Docker,18,1.61,15
+hn,ChatGPT,before,PERSON,Generative AI,17,1.52,16
+hn,ChatGPT,before,PERSON,Machine Learning,15,1.34,17
+hn,ChatGPT,before,PERSON,Gmail,14,1.25,18
+hn,ChatGPT,before,PERSON,CoPilot,14,1.25,19
+hn,ChatGPT,before,PERSON,Linux,13,1.16,20
+hn,ChatGPT,before,PERSON,LeCun,13,1.16,21
+hn,ChatGPT,before,PERSON,Javascript,13,1.16,22
+hn,ChatGPT,before,PERSON,Kafka,12,1.07,23
+hn,ChatGPT,before,PERSON,Joe Rogan,12,1.07,24
+hn,ChatGPT,before,PERSON,Gary Marcus,12,1.07,25
+hn,ChatGPT,before,PERSON,Watson,11,0.98,26
+hn,ChatGPT,before,PERSON,Django,11,0.98,27
+hn,ChatGPT,before,PERSON,Andrej Karpathy,11,0.98,28
+hn,ChatGPT,before,PERSON,Sam Altman,10,0.89,29
+hn,ChatGPT,before,PERSON,Nah,10,0.89,30
+hn,ChatGPT,before,PERSON,Cloud,10,0.89,31
+hn,ChatGPT,before,PERSON,Youtube,9,0.81,32
+hn,ChatGPT,before,PERSON,Warhol,9,0.81,33
+hn,ChatGPT,before,PERSON,Python,9,0.81,34
+hn,ChatGPT,before,PERSON,Mickey Mouse,9,0.81,35
+hn,ChatGPT,before,PERSON,Meta AI,9,0.81,36
+hn,ChatGPT,before,PERSON,Chrome,9,0.81,37
+hn,ChatGPT,before,PERSON,Van Gogh,8,0.72,38
+hn,ChatGPT,before,PERSON,Shakespeare,8,0.72,39
+hn,ChatGPT,before,PERSON,Pixel,8,0.72,40
+hn,ChatGPT,before,PRODUCT,Photoshop,41,3.67,1
+hn,ChatGPT,before,PRODUCT,GitHub,32,2.86,2
+hn,ChatGPT,before,PRODUCT,Stable Diffusion,26,2.33,3
+hn,ChatGPT,before,PRODUCT,VC,21,1.88,4
+hn,ChatGPT,before,PRODUCT,YouTube,13,1.16,5
+hn,ChatGPT,before,PRODUCT,CA,13,1.16,6
+hn,ChatGPT,before,PRODUCT,100x,12,1.07,7
+hn,ChatGPT,before,PRODUCT,Youtube,8,0.72,8
+hn,ChatGPT,before,PRODUCT,Excel,7,0.63,9
+hn,ChatGPT,before,PRODUCT,Twitter,5,0.45,10
+hn,ChatGPT,before,PRODUCT,Linux,5,0.45,11
+hn,ChatGPT,before,PRODUCT,google,4,0.36,12
+hn,ChatGPT,before,PRODUCT,Windows,4,0.36,13
+hn,ChatGPT,before,PRODUCT,JS,4,0.36,14
+hn,ChatGPT,before,PRODUCT,Google Docs,4,0.36,15
+hn,ChatGPT,before,PRODUCT,DeepMind,4,0.36,16
+hn,ChatGPT,before,PRODUCT,CRM,4,0.36,17
+hn,ChatGPT,before,PRODUCT,Whisper,3,0.27,18
+hn,ChatGPT,before,PRODUCT,VS Code,3,0.27,19
+hn,ChatGPT,before,PRODUCT,Stable,3,0.27,20
+hn,ChatGPT,before,PRODUCT,Midjourney,3,0.27,21
+hn,ChatGPT,before,PRODUCT,MIDI,3,0.27,22
+hn,ChatGPT,before,PRODUCT,M1,3,0.27,23
+hn,ChatGPT,before,PRODUCT,LAION-5B,3,0.27,24
+hn,ChatGPT,before,PRODUCT,Discovery,3,0.27,25
+hn,ChatGPT,before,PRODUCT,CG,3,0.27,26
+hn,ChatGPT,before,PRODUCT,minima,2,0.18,27
+hn,ChatGPT,before,PRODUCT,X-Ray,2,0.18,28
+hn,ChatGPT,before,PRODUCT,Viagra,2,0.18,29
+hn,ChatGPT,before,PRODUCT,Thunderbird,2,0.18,30
+hn,ChatGPT,before,PRODUCT,Saturn,2,0.18,31
+hn,ChatGPT,before,PRODUCT,Q3,2,0.18,32
+hn,ChatGPT,before,PRODUCT,Notion,2,0.18,33
+hn,ChatGPT,before,PRODUCT,Model 3,2,0.18,34
+hn,ChatGPT,before,PRODUCT,Model,2,0.18,35
+hn,ChatGPT,before,PRODUCT,Metaverse,2,0.18,36
+hn,ChatGPT,before,PRODUCT,Matrix,2,0.18,37
+hn,ChatGPT,before,PRODUCT,Mapbox,2,0.18,38
+hn,ChatGPT,before,PRODUCT,Magic,2,0.18,39
+hn,ChatGPT,before,PRODUCT,M12,2,0.18,40
+hn,ChatGPT,before,LOC,Europe,26,2.33,1
+hn,ChatGPT,before,LOC,Earth,22,1.97,2
+hn,ChatGPT,before,LOC,Silicon Valley,16,1.43,3
+hn,ChatGPT,before,LOC,Mars,14,1.25,4
+hn,ChatGPT,before,LOC,Windows,12,1.07,5
+hn,ChatGPT,before,LOC,Africa,7,0.63,6
+hn,ChatGPT,before,LOC,North America,6,0.54,7
+hn,ChatGPT,before,LOC,Bay Area,6,0.54,8
+hn,ChatGPT,before,LOC,Galactica,5,0.45,9
+hn,ChatGPT,before,LOC,West,4,0.36,10
+hn,ChatGPT,before,LOC,NYC,4,0.36,11
+hn,ChatGPT,before,LOC,Atlantic,4,0.36,12
+hn,ChatGPT,before,LOC,SF Peninsula,3,0.27,13
+hn,ChatGPT,before,LOC,SF Bay Area,3,0.27,14
+hn,ChatGPT,before,LOC,Northern California/Mountain View/,3,0.27,15
+hn,ChatGPT,before,LOC,Asia,3,0.27,16
+hn,ChatGPT,before,LOC,watts,2,0.18,17
+hn,ChatGPT,before,LOC,south america,2,0.18,18
+hn,ChatGPT,before,LOC,WebRTC,2,0.18,19
+hn,ChatGPT,before,LOC,Valley,2,0.18,20
+hn,ChatGPT,before,LOC,Silicon Valley Revenue,2,0.18,21
+hn,ChatGPT,before,LOC,Semantic,2,0.18,22
+hn,ChatGPT,before,LOC,Pirate Bay,2,0.18,23
+hn,ChatGPT,before,LOC,North Pole,2,0.18,24
+hn,ChatGPT,before,LOC,Google Photos,2,0.18,25
+hn,ChatGPT,before,LOC,Google Earth,2,0.18,26
+hn,ChatGPT,before,LOC,Duolingo,2,0.18,27
+hn,ChatGPT,before,LOC,Bosworth,2,0.18,28
+hn,ChatGPT,before,LOC,Alps,2,0.18,29
+hn,ChatGPT,before,LOC,west overtake,1,0.09,30
+hn,ChatGPT,before,LOC,south east,1,0.09,31
+hn,ChatGPT,before,LOC,pod bay doors,1,0.09,32
+hn,ChatGPT,before,LOC,mount Everest,1,0.09,33
+hn,ChatGPT,before,LOC,midwest,1,0.09,34
+hn,ChatGPT,before,LOC,bay area,1,0.09,35
+hn,ChatGPT,before,LOC,Yosemite,1,0.09,36
+hn,ChatGPT,before,LOC,Windows XP,1,0.09,37
+hn,ChatGPT,before,LOC,Windows 98,1,0.09,38
+hn,ChatGPT,before,LOC,Wild West,1,0.09,39
+hn,ChatGPT,before,LOC,Western USA,1,0.09,40
+hn,ChatGPT,before,LAW,Title 17,2,0.18,1
+hn,ChatGPT,before,LAW,chapter 10,1,0.09,2
+hn,ChatGPT,before,LAW,chapter 1,1,0.09,3
+hn,ChatGPT,before,LAW,Windows 10 and 11,1,0.09,4
+hn,ChatGPT,before,LAW,Textedit,1,0.09,5
+hn,ChatGPT,before,LAW,Tesla V100,1,0.09,6
+hn,ChatGPT,before,LAW,Startup,1,0.09,7
+hn,ChatGPT,before,LAW,"Sep 27, 2022",1,0.09,8
+hn,ChatGPT,before,LAW,"Sep 25, 2022",1,0.09,9
+hn,ChatGPT,before,LAW,"Sep 19, 2022",1,0.09,10
+hn,ChatGPT,before,LAW,Sep 18-21,1,0.09,11
+hn,ChatGPT,before,LAW,"Sep 17, 2022",1,0.09,12
+hn,ChatGPT,before,LAW,Section 5.2,1,0.09,13
+hn,ChatGPT,before,LAW,Section 23,1,0.09,14
+hn,ChatGPT,before,LAW,Lisp or MDL,1,0.09,15
+hn,ChatGPT,before,LAW,Lerning 2 Code,1,0.09,16
+hn,ChatGPT,before,LAW,Fortune 500,1,0.09,17
+hn,ChatGPT,before,LAW,FICO-Google Explainable Machine Learning Challenge Location,1,0.09,18
+hn,ChatGPT,before,LAW,FICO-Google Explainable Machine Learning Challenge * Intuitive,1,0.09,19
+hn,ChatGPT,before,LAW,CreativeML Open RAIL M License,1,0.09,20
+hn,ChatGPT,before,LAW,Chapter 9,1,0.09,21
+hn,ChatGPT,before,LAW,Chapter 3,1,0.09,22
+hn,ChatGPT,before,LAW,Chapter 12,1,0.09,23
+hn,ChatGPT,before,LAW,Chapter 11,1,0.09,24
+hn,ChatGPT,before,LAW,Cambrian Explosion,1,0.09,25
+hn,ChatGPT,before,LAW,Bubble 1.0,1,0.09,26
+hn,ChatGPT,before,LAW,Bret Victor,1,0.09,27
+hn,ChatGPT,before,LAW,Article -> the a,1,0.09,28
+hn,ChatGPT,before,LAW,Apollo 11,1,0.09,29
+hn,ChatGPT,before,LAW,AR/VR,1,0.09,30
+hn,ChatGPT,before,LAW,"""The Mother of All Demos",1,0.09,31
+hn,ChatGPT,before,LAW,"""Solutions Hub",1,0.09,32
+hn,ChatGPT,before,LAW,"""Levels/depth",1,0.09,33
+hn,ChatGPT,before,LAW,"""Adjective-Profession-Name",1,0.09,34
+hn,ChatGPT,before,NORP,Chinese,55,4.92,1
+hn,ChatGPT,before,NORP,Tesla,31,2.77,2
+hn,ChatGPT,before,NORP,American,28,2.5,3
+hn,ChatGPT,before,NORP,German,16,1.43,4
+hn,ChatGPT,before,NORP,Stockfish,14,1.25,5
+hn,ChatGPT,before,NORP,Japanese,13,1.16,6
+hn,ChatGPT,before,NORP,French,12,1.07,7
+hn,ChatGPT,before,NORP,Americans,12,1.07,8
+hn,ChatGPT,before,NORP,creepy,10,0.89,9
+hn,ChatGPT,before,NORP,Tiktok,10,0.89,10
+hn,ChatGPT,before,NORP,English,9,0.81,11
+hn,ChatGPT,before,NORP,European,8,0.72,12
+hn,ChatGPT,before,NORP,Windows,7,0.63,13
+hn,ChatGPT,before,NORP,Russian,7,0.63,14
+hn,ChatGPT,before,NORP,Prolog,7,0.63,15
+hn,ChatGPT,before,NORP,Spanish,6,0.54,16
+hn,ChatGPT,before,NORP,C++,6,0.54,17
+hn,ChatGPT,before,NORP,scan,5,0.45,18
+hn,ChatGPT,before,NORP,clinicians,5,0.45,19
+hn,ChatGPT,before,NORP,Obsidian,5,0.45,20
+hn,ChatGPT,before,NORP,Dutch,5,0.45,21
+hn,ChatGPT,before,NORP,Asian,5,0.45,22
+hn,ChatGPT,before,NORP,chinese,4,0.36,23
+hn,ChatGPT,before,NORP,OnlyFans,4,0.36,24
+hn,ChatGPT,before,NORP,Jews,4,0.36,25
+hn,ChatGPT,before,NORP,GPL,4,0.36,26
+hn,ChatGPT,before,NORP,Canadian,4,0.36,27
+hn,ChatGPT,before,NORP,African,4,0.36,28
+hn,ChatGPT,before,NORP,singularitarian,3,0.27,29
+hn,ChatGPT,before,NORP,Russians,3,0.27,30
+hn,ChatGPT,before,NORP,Romans,3,0.27,31
+hn,ChatGPT,before,NORP,Roman,3,0.27,32
+hn,ChatGPT,before,NORP,Rembrandt,3,0.27,33
+hn,ChatGPT,before,NORP,Reddit,3,0.27,34
+hn,ChatGPT,before,NORP,Polish,3,0.27,35
+hn,ChatGPT,before,NORP,Palestinian,3,0.27,36
+hn,ChatGPT,before,NORP,Martian,3,0.27,37
+hn,ChatGPT,before,NORP,Luddite,3,0.27,38
+hn,ChatGPT,before,NORP,Israeli,3,0.27,39
+hn,ChatGPT,before,NORP,Indian,3,0.27,40
+hn,ChatGPT,before,EVENT,AI Day,6,0.54,1
+hn,ChatGPT,before,EVENT,Résumé/CV,4,0.36,2
+hn,ChatGPT,before,EVENT,WWII,3,0.27,3
+hn,ChatGPT,before,EVENT,AI War and How to Win It,3,0.27,4
+hn,ChatGPT,before,EVENT,Industrial Revolution,2,0.18,5
+hn,ChatGPT,before,EVENT,Cold War,2,0.18,6
+hn,ChatGPT,before,EVENT,AI revolution,2,0.18,7
+hn,ChatGPT,before,EVENT,AI day,2,0.18,8
+hn,ChatGPT,before,EVENT,AI Revolution,2,0.18,9
+hn,ChatGPT,before,EVENT,post-Deep Blue,1,0.09,10
+hn,ChatGPT,before,EVENT,cold war,1,0.09,11
+hn,ChatGPT,before,EVENT,Years War,1,0.09,12
+hn,ChatGPT,before,EVENT,World War Two,1,0.09,13
+hn,ChatGPT,before,EVENT,World War 3,1,0.09,14
+hn,ChatGPT,before,EVENT,World Series,1,0.09,15
+hn,ChatGPT,before,EVENT,Wiimote,1,0.09,16
+hn,ChatGPT,before,EVENT,Watergate,1,0.09,17
+hn,ChatGPT,before,EVENT,Twenty-First Century,1,0.09,18
+hn,ChatGPT,before,EVENT,Title II,1,0.09,19
+hn,ChatGPT,before,EVENT,Three Laws of Robotics,1,0.09,20
+hn,ChatGPT,before,EVENT,Summer Olympics,1,0.09,21
+hn,ChatGPT,before,EVENT,SublimeText 4,1,0.09,22
+hn,ChatGPT,before,EVENT,StarCraft II,1,0.09,23
+hn,ChatGPT,before,EVENT,Revolution of Our Times,1,0.09,24
+hn,ChatGPT,before,EVENT,Reformation ad Revolution,1,0.09,25
+hn,ChatGPT,before,EVENT,Peace War and Marooned,1,0.09,26
+hn,ChatGPT,before,EVENT,Operation Went,1,0.09,27
+hn,ChatGPT,before,EVENT,No/Low-Code,1,0.09,28
+hn,ChatGPT,before,EVENT,No-Code/Low-Code,1,0.09,29
+hn,ChatGPT,before,EVENT,Long War 1914–1945,1,0.09,30
+hn,ChatGPT,before,EVENT,Hugo,1,0.09,31
+hn,ChatGPT,before,EVENT,Great Blackout,1,0.09,32
+hn,ChatGPT,before,EVENT,Grand Theft Auto,1,0.09,33
+hn,ChatGPT,before,EVENT,French Revolution,1,0.09,34
+hn,ChatGPT,before,EVENT,Epic Games Store,1,0.09,35
+hn,ChatGPT,before,EVENT,Epic Games,1,0.09,36
+hn,ChatGPT,before,EVENT,Cold War 2.0,1,0.09,37
+hn,ChatGPT,before,EVENT,Catalytic Nuclear War,1,0.09,38
+hn,ChatGPT,before,EVENT,Black Friday/Cyber Monday,1,0.09,39
+hn,ChatGPT,before,EVENT,Black Friday,1,0.09,40
+hn,ChatGPT,immediate,GPE,AI,4758,396.5,1
+hn,ChatGPT,immediate,GPE,US,113,9.42,2
+hn,ChatGPT,immediate,GPE,OpenAI,110,9.17,3
+hn,ChatGPT,immediate,GPE,China,39,3.25,4
+hn,ChatGPT,immediate,GPE,Reddit,29,2.42,5
+hn,ChatGPT,immediate,GPE,UK,26,2.17,6
+hn,ChatGPT,immediate,GPE,React,21,1.75,7
+hn,ChatGPT,immediate,GPE,n’t,19,1.58,8
+hn,ChatGPT,immediate,GPE,Sydney,19,1.58,9
+hn,ChatGPT,immediate,GPE,MS,19,1.58,10
+hn,ChatGPT,immediate,GPE,Russia,17,1.42,11
+hn,ChatGPT,immediate,GPE,Nvidia,16,1.33,12
+hn,ChatGPT,immediate,GPE,Github,15,1.25,13
+hn,ChatGPT,immediate,GPE,U.S,14,1.17,14
+hn,ChatGPT,immediate,GPE,Linux,14,1.17,15
+hn,ChatGPT,immediate,GPE,India,14,1.17,16
+hn,ChatGPT,immediate,GPE,America,14,1.17,17
+hn,ChatGPT,immediate,GPE,Ukraine,13,1.08,18
+hn,ChatGPT,immediate,GPE,Spotify,13,1.08,19
+hn,ChatGPT,immediate,GPE,Python,13,1.08,20
+hn,ChatGPT,immediate,GPE,United States,12,1.0,21
+hn,ChatGPT,immediate,GPE,Netflix,12,1.0,22
+hn,ChatGPT,immediate,GPE,France,12,1.0,23
+hn,ChatGPT,immediate,GPE,Germany,11,0.92,24
+hn,ChatGPT,immediate,GPE,VRAM,10,0.83,25
+hn,ChatGPT,immediate,GPE,London,10,0.83,26
+hn,ChatGPT,immediate,GPE,Japan,10,0.83,27
+hn,ChatGPT,immediate,GPE,Canada,10,0.83,28
+hn,ChatGPT,immediate,GPE,SF,9,0.75,29
+hn,ChatGPT,immediate,GPE,Quora,9,0.75,30
+hn,ChatGPT,immediate,GPE,LinkedIn,9,0.75,31
+hn,ChatGPT,immediate,GPE,Hollywood,9,0.75,32
+hn,ChatGPT,immediate,GPE,Boston,9,0.75,33
+hn,ChatGPT,immediate,GPE,Australia,9,0.75,34
+hn,ChatGPT,immediate,GPE,Skynet,8,0.67,35
+hn,ChatGPT,immediate,GPE,San Francisco,8,0.67,36
+hn,ChatGPT,immediate,GPE,VR,7,0.58,37
+hn,ChatGPT,immediate,GPE,Paris,7,0.58,38
+hn,ChatGPT,immediate,GPE,New York City,7,0.58,39
+hn,ChatGPT,immediate,GPE,ML,7,0.58,40
+hn,ChatGPT,immediate,PERSON,OpenAI,172,14.33,1
+hn,ChatGPT,immediate,PERSON,Bing,133,11.08,2
+hn,ChatGPT,immediate,PERSON,Twitter,46,3.83,3
+hn,ChatGPT,immediate,PERSON,devs,32,2.67,4
+hn,ChatGPT,immediate,PERSON,Java,28,2.33,5
+hn,ChatGPT,immediate,PERSON,Stable Diffusion,27,2.25,6
+hn,ChatGPT,immediate,PERSON,Bard,22,1.83,7
+hn,ChatGPT,immediate,PERSON,Midjourney,21,1.75,8
+hn,ChatGPT,immediate,PERSON,Elon Musk,19,1.58,9
+hn,ChatGPT,immediate,PERSON,GPT-4,18,1.5,10
+hn,ChatGPT,immediate,PERSON,C++,18,1.5,11
+hn,ChatGPT,immediate,PERSON,Python,17,1.42,12
+hn,ChatGPT,immediate,PERSON,Sam Altman,16,1.33,13
+hn,ChatGPT,immediate,PERSON,Copilot,16,1.33,14
+hn,ChatGPT,immediate,PERSON,openAI,14,1.17,15
+hn,ChatGPT,immediate,PERSON,RL,14,1.17,16
+hn,ChatGPT,immediate,PERSON,Javascript,14,1.17,17
+hn,ChatGPT,immediate,PERSON,Bing AI,14,1.17,18
+hn,ChatGPT,immediate,PERSON,Wolfram Alpha,13,1.08,19
+hn,ChatGPT,immediate,PERSON,Docker,13,1.08,20
+hn,ChatGPT,immediate,PERSON,Chrome,13,1.08,21
+hn,ChatGPT,immediate,PERSON,Bitcoin,13,1.08,22
+hn,ChatGPT,immediate,PERSON,al,12,1.0,23
+hn,ChatGPT,immediate,PERSON,Remote,12,1.0,24
+hn,ChatGPT,immediate,PERSON,Linux,12,1.0,25
+hn,ChatGPT,immediate,PERSON,Generative AI,12,1.0,26
+hn,ChatGPT,immediate,PERSON,Chat GPT,12,1.0,27
+hn,ChatGPT,immediate,PERSON,Shakespeare,11,0.92,28
+hn,ChatGPT,immediate,PERSON,Paul Graham,11,0.92,29
+hn,ChatGPT,immediate,PERSON,Machine Learning,11,0.92,30
+hn,ChatGPT,immediate,PERSON,JSON,11,0.92,31
+hn,ChatGPT,immediate,PERSON,Gmail,11,0.92,32
+hn,ChatGPT,immediate,PERSON,Donald Trump,11,0.92,33
+hn,ChatGPT,immediate,PERSON,Blockchain,11,0.92,34
+hn,ChatGPT,immediate,PERSON,Watson,10,0.83,35
+hn,ChatGPT,immediate,PERSON,Seinfeld,10,0.83,36
+hn,ChatGPT,immediate,PERSON,Markov,10,0.83,37
+hn,ChatGPT,immediate,PERSON,Tesla,9,0.75,38
+hn,ChatGPT,immediate,PERSON,Hitler,9,0.75,39
+hn,ChatGPT,immediate,PERSON,Whisper,8,0.67,40
+hn,ChatGPT,immediate,ORG,AI,1326,110.5,1
+hn,ChatGPT,immediate,ORG,Google,727,60.58,2
+hn,ChatGPT,immediate,ORG,GPT,271,22.58,3
+hn,ChatGPT,immediate,ORG,Microsoft,225,18.75,4
+hn,ChatGPT,immediate,ORG,ML,165,13.75,5
+hn,ChatGPT,immediate,ORG,LLM,151,12.58,6
+hn,ChatGPT,immediate,ORG,OpenAI,150,12.5,7
+hn,ChatGPT,immediate,ORG,API,147,12.25,8
+hn,ChatGPT,immediate,ORG,GPT-3,142,11.83,9
+hn,ChatGPT,immediate,ORG,ChatGPT,121,10.08,10
+hn,ChatGPT,immediate,ORG,AGI,103,8.58,11
+hn,ChatGPT,immediate,ORG,SEO,88,7.33,12
+hn,ChatGPT,immediate,ORG,Apple,84,7.0,13
+hn,ChatGPT,immediate,ORG,Wikipedia,64,5.33,14
+hn,ChatGPT,immediate,ORG,UI,55,4.58,15
+hn,ChatGPT,immediate,ORG,GPT3,55,4.58,16
+hn,ChatGPT,immediate,ORG,Amazon,55,4.58,17
+hn,ChatGPT,immediate,ORG,GPU,51,4.25,18
+hn,ChatGPT,immediate,ORG,AI/ML,51,4.25,19
+hn,ChatGPT,immediate,ORG,Copilot,43,3.58,20
+hn,ChatGPT,immediate,ORG,Chatgpt,41,3.42,21
+hn,ChatGPT,immediate,ORG,ML/AI,40,3.33,22
+hn,ChatGPT,immediate,ORG,Turing,39,3.25,23
+hn,ChatGPT,immediate,ORG,NLP,36,3.0,24
+hn,ChatGPT,immediate,ORG,IP,35,2.92,25
+hn,ChatGPT,immediate,ORG,Hacker News,35,2.92,26
+hn,ChatGPT,immediate,ORG,google,28,2.33,27
+hn,ChatGPT,immediate,ORG,Tesla,28,2.33,28
+hn,ChatGPT,immediate,ORG,StackOverflow,28,2.33,29
+hn,ChatGPT,immediate,ORG,Stable Diffusion,28,2.33,30
+hn,ChatGPT,immediate,ORG,GitHub,28,2.33,31
+hn,ChatGPT,immediate,ORG,EU,28,2.33,32
+hn,ChatGPT,immediate,ORG,AWS,26,2.17,33
+hn,ChatGPT,immediate,ORG,Google Search,25,2.08,34
+hn,ChatGPT,immediate,ORG,CS,25,2.08,35
+hn,ChatGPT,immediate,ORG,Alexa,25,2.08,36
+hn,ChatGPT,immediate,ORG,BS,24,2.0,37
+hn,ChatGPT,immediate,ORG,YouTube,23,1.92,38
+hn,ChatGPT,immediate,ORG,Meta,23,1.92,39
+hn,ChatGPT,immediate,ORG,IMHO,23,1.92,40
+hn,ChatGPT,immediate,WORK_OF_ART,AI,123,10.25,1
+hn,ChatGPT,immediate,WORK_OF_ART,PhD,23,1.92,2
+hn,ChatGPT,immediate,WORK_OF_ART,Waymo,8,0.67,3
+hn,ChatGPT,immediate,WORK_OF_ART,VR,8,0.67,4
+hn,ChatGPT,immediate,WORK_OF_ART,Star Trek,6,0.5,5
+hn,ChatGPT,immediate,WORK_OF_ART,Love,5,0.42,6
+hn,ChatGPT,immediate,WORK_OF_ART,Terminator,3,0.25,7
+hn,ChatGPT,immediate,WORK_OF_ART,Hamlet,3,0.25,8
+hn,ChatGPT,immediate,WORK_OF_ART,Bible,3,0.25,9
+hn,ChatGPT,immediate,WORK_OF_ART,a Children’s Book in a Weekend,2,0.17,10
+hn,ChatGPT,immediate,WORK_OF_ART,Year of Text-to-Everything,2,0.17,11
+hn,ChatGPT,immediate,WORK_OF_ART,Star Trek: The Next Generation,2,0.17,12
+hn,ChatGPT,immediate,WORK_OF_ART,Star Trek TNG,2,0.17,13
+hn,ChatGPT,immediate,WORK_OF_ART,Stack Overflow,2,0.17,14
+hn,ChatGPT,immediate,WORK_OF_ART,Product of the Year award * Served,2,0.17,15
+hn,ChatGPT,immediate,WORK_OF_ART,Picasso,2,0.17,16
+hn,ChatGPT,immediate,WORK_OF_ART,Open,2,0.17,17
+hn,ChatGPT,immediate,WORK_OF_ART,Metamorphosis of Prime Intellect,2,0.17,18
+hn,ChatGPT,immediate,WORK_OF_ART,Matrix,2,0.17,19
+hn,ChatGPT,immediate,WORK_OF_ART,MBA,2,0.17,20
+hn,ChatGPT,immediate,WORK_OF_ART,Learning,2,0.17,21
+hn,ChatGPT,immediate,WORK_OF_ART,Hitchhiker's Guide,2,0.17,22
+hn,ChatGPT,immediate,WORK_OF_ART,Hey Siri,2,0.17,23
+hn,ChatGPT,immediate,WORK_OF_ART,Google,2,0.17,24
+hn,ChatGPT,immediate,WORK_OF_ART,GPT3,2,0.17,25
+hn,ChatGPT,immediate,WORK_OF_ART,Deep Blue,2,0.17,26
+hn,ChatGPT,immediate,WORK_OF_ART,Content-Type,2,0.17,27
+hn,ChatGPT,immediate,WORK_OF_ART,Bitter Lesson,2,0.17,28
+hn,ChatGPT,immediate,WORK_OF_ART,All You Need,2,0.17,29
+hn,ChatGPT,immediate,WORK_OF_ART,Accenture,2,0.17,30
+hn,ChatGPT,immediate,WORK_OF_ART,the_hard_bit,1,0.08,31
+hn,ChatGPT,immediate,WORK_OF_ART,node,1,0.08,32
+hn,ChatGPT,immediate,WORK_OF_ART,my Mad Max 2 Road Warrior,1,0.08,33
+hn,ChatGPT,immediate,WORK_OF_ART,gpt,1,0.08,34
+hn,ChatGPT,immediate,WORK_OF_ART,foo” File,1,0.08,35
+hn,ChatGPT,immediate,WORK_OF_ART,a ZX Spectrum,1,0.08,36
+hn,ChatGPT,immediate,WORK_OF_ART,a Nobel prize,1,0.08,37
+hn,ChatGPT,immediate,WORK_OF_ART,a Master,1,0.08,38
+hn,ChatGPT,immediate,WORK_OF_ART,a Happy New Year,1,0.08,39
+hn,ChatGPT,immediate,WORK_OF_ART,a Children’s Book,1,0.08,40
+hn,ChatGPT,immediate,PRODUCT,YouTube,22,1.83,1
+hn,ChatGPT,immediate,PRODUCT,GitHub,17,1.42,2
+hn,ChatGPT,immediate,PRODUCT,Photoshop,14,1.17,3
+hn,ChatGPT,immediate,PRODUCT,Stable Diffusion,13,1.08,4
+hn,ChatGPT,immediate,PRODUCT,VC,10,0.83,5
+hn,ChatGPT,immediate,PRODUCT,Linux,10,0.83,6
+hn,ChatGPT,immediate,PRODUCT,100x,9,0.75,7
+hn,ChatGPT,immediate,PRODUCT,Excel,7,0.58,8
+hn,ChatGPT,immediate,PRODUCT,DeepMind,7,0.58,9
+hn,ChatGPT,immediate,PRODUCT,JS,5,0.42,10
+hn,ChatGPT,immediate,PRODUCT,Youtube,4,0.33,11
+hn,ChatGPT,immediate,PRODUCT,VS Code,4,0.33,12
+hn,ChatGPT,immediate,PRODUCT,Sidney,4,0.33,13
+hn,ChatGPT,immediate,PRODUCT,Windows,3,0.25,14
+hn,ChatGPT,immediate,PRODUCT,Twitter,3,0.25,15
+hn,ChatGPT,immediate,PRODUCT,Sundar,3,0.25,16
+hn,ChatGPT,immediate,PRODUCT,Eclipse,3,0.25,17
+hn,ChatGPT,immediate,PRODUCT,CO2,3,0.25,18
+hn,ChatGPT,immediate,PRODUCT,gur,2,0.17,19
+hn,ChatGPT,immediate,PRODUCT,google,2,0.17,20
+hn,ChatGPT,immediate,PRODUCT,Whisper,2,0.17,21
+hn,ChatGPT,immediate,PRODUCT,Tide,2,0.17,22
+hn,ChatGPT,immediate,PRODUCT,Swift,2,0.17,23
+hn,ChatGPT,immediate,PRODUCT,Notes,2,0.17,24
+hn,ChatGPT,immediate,PRODUCT,Matrix,2,0.17,25
+hn,ChatGPT,immediate,PRODUCT,Maths,2,0.17,26
+hn,ChatGPT,immediate,PRODUCT,Magic,2,0.17,27
+hn,ChatGPT,immediate,PRODUCT,Maddox.ai,2,0.17,28
+hn,ChatGPT,immediate,PRODUCT,MI300,2,0.17,29
+hn,ChatGPT,immediate,PRODUCT,M1 Pro,2,0.17,30
+hn,ChatGPT,immediate,PRODUCT,M1,2,0.17,31
+hn,ChatGPT,immediate,PRODUCT,LAION-5B,2,0.17,32
+hn,ChatGPT,immediate,PRODUCT,JavaScript,2,0.17,33
+hn,ChatGPT,immediate,PRODUCT,Google Cloud,2,0.17,34
+hn,ChatGPT,immediate,PRODUCT,GPT3 API,2,0.17,35
+hn,ChatGPT,immediate,PRODUCT,Freud,2,0.17,36
+hn,ChatGPT,immediate,PRODUCT,F-16,2,0.17,37
+hn,ChatGPT,immediate,PRODUCT,Depends,2,0.17,38
+hn,ChatGPT,immediate,PRODUCT,ChatBots,2,0.17,39
+hn,ChatGPT,immediate,PRODUCT,CRM,2,0.17,40
+hn,ChatGPT,immediate,EVENT,WWII,4,0.33,1
+hn,ChatGPT,immediate,EVENT,Holocaust,3,0.25,2
+hn,ChatGPT,immediate,EVENT,World War II,2,0.17,3
+hn,ChatGPT,immediate,EVENT,~4-5 years,1,0.08,4
+hn,ChatGPT,immediate,EVENT,post-WWII years,1,0.08,5
+hn,ChatGPT,immediate,EVENT,leap years,1,0.08,6
+hn,ChatGPT,immediate,EVENT,World War 3,1,0.08,7
+hn,ChatGPT,immediate,EVENT,World Cup,1,0.08,8
+hn,ChatGPT,immediate,EVENT,VR/AR,1,0.08,9
+hn,ChatGPT,immediate,EVENT,Total War,1,0.08,10
+hn,ChatGPT,immediate,EVENT,Thirty Years War,1,0.08,11
+hn,ChatGPT,immediate,EVENT,Thanksgiving,1,0.08,12
+hn,ChatGPT,immediate,EVENT,Super Bowl,1,0.08,13
+hn,ChatGPT,immediate,EVENT,Stanley Cup,1,0.08,14
+hn,ChatGPT,immediate,EVENT,Résumé/CV,1,0.08,15
+hn,ChatGPT,immediate,EVENT,Recursive Games,1,0.08,16
+hn,ChatGPT,immediate,EVENT,Quiet Revolution to Make Government Data,1,0.08,17
+hn,ChatGPT,immediate,EVENT,Qatar World Cup,1,0.08,18
+hn,ChatGPT,immediate,EVENT,PromptCraft Open Source Tool,1,0.08,19
+hn,ChatGPT,immediate,EVENT,Post 2016,1,0.08,20
+hn,ChatGPT,immediate,EVENT,Perceptrons,1,0.08,21
+hn,ChatGPT,immediate,EVENT,Pelosi,1,0.08,22
+hn,ChatGPT,immediate,EVENT,New Year,1,0.08,23
+hn,ChatGPT,immediate,EVENT,MITS,1,0.08,24
+hn,ChatGPT,immediate,EVENT,International Cyber Cup,1,0.08,25
+hn,ChatGPT,immediate,EVENT,Inform years ago,1,0.08,26
+hn,ChatGPT,immediate,EVENT,II,1,0.08,27
+hn,ChatGPT,immediate,EVENT,Get/GetOne/Add/Update/Delete,1,0.08,28
+hn,ChatGPT,immediate,EVENT,Eternal September,1,0.08,29
+hn,ChatGPT,immediate,EVENT,Cup of Coffee Theory,1,0.08,30
+hn,ChatGPT,immediate,EVENT,Civ II,1,0.08,31
+hn,ChatGPT,immediate,EVENT,Chinese Room,1,0.08,32
+hn,ChatGPT,immediate,EVENT,Auspicious Year of the Rabbit,1,0.08,33
+hn,ChatGPT,immediate,EVENT,AI War Explained,1,0.08,34
+hn,ChatGPT,immediate,EVENT,AI War,1,0.08,35
+hn,ChatGPT,immediate,EVENT,AI Summer Festival,1,0.08,36
+hn,ChatGPT,immediate,EVENT,AI Revolution: The Road to Superintelligence,1,0.08,37
+hn,ChatGPT,immediate,EVENT,AI Revolution Has Begun,1,0.08,38
+hn,ChatGPT,immediate,EVENT,AI Revolution,1,0.08,39
+hn,ChatGPT,immediate,EVENT,AI Competition 2023,1,0.08,40
+hn,ChatGPT,immediate,LOC,Silicon Valley,14,1.17,1
+hn,ChatGPT,immediate,LOC,Earth,12,1.0,2
+hn,ChatGPT,immediate,LOC,Windows,11,0.92,3
+hn,ChatGPT,immediate,LOC,Europe,11,0.92,4
+hn,ChatGPT,immediate,LOC,Mars,8,0.67,5
+hn,ChatGPT,immediate,LOC,West,7,0.58,6
+hn,ChatGPT,immediate,LOC,Africa,6,0.5,7
+hn,ChatGPT,immediate,LOC,Valley,4,0.33,8
+hn,ChatGPT,immediate,LOC,Teams,4,0.33,9
+hn,ChatGPT,immediate,LOC,NYC,4,0.33,10
+hn,ChatGPT,immediate,LOC,Search,3,0.25,11
+hn,ChatGPT,immediate,LOC,Duolingo,3,0.25,12
+hn,ChatGPT,immediate,LOC,Northern California/Mountain View/,2,0.17,13
+hn,ChatGPT,immediate,LOC,Middle East,2,0.17,14
+hn,ChatGPT,immediate,LOC,Jupiter,2,0.17,15
+hn,ChatGPT,immediate,LOC,Google Photos,2,0.17,16
+hn,ChatGPT,immediate,LOC,Google AI,2,0.17,17
+hn,ChatGPT,immediate,LOC,Galactica,2,0.17,18
+hn,ChatGPT,immediate,LOC,Cyber Valley,2,0.17,19
+hn,ChatGPT,immediate,LOC,C+,2,0.17,20
+hn,ChatGPT,immediate,LOC,pod bay,1,0.08,21
+hn,ChatGPT,immediate,LOC,mount Everest,1,0.08,22
+hn,ChatGPT,immediate,LOC,moon,1,0.08,23
+hn,ChatGPT,immediate,LOC,middle earth,1,0.08,24
+hn,ChatGPT,immediate,LOC,mango,1,0.08,25
+hn,ChatGPT,immediate,LOC,europe,1,0.08,26
+hn,ChatGPT,immediate,LOC,africa,1,0.08,27
+hn,ChatGPT,immediate,LOC,a Mount Everest,1,0.08,28
+hn,ChatGPT,immediate,LOC,YoBulk,1,0.08,29
+hn,ChatGPT,immediate,LOC,Windows Server,1,0.08,30
+hn,ChatGPT,immediate,LOC,Western Europe,1,0.08,31
+hn,ChatGPT,immediate,LOC,Verizon,1,0.08,32
+hn,ChatGPT,immediate,LOC,Venus,1,0.08,33
+hn,ChatGPT,immediate,LOC,Vaswani,1,0.08,34
+hn,ChatGPT,immediate,LOC,Truth Podcast,1,0.08,35
+hn,ChatGPT,immediate,LOC,Total Warhammer,1,0.08,36
+hn,ChatGPT,immediate,LOC,Telescope,1,0.08,37
+hn,ChatGPT,immediate,LOC,Sundar,1,0.08,38
+hn,ChatGPT,immediate,LOC,Stethoscope,1,0.08,39
+hn,ChatGPT,immediate,LOC,Southwest,1,0.08,40
+hn,ChatGPT,immediate,NORP,Chinese,41,3.42,1
+hn,ChatGPT,immediate,NORP,American,17,1.42,2
+hn,ChatGPT,immediate,NORP,German,15,1.25,3
+hn,ChatGPT,immediate,NORP,Tesla,14,1.17,4
+hn,ChatGPT,immediate,NORP,Japanese,14,1.17,5
+hn,ChatGPT,immediate,NORP,English,13,1.08,6
+hn,ChatGPT,immediate,NORP,Russian,12,1.0,7
+hn,ChatGPT,immediate,NORP,French,11,0.92,8
+hn,ChatGPT,immediate,NORP,Greek,9,0.75,9
+hn,ChatGPT,immediate,NORP,Prolog,8,0.67,10
+hn,ChatGPT,immediate,NORP,Jews,7,0.58,11
+hn,ChatGPT,immediate,NORP,European,7,0.58,12
+hn,ChatGPT,immediate,NORP,Asian,7,0.58,13
+hn,ChatGPT,immediate,NORP,creepy,6,0.5,14
+hn,ChatGPT,immediate,NORP,chinese,6,0.5,15
+hn,ChatGPT,immediate,NORP,Stockfish,6,0.5,16
+hn,ChatGPT,immediate,NORP,Reddit,6,0.5,17
+hn,ChatGPT,immediate,NORP,Indian,6,0.5,18
+hn,ChatGPT,immediate,NORP,C++,6,0.5,19
+hn,ChatGPT,immediate,NORP,British,5,0.42,20
+hn,ChatGPT,immediate,NORP,Australian,5,0.42,21
+hn,ChatGPT,immediate,NORP,Western,4,0.33,22
+hn,ChatGPT,immediate,NORP,Republicans,4,0.33,23
+hn,ChatGPT,immediate,NORP,Nazi,4,0.33,24
+hn,ChatGPT,immediate,NORP,Lambda,4,0.33,25
+hn,ChatGPT,immediate,NORP,Jewish,4,0.33,26
+hn,ChatGPT,immediate,NORP,Christian,4,0.33,27
+hn,ChatGPT,immediate,NORP,Americans,4,0.33,28
+hn,ChatGPT,immediate,NORP,trans,3,0.25,29
+hn,ChatGPT,immediate,NORP,totalitarian,3,0.25,30
+hn,ChatGPT,immediate,NORP,koan,3,0.25,31
+hn,ChatGPT,immediate,NORP,democratic,3,0.25,32
+hn,ChatGPT,immediate,NORP,Windows,3,0.25,33
+hn,ChatGPT,immediate,NORP,Spanish,3,0.25,34
+hn,ChatGPT,immediate,NORP,Soviet,3,0.25,35
+hn,ChatGPT,immediate,NORP,Roman,3,0.25,36
+hn,ChatGPT,immediate,NORP,Oracle,3,0.25,37
+hn,ChatGPT,immediate,NORP,OpenAi,3,0.25,38
+hn,ChatGPT,immediate,NORP,Nazis,3,0.25,39
+hn,ChatGPT,immediate,NORP,Kenyans,3,0.25,40
+hn,ChatGPT,immediate,LAW,Turing Test,3,0.25,1
+hn,ChatGPT,immediate,LAW,Advent of Code,3,0.25,2
+hn,ChatGPT,immediate,LAW,Section 230,2,0.17,3
+hn,ChatGPT,immediate,LAW,FICO-Google Explainable Machine Learning Challenge Location,2,0.17,4
+hn,ChatGPT,immediate,LAW,Constitution,2,0.17,5
+hn,ChatGPT,immediate,LAW,section 230,1,0.08,6
+hn,ChatGPT,immediate,LAW,iPhone 4 of language models,1,0.08,7
+hn,ChatGPT,immediate,LAW,chapter 27,1,0.08,8
+hn,ChatGPT,immediate,LAW,U.S. Constitution,1,0.08,9
+hn,ChatGPT,immediate,LAW,Turning Test,1,0.08,10
+hn,ChatGPT,immediate,LAW,Titanfall 1,1,0.08,11
+hn,ChatGPT,immediate,LAW,Section 9,1,0.08,12
+hn,ChatGPT,immediate,LAW,Section 5,1,0.08,13
+hn,ChatGPT,immediate,LAW,REAL ID Act,1,0.08,14
+hn,ChatGPT,immediate,LAW,Phase 2,1,0.08,15
+hn,ChatGPT,immediate,LAW,Netscape Moment or Nothing Original,1,0.08,16
+hn,ChatGPT,immediate,LAW,Iphone 13,1,0.08,17
+hn,ChatGPT,immediate,LAW,Imagenet Moment,1,0.08,18
+hn,ChatGPT,immediate,LAW,Halo 3,1,0.08,19
+hn,ChatGPT,immediate,LAW,Formula 1,1,0.08,20
+hn,ChatGPT,immediate,LAW,Facebook/LinkedIn,1,0.08,21
+hn,ChatGPT,immediate,LAW,FICO-Google Explainable Machine Learning Challenge,1,0.08,22
+hn,ChatGPT,immediate,LAW,Domain Specific Language,1,0.08,23
+hn,ChatGPT,immediate,LAW,Chapter six,1,0.08,24
+hn,ChatGPT,immediate,LAW,Chapter one,1,0.08,25
+hn,ChatGPT,immediate,LAW,Chapter five,1,0.08,26
+hn,ChatGPT,immediate,LAW,Chapter 6: Inspection and Testing 1,1,0.08,27
+hn,ChatGPT,immediate,LAW,Chapter 2,1,0.08,28
+hn,ChatGPT,immediate,LAW,Chapter 1: Preparation Before,1,0.08,29
+hn,ChatGPT,immediate,LAW,Chapter 1,1,0.08,30
+hn,ChatGPT,immediate,LAW,ButlerianJihad 3,1,0.08,31
+hn,ChatGPT,immediate,LAW,Best API Gateway,1,0.08,32
+hn,ChatGPT,immediate,LAW,BIG 5,1,0.08,33
+hn,ChatGPT,immediate,LAW,Anti-Cheat,1,0.08,34
+hn,ChatGPT,immediate,LAW,AlphaGo zero,1,0.08,35
+hn,ChatGPT,immediate,LAW,"""No AI",1,0.08,36
+hn,ChatGPT,immediate,LAW,"""M",1,0.08,37
+hn,ChatGPT,immediate,LAW,"""Glad Game",1,0.08,38
+hn,ChatGPT,long,GPE,AI,5956,496.33,1
+hn,ChatGPT,long,GPE,US,186,15.5,2
+hn,ChatGPT,long,GPE,OpenAI,144,12.0,3
+hn,ChatGPT,long,GPE,Nvidia,91,7.58,4
+hn,ChatGPT,long,GPE,China,82,6.83,5
+hn,ChatGPT,long,GPE,Gemini,53,4.42,6
+hn,ChatGPT,long,GPE,UK,37,3.08,7
+hn,ChatGPT,long,GPE,React,36,3.0,8
+hn,ChatGPT,long,GPE,Japan,33,2.75,9
+hn,ChatGPT,long,GPE,Reddit,29,2.42,10
+hn,ChatGPT,long,GPE,USA,22,1.83,11
+hn,ChatGPT,long,GPE,San Francisco,22,1.83,12
+hn,ChatGPT,long,GPE,Netflix,21,1.75,13
+hn,ChatGPT,long,GPE,Germany,21,1.75,14
+hn,ChatGPT,long,GPE,n’t,20,1.67,15
+hn,ChatGPT,long,GPE,SF,20,1.67,16
+hn,ChatGPT,long,GPE,Hollywood,20,1.67,17
+hn,ChatGPT,long,GPE,Russia,19,1.58,18
+hn,ChatGPT,long,GPE,Linux,18,1.5,19
+hn,ChatGPT,long,GPE,India,18,1.5,20
+hn,ChatGPT,long,GPE,Canada,18,1.5,21
+hn,ChatGPT,long,GPE,France,16,1.33,22
+hn,ChatGPT,long,GPE,U.S,15,1.25,23
+hn,ChatGPT,long,GPE,Ukraine,14,1.17,24
+hn,ChatGPT,long,GPE,Israel,14,1.17,25
+hn,ChatGPT,long,GPE,California,14,1.17,26
+hn,ChatGPT,long,GPE,VRAM,12,1.0,27
+hn,ChatGPT,long,GPE,Siri,12,1.0,28
+hn,ChatGPT,long,GPE,United States,11,0.92,29
+hn,ChatGPT,long,GPE,Python,11,0.92,30
+hn,ChatGPT,long,GPE,MS,11,0.92,31
+hn,ChatGPT,long,GPE,Github,11,0.92,32
+hn,ChatGPT,long,GPE,Altman,11,0.92,33
+hn,ChatGPT,long,GPE,London,10,0.83,34
+hn,ChatGPT,long,GPE,Texas,9,0.75,35
+hn,ChatGPT,long,GPE,Node,9,0.75,36
+hn,ChatGPT,long,GPE,New York,9,0.75,37
+hn,ChatGPT,long,GPE,Gaza,9,0.75,38
+hn,ChatGPT,long,GPE,node,8,0.67,39
+hn,ChatGPT,long,GPE,Spotify,8,0.67,40
+hn,ChatGPT,long,PERSON,OpenAI,190,15.83,1
+hn,ChatGPT,long,PERSON,GPT-4,108,9.0,2
+hn,ChatGPT,long,PERSON,Twitter,46,3.83,3
+hn,ChatGPT,long,PERSON,Bing,46,3.83,4
+hn,ChatGPT,long,PERSON,Bard,46,3.83,5
+hn,ChatGPT,long,PERSON,Sam Altman,45,3.75,6
+hn,ChatGPT,long,PERSON,Java,38,3.17,7
+hn,ChatGPT,long,PERSON,Generative AI,37,3.08,8
+hn,ChatGPT,long,PERSON,Gemini,36,3.0,9
+hn,ChatGPT,long,PERSON,RAG,32,2.67,10
+hn,ChatGPT,long,PERSON,devs,31,2.58,11
+hn,ChatGPT,long,PERSON,Midjourney,27,2.25,12
+hn,ChatGPT,long,PERSON,Sora,23,1.92,13
+hn,ChatGPT,long,PERSON,Email,21,1.75,14
+hn,ChatGPT,long,PERSON,Docker,18,1.5,15
+hn,ChatGPT,long,PERSON,Linux,17,1.42,16
+hn,ChatGPT,long,PERSON,Claude,17,1.42,17
+hn,ChatGPT,long,PERSON,C++,17,1.42,18
+hn,ChatGPT,long,PERSON,Joe,16,1.33,19
+hn,ChatGPT,long,PERSON,Gen AI,16,1.33,20
+hn,ChatGPT,long,PERSON,Firefox,16,1.33,21
+hn,ChatGPT,long,PERSON,Elon Musk,16,1.33,22
+hn,ChatGPT,long,PERSON,ChatGPT-4,16,1.33,23
+hn,ChatGPT,long,PERSON,Chrome,15,1.25,24
+hn,ChatGPT,long,PERSON,Meta,14,1.17,25
+hn,ChatGPT,long,PERSON,Javascript,14,1.17,26
+hn,ChatGPT,long,PERSON,Bitcoin,14,1.17,27
+hn,ChatGPT,long,PERSON,Gmail,13,1.08,28
+hn,ChatGPT,long,PERSON,Taylor Swift,12,1.0,29
+hn,ChatGPT,long,PERSON,Hitler,12,1.0,30
+hn,ChatGPT,long,PERSON,openAI,11,0.92,31
+hn,ChatGPT,long,PERSON,max,11,0.92,32
+hn,ChatGPT,long,PERSON,Remote,11,0.92,33
+hn,ChatGPT,long,PERSON,Mac,11,0.92,34
+hn,ChatGPT,long,PERSON,Sam,10,0.83,35
+hn,ChatGPT,long,PERSON,Python,10,0.83,36
+hn,ChatGPT,long,PERSON,Git,10,0.83,37
+hn,ChatGPT,long,PERSON,GB,10,0.83,38
+hn,ChatGPT,long,PERSON,ToS,9,0.75,39
+hn,ChatGPT,long,PERSON,Siri,9,0.75,40
+hn,ChatGPT,long,LOC,Europe,35,2.92,1
+hn,ChatGPT,long,LOC,Earth,18,1.5,2
+hn,ChatGPT,long,LOC,Silicon Valley,16,1.33,3
+hn,ChatGPT,long,LOC,NYC,13,1.08,4
+hn,ChatGPT,long,LOC,Windows,11,0.92,5
+hn,ChatGPT,long,LOC,Duolingo,9,0.75,6
+hn,ChatGPT,long,LOC,West,4,0.33,7
+hn,ChatGPT,long,LOC,North America,4,0.33,8
+hn,ChatGPT,long,LOC,Middle East,4,0.33,9
+hn,ChatGPT,long,LOC,Bay Area,4,0.33,10
+hn,ChatGPT,long,LOC,Proprietary,3,0.25,11
+hn,ChatGPT,long,LOC,Google Meet,3,0.25,12
+hn,ChatGPT,long,LOC,Google AI,3,0.25,13
+hn,ChatGPT,long,LOC,Asia,3,0.25,14
+hn,ChatGPT,long,LOC,Africa,3,0.25,15
+hn,ChatGPT,long,LOC,middle east,2,0.17,16
+hn,ChatGPT,long,LOC,europe,2,0.17,17
+hn,ChatGPT,long,LOC,east coast,2,0.17,18
+hn,ChatGPT,long,LOC,Windows 11,2,0.17,19
+hn,ChatGPT,long,LOC,WebRTC,2,0.17,20
+hn,ChatGPT,long,LOC,Sun,2,0.17,21
+hn,ChatGPT,long,LOC,Ollama,2,0.17,22
+hn,ChatGPT,long,LOC,Mars,2,0.17,23
+hn,ChatGPT,long,LOC,Jupiter,2,0.17,24
+hn,ChatGPT,long,LOC,Google Photos,2,0.17,25
+hn,ChatGPT,long,LOC,Eastern Europe,2,0.17,26
+hn,ChatGPT,long,LOC,Coast,2,0.17,27
+hn,ChatGPT,long,LOC,Arxiv,2,0.17,28
+hn,ChatGPT,long,LOC,Americas,2,0.17,29
+hn,ChatGPT,long,LOC,• India,1,0.08,30
+hn,ChatGPT,long,LOC,yesterday.[3,1,0.08,31
+hn,ChatGPT,long,LOC,nova,1,0.08,32
+hn,ChatGPT,long,LOC,comfort zone,1,0.08,33
+hn,ChatGPT,long,LOC,bay area,1,0.08,34
+hn,ChatGPT,long,LOC,atlantic,1,0.08,35
+hn,ChatGPT,long,LOC,Windows and,1,0.08,36
+hn,ChatGPT,long,LOC,Windows Defender,1,0.08,37
+hn,ChatGPT,long,LOC,WinTel,1,0.08,38
+hn,ChatGPT,long,LOC,Wild West,1,0.08,39
+hn,ChatGPT,long,LOC,White,1,0.08,40
+hn,ChatGPT,long,NORP,Chinese,53,4.42,1
+hn,ChatGPT,long,NORP,American,29,2.42,2
+hn,ChatGPT,long,NORP,German,27,2.25,3
+hn,ChatGPT,long,NORP,Japanese,22,1.83,4
+hn,ChatGPT,long,NORP,European,21,1.75,5
+hn,ChatGPT,long,NORP,French,20,1.67,6
+hn,ChatGPT,long,NORP,English,15,1.25,7
+hn,ChatGPT,long,NORP,Americans,14,1.17,8
+hn,ChatGPT,long,NORP,Windows,13,1.08,9
+hn,ChatGPT,long,NORP,Spanish,12,1.0,10
+hn,ChatGPT,long,NORP,Russian,12,1.0,11
+hn,ChatGPT,long,NORP,British,12,1.0,12
+hn,ChatGPT,long,NORP,creepy,11,0.92,13
+hn,ChatGPT,long,NORP,C++,11,0.92,14
+hn,ChatGPT,long,NORP,Western,8,0.67,15
+hn,ChatGPT,long,NORP,Tesla,8,0.67,16
+hn,ChatGPT,long,NORP,Nazis,7,0.58,17
+hn,ChatGPT,long,NORP,Italian,7,0.58,18
+hn,ChatGPT,long,NORP,Indian,7,0.58,19
+hn,ChatGPT,long,NORP,Polish,5,0.42,20
+hn,ChatGPT,long,NORP,Israeli,5,0.42,21
+hn,ChatGPT,long,NORP,Greek,5,0.42,22
+hn,ChatGPT,long,NORP,Canadian,5,0.42,23
+hn,ChatGPT,long,NORP,greek,4,0.33,24
+hn,ChatGPT,long,NORP,english,4,0.33,25
+hn,ChatGPT,long,NORP,chinese,4,0.33,26
+hn,ChatGPT,long,NORP,Ultra,4,0.33,27
+hn,ChatGPT,long,NORP,Ukrainian,4,0.33,28
+hn,ChatGPT,long,NORP,Turkish,4,0.33,29
+hn,ChatGPT,long,NORP,Reddit,4,0.33,30
+hn,ChatGPT,long,NORP,Palestinians,4,0.33,31
+hn,ChatGPT,long,NORP,Nazi,4,0.33,32
+hn,ChatGPT,long,NORP,Dutch,4,0.33,33
+hn,ChatGPT,long,NORP,Christian,4,0.33,34
+hn,ChatGPT,long,NORP,Catholic,4,0.33,35
+hn,ChatGPT,long,NORP,Brazilian,4,0.33,36
+hn,ChatGPT,long,NORP,Asian,4,0.33,37
+hn,ChatGPT,long,NORP,non-zero,3,0.25,38
+hn,ChatGPT,long,NORP,french,3,0.25,39
+hn,ChatGPT,long,NORP,clinicians,3,0.25,40
+hn,ChatGPT,long,ORG,AI,1743,145.25,1
+hn,ChatGPT,long,ORG,Google,568,47.33,2
+hn,ChatGPT,long,ORG,LLM,403,33.58,3
+hn,ChatGPT,long,ORG,Microsoft,224,18.67,4
+hn,ChatGPT,long,ORG,API,194,16.17,5
+hn,ChatGPT,long,ORG,GPT,186,15.5,6
+hn,ChatGPT,long,ORG,Apple,182,15.17,7
+hn,ChatGPT,long,ORG,OpenAI,164,13.67,8
+hn,ChatGPT,long,ORG,AGI,148,12.33,9
+hn,ChatGPT,long,ORG,ML,125,10.42,10
+hn,ChatGPT,long,ORG,GPU,115,9.58,11
+hn,ChatGPT,long,ORG,Amazon,90,7.5,12
+hn,ChatGPT,long,ORG,AMD,85,7.08,13
+hn,ChatGPT,long,ORG,NYT,84,7.0,14
+hn,ChatGPT,long,ORG,UI,78,6.5,15
+hn,ChatGPT,long,ORG,Intel,72,6.0,16
+hn,ChatGPT,long,ORG,AI/ML,67,5.58,17
+hn,ChatGPT,long,ORG,EU,65,5.42,18
+hn,ChatGPT,long,ORG,Meta,61,5.08,19
+hn,ChatGPT,long,ORG,AWS,61,5.08,20
+hn,ChatGPT,long,ORG,SQL,55,4.58,21
+hn,ChatGPT,long,ORG,IP,50,4.17,22
+hn,ChatGPT,long,ORG,YouTube,48,4.0,23
+hn,ChatGPT,long,ORG,SEO,39,3.25,24
+hn,ChatGPT,long,ORG,CPU,38,3.17,25
+hn,ChatGPT,long,ORG,google,35,2.92,26
+hn,ChatGPT,long,ORG,Copilot,35,2.92,27
+hn,ChatGPT,long,ORG,Gemini,33,2.75,28
+hn,ChatGPT,long,ORG,Wikipedia,31,2.58,29
+hn,ChatGPT,long,ORG,GitHub,31,2.58,30
+hn,ChatGPT,long,ORG,Android,31,2.58,31
+hn,ChatGPT,long,ORG,PDF,30,2.5,32
+hn,ChatGPT,long,ORG,Mistral,29,2.42,33
+hn,ChatGPT,long,ORG,ML/AI,27,2.25,34
+hn,ChatGPT,long,ORG,GCP,26,2.17,35
+hn,ChatGPT,long,ORG,CUDA,26,2.17,36
+hn,ChatGPT,long,ORG,IBM,25,2.08,37
+hn,ChatGPT,long,ORG,ChatGPT,25,2.08,38
+hn,ChatGPT,long,ORG,RAM,24,2.0,39
+hn,ChatGPT,long,ORG,Kagi,24,2.0,40
+hn,ChatGPT,long,WORK_OF_ART,AI,172,14.33,1
+hn,ChatGPT,long,WORK_OF_ART,VR,19,1.58,2
+hn,ChatGPT,long,WORK_OF_ART,PhD,16,1.33,3
+hn,ChatGPT,long,WORK_OF_ART,Star Trek,8,0.67,4
+hn,ChatGPT,long,WORK_OF_ART,Waymo,7,0.58,5
+hn,ChatGPT,long,WORK_OF_ART,Terminator,6,0.5,6
+hn,ChatGPT,long,WORK_OF_ART,Gemini,6,0.5,7
+hn,ChatGPT,long,WORK_OF_ART,LLM,3,0.25,8
+hn,ChatGPT,long,WORK_OF_ART,Gemini Advanced,3,0.25,9
+hn,ChatGPT,long,WORK_OF_ART,Chrome,3,0.25,10
+hn,ChatGPT,long,WORK_OF_ART,CA,3,0.25,11
+hn,ChatGPT,long,WORK_OF_ART,AI Safety,3,0.25,12
+hn,ChatGPT,long,WORK_OF_ART,throwitaway1123,2,0.17,13
+hn,ChatGPT,long,WORK_OF_ART,Worth the Money,2,0.17,14
+hn,ChatGPT,long,WORK_OF_ART,Turbo,2,0.17,15
+hn,ChatGPT,long,WORK_OF_ART,Spring Boot/Java,2,0.17,16
+hn,ChatGPT,long,WORK_OF_ART,Southern Sweden,2,0.17,17
+hn,ChatGPT,long,WORK_OF_ART,Show HN,2,0.17,18
+hn,ChatGPT,long,WORK_OF_ART,Résumé/CV,2,0.17,19
+hn,ChatGPT,long,WORK_OF_ART,Picasso,2,0.17,20
+hn,ChatGPT,long,WORK_OF_ART,Nvidia AI Lead,2,0.17,21
+hn,ChatGPT,long,WORK_OF_ART,Nobel,2,0.17,22
+hn,ChatGPT,long,WORK_OF_ART,Marginal Utility Theory of Value,2,0.17,23
+hn,ChatGPT,long,WORK_OF_ART,MBA,2,0.17,24
+hn,ChatGPT,long,WORK_OF_ART,Love,2,0.17,25
+hn,ChatGPT,long,WORK_OF_ART,Infrastructure Engineer Application,2,0.17,26
+hn,ChatGPT,long,WORK_OF_ART,Gensim,2,0.17,27
+hn,ChatGPT,long,WORK_OF_ART,Gemini Ultra,2,0.17,28
+hn,ChatGPT,long,WORK_OF_ART,Azure AI Studio,2,0.17,29
+hn,ChatGPT,long,WORK_OF_ART,Azure,2,0.17,30
+hn,ChatGPT,long,WORK_OF_ART,Artificial Intelligence: A Modern Approach,2,0.17,31
+hn,ChatGPT,long,WORK_OF_ART,• Ticketmaster Events: Shows,1,0.08,32
+hn,ChatGPT,long,WORK_OF_ART,Śmierć człowieka w kotle,1,0.08,33
+hn,ChatGPT,long,WORK_OF_ART,~Google,1,0.08,34
+hn,ChatGPT,long,WORK_OF_ART,whites,1,0.08,35
+hn,ChatGPT,long,WORK_OF_ART,revise //12,1,0.08,36
+hn,ChatGPT,long,WORK_OF_ART,gpt,1,0.08,37
+hn,ChatGPT,long,WORK_OF_ART,"content=""ChatGPT Team""> Hacker New",1,0.08,38
+hn,ChatGPT,long,WORK_OF_ART,a Nobel Prize,1,0.08,39
+hn,ChatGPT,long,WORK_OF_ART,a Memorandum of Understanding,1,0.08,40
+hn,ChatGPT,long,PRODUCT,YouTube,32,2.67,1
+hn,ChatGPT,long,PRODUCT,VC,23,1.92,2
+hn,ChatGPT,long,PRODUCT,Photoshop,18,1.5,3
+hn,ChatGPT,long,PRODUCT,GitHub,15,1.25,4
+hn,ChatGPT,long,PRODUCT,100x,9,0.75,5
+hn,ChatGPT,long,PRODUCT,Stable Diffusion,7,0.58,6
+hn,ChatGPT,long,PRODUCT,JS,7,0.58,7
+hn,ChatGPT,long,PRODUCT,VS Code,6,0.5,8
+hn,ChatGPT,long,PRODUCT,Llama 2,6,0.5,9
+hn,ChatGPT,long,PRODUCT,Linux,6,0.5,10
+hn,ChatGPT,long,PRODUCT,Excel,6,0.5,11
+hn,ChatGPT,long,PRODUCT,LLM,5,0.42,12
+hn,ChatGPT,long,PRODUCT,Emacs,5,0.42,13
+hn,ChatGPT,long,PRODUCT,Classic,5,0.42,14
+hn,ChatGPT,long,PRODUCT,CA,5,0.42,15
+hn,ChatGPT,long,PRODUCT,3090,5,0.42,16
+hn,ChatGPT,long,PRODUCT,Google Cloud,4,0.33,17
+hn,ChatGPT,long,PRODUCT,Start,3,0.25,18
+hn,ChatGPT,long,PRODUCT,Stanislaw Lem,3,0.25,19
+hn,ChatGPT,long,PRODUCT,MoE,3,0.25,20
+hn,ChatGPT,long,PRODUCT,Llama,3,0.25,21
+hn,ChatGPT,long,PRODUCT,Google DeepMind,3,0.25,22
+hn,ChatGPT,long,PRODUCT,Depends,3,0.25,23
+hn,ChatGPT,long,PRODUCT,DeepMind,3,0.25,24
+hn,ChatGPT,long,PRODUCT,CRM,3,0.25,25
+hn,ChatGPT,long,PRODUCT,CO2,3,0.25,26
+hn,ChatGPT,long,PRODUCT,Apache Arrow,3,0.25,27
+hn,ChatGPT,long,PRODUCT,AirPods,3,0.25,28
+hn,ChatGPT,long,PRODUCT,100k,3,0.25,29
+hn,ChatGPT,long,PRODUCT,google,2,0.17,30
+hn,ChatGPT,long,PRODUCT,Youtube,2,0.17,31
+hn,ChatGPT,long,PRODUCT,VS,2,0.17,32
+hn,ChatGPT,long,PRODUCT,Tier 2,2,0.17,33
+hn,ChatGPT,long,PRODUCT,Sundar,2,0.17,34
+hn,ChatGPT,long,PRODUCT,Stable Diffusion XL,2,0.17,35
+hn,ChatGPT,long,PRODUCT,Rainbows,2,0.17,36
+hn,ChatGPT,long,PRODUCT,OpenPipe,2,0.17,37
+hn,ChatGPT,long,PRODUCT,Magic,2,0.17,38
+hn,ChatGPT,long,PRODUCT,MIDI,2,0.17,39
+hn,ChatGPT,long,PRODUCT,JavaScript,2,0.17,40
+hn,ChatGPT,long,LAW,AI Act,5,0.42,1
+hn,ChatGPT,long,LAW,Section 230,4,0.33,2
+hn,ChatGPT,long,LAW,section 107,2,0.17,3
+hn,ChatGPT,long,LAW,chapter 10,2,0.17,4
+hn,ChatGPT,long,LAW,Turing Test,2,0.17,5
+hn,ChatGPT,long,LAW,Pixel 8,2,0.17,6
+hn,ChatGPT,long,LAW,FICO-Google Explainable Machine Learning Challenge,2,0.17,7
+hn,ChatGPT,long,LAW,section Document 129,1,0.08,8
+hn,ChatGPT,long,LAW,section 5,1,0.08,9
+hn,ChatGPT,long,LAW,section 230,1,0.08,10
+hn,ChatGPT,long,LAW,section 14,1,0.08,11
+hn,ChatGPT,long,LAW,nooks.in,1,0.08,12
+hn,ChatGPT,long,LAW,chapter 9,1,0.08,13
+hn,ChatGPT,long,LAW,chapter 12,1,0.08,14
+hn,ChatGPT,long,LAW,article half,1,0.08,15
+hn,ChatGPT,long,LAW,article 2 of the Directive,1,0.08,16
+hn,ChatGPT,long,LAW,article - - Feb 2024,1,0.08,17
+hn,ChatGPT,long,LAW,Windows 10,1,0.08,18
+hn,ChatGPT,long,LAW,Turning Test,1,0.08,19
+hn,ChatGPT,long,LAW,Turing Award,1,0.08,20
+hn,ChatGPT,long,LAW,These Block Cloning,1,0.08,21
+hn,ChatGPT,long,LAW,The Iron Law of Bureaucracy,1,0.08,22
+hn,ChatGPT,long,LAW,Stable Code 3B iOS-Swift-Turbo,1,0.08,23
+hn,ChatGPT,long,LAW,Signal Protocol,1,0.08,24
+hn,ChatGPT,long,LAW,Securities Act Rule 192,1,0.08,25
+hn,ChatGPT,long,LAW,Securities Act,1,0.08,26
+hn,ChatGPT,long,LAW,Section 621,1,0.08,27
+hn,ChatGPT,long,LAW,Section 50.10,1,0.08,28
+hn,ChatGPT,long,LAW,Section 3.6,1,0.08,29
+hn,ChatGPT,long,LAW,Section 3.5,1,0.08,30
+hn,ChatGPT,long,LAW,Section 3.4,1,0.08,31
+hn,ChatGPT,long,LAW,Section 3.3,1,0.08,32
+hn,ChatGPT,long,LAW,Section 3.2,1,0.08,33
+hn,ChatGPT,long,LAW,Section 3.1,1,0.08,34
+hn,ChatGPT,long,LAW,Section 3,1,0.08,35
+hn,ChatGPT,long,LAW,Section 27B,1,0.08,36
+hn,ChatGPT,long,LAW,Section 1201,1,0.08,37
+hn,ChatGPT,long,LAW,RemMarkable 2,1,0.08,38
+hn,ChatGPT,long,LAW,Recraft,1,0.08,39
+hn,ChatGPT,long,LAW,Racial Discrimination Act,1,0.08,40
+hn,ChatGPT,long,EVENT,VS Code,6,0.5,1
+hn,ChatGPT,long,EVENT,Industrial Revolution,6,0.5,2
+hn,ChatGPT,long,EVENT,AI revolution,5,0.42,3
+hn,ChatGPT,long,EVENT,Cold War,3,0.25,4
+hn,ChatGPT,long,EVENT,World War II,2,0.17,5
+hn,ChatGPT,long,EVENT,World War 2,2,0.17,6
+hn,ChatGPT,long,EVENT,Résumé/CV,2,0.17,7
+hn,ChatGPT,long,EVENT,Olympics,2,0.17,8
+hn,ChatGPT,long,EVENT,New Year,2,0.17,9
+hn,ChatGPT,long,EVENT,New Startup,2,0.17,10
+hn,ChatGPT,long,EVENT,post 9/11,1,0.08,11
+hn,ChatGPT,long,EVENT,hugo,1,0.08,12
+hn,ChatGPT,long,EVENT,cold war,1,0.08,13
+hn,ChatGPT,long,EVENT,Year of AI,1,0.08,14
+hn,ChatGPT,long,EVENT,World Wide Web,1,0.08,15
+hn,ChatGPT,long,EVENT,World War I & II,1,0.08,16
+hn,ChatGPT,long,EVENT,World War 3,1,0.08,17
+hn,ChatGPT,long,EVENT,Wild Year,1,0.08,18
+hn,ChatGPT,long,EVENT,War and Peace,1,0.08,19
+hn,ChatGPT,long,EVENT,WWII,1,0.08,20
+hn,ChatGPT,long,EVENT,VS Code years ago,1,0.08,21
+hn,ChatGPT,long,EVENT,VR,1,0.08,22
+hn,ChatGPT,long,EVENT,US Constitution,1,0.08,23
+hn,ChatGPT,long,EVENT,UN Charter,1,0.08,24
+hn,ChatGPT,long,EVENT,Summer,1,0.08,25
+hn,ChatGPT,long,EVENT,Season 2,1,0.08,26
+hn,ChatGPT,long,EVENT,Russo-Ukraine War Looking,1,0.08,27
+hn,ChatGPT,long,EVENT,Russo-Turkish War,1,0.08,28
+hn,ChatGPT,long,EVENT,Robotics,1,0.08,29
+hn,ChatGPT,long,EVENT,New Year's Eve,1,0.08,30
+hn,ChatGPT,long,EVENT,New Year's Day,1,0.08,31
+hn,ChatGPT,long,EVENT,Mobile Series,1,0.08,32
+hn,ChatGPT,long,EVENT,Minute 5,1,0.08,33
+hn,ChatGPT,long,EVENT,Llama2-70B,1,0.08,34
+hn,ChatGPT,long,EVENT,Libreboot,1,0.08,35
+hn,ChatGPT,long,EVENT,Last Action Hero,1,0.08,36
+hn,ChatGPT,long,EVENT,LTD Plan,1,0.08,37
+hn,ChatGPT,long,EVENT,Hugo,1,0.08,38
+hn,ChatGPT,long,EVENT,Halo 3,1,0.08,39
+hn,ChatGPT,long,EVENT,Great Depression,1,0.08,40
+hn,DeepSeek,before,WORK_OF_ART,AI,202,16.83,1
+hn,DeepSeek,before,WORK_OF_ART,PhD,26,2.17,2
+hn,DeepSeek,before,WORK_OF_ART,VR,18,1.5,3
+hn,DeepSeek,before,WORK_OF_ART,Bible,9,0.75,4
+hn,DeepSeek,before,WORK_OF_ART,Terminator,8,0.67,5
+hn,DeepSeek,before,WORK_OF_ART,Waymo,7,0.58,6
+hn,DeepSeek,before,WORK_OF_ART,Résumé/CV,5,0.42,7
+hn,DeepSeek,before,WORK_OF_ART,Nature,5,0.42,8
+hn,DeepSeek,before,WORK_OF_ART,AI Engineer,5,0.42,9
+hn,DeepSeek,before,WORK_OF_ART,Stress of Working,4,0.33,10
+hn,DeepSeek,before,WORK_OF_ART,Gemini,4,0.33,11
+hn,DeepSeek,before,WORK_OF_ART,Ready for Chip Design,3,0.25,12
+hn,DeepSeek,before,WORK_OF_ART,Power,3,0.25,13
+hn,DeepSeek,before,WORK_OF_ART,Ph.D,3,0.25,14
+hn,DeepSeek,before,WORK_OF_ART,Moore's Law,3,0.25,15
+hn,DeepSeek,before,WORK_OF_ART,Minecraft,3,0.25,16
+hn,DeepSeek,before,WORK_OF_ART,Matrix,3,0.25,17
+hn,DeepSeek,before,WORK_OF_ART,Handwritten Christmas Card,3,0.25,18
+hn,DeepSeek,before,WORK_OF_ART,Googlebot,3,0.25,19
+hn,DeepSeek,before,WORK_OF_ART,Facebook and Instagram,3,0.25,20
+hn,DeepSeek,before,WORK_OF_ART,Automate Tasks for Users,3,0.25,21
+hn,DeepSeek,before,WORK_OF_ART,Advent of Code,3,0.25,22
+hn,DeepSeek,before,WORK_OF_ART,AI Slop,3,0.25,23
+hn,DeepSeek,before,WORK_OF_ART,• Testing,2,0.17,24
+hn,DeepSeek,before,WORK_OF_ART,Streaming Technologies: NextJS,2,0.17,25
+hn,DeepSeek,before,WORK_OF_ART,Star Trek,2,0.17,26
+hn,DeepSeek,before,WORK_OF_ART,Serverless Agentic Workflows,2,0.17,27
+hn,DeepSeek,before,WORK_OF_ART,Reflections,2,0.17,28
+hn,DeepSeek,before,WORK_OF_ART,Prompt Injection,2,0.17,29
+hn,DeepSeek,before,WORK_OF_ART,Product Engineer,2,0.17,30
+hn,DeepSeek,before,WORK_OF_ART,Nobel Prize,2,0.17,31
+hn,DeepSeek,before,WORK_OF_ART,Machine Learning,2,0.17,32
+hn,DeepSeek,before,WORK_OF_ART,MBA,2,0.17,33
+hn,DeepSeek,before,WORK_OF_ART,LLM,2,0.17,34
+hn,DeepSeek,before,WORK_OF_ART,JS,2,0.17,35
+hn,DeepSeek,before,WORK_OF_ART,Fortune 500,2,0.17,36
+hn,DeepSeek,before,WORK_OF_ART,FaceBook in Rust,2,0.17,37
+hn,DeepSeek,before,WORK_OF_ART,Chrome Web Store,2,0.17,38
+hn,DeepSeek,before,WORK_OF_ART,Building Agentic RAG,2,0.17,39
+hn,DeepSeek,before,WORK_OF_ART,Bitter Lesson,2,0.17,40
+hn,DeepSeek,before,GPE,AI,6972,581.0,1
+hn,DeepSeek,before,GPE,US,227,18.92,2
+hn,DeepSeek,before,GPE,Nvidia,109,9.08,3
+hn,DeepSeek,before,GPE,OpenAI,92,7.67,4
+hn,DeepSeek,before,GPE,China,90,7.5,5
+hn,DeepSeek,before,GPE,Cursor,73,6.08,6
+hn,DeepSeek,before,GPE,React,71,5.92,7
+hn,DeepSeek,before,GPE,UK,51,4.25,8
+hn,DeepSeek,before,GPE,San Francisco,38,3.17,9
+hn,DeepSeek,before,GPE,Gemini,37,3.08,10
+hn,DeepSeek,before,GPE,India,34,2.83,11
+hn,DeepSeek,before,GPE,Reddit,30,2.5,12
+hn,DeepSeek,before,GPE,U.S,24,2.0,13
+hn,DeepSeek,before,GPE,Canada,24,2.0,14
+hn,DeepSeek,before,GPE,Russia,23,1.92,15
+hn,DeepSeek,before,GPE,SF,22,1.83,16
+hn,DeepSeek,before,GPE,USA,21,1.75,17
+hn,DeepSeek,before,GPE,United States,20,1.67,18
+hn,DeepSeek,before,GPE,Linux,19,1.58,19
+hn,DeepSeek,before,GPE,LinkedIn,19,1.58,20
+hn,DeepSeek,before,GPE,Japan,19,1.58,21
+hn,DeepSeek,before,GPE,Spotify,18,1.5,22
+hn,DeepSeek,before,GPE,Next.js,18,1.5,23
+hn,DeepSeek,before,GPE,New York,18,1.5,24
+hn,DeepSeek,before,GPE,America,18,1.5,25
+hn,DeepSeek,before,GPE,London,16,1.33,26
+hn,DeepSeek,before,GPE,Hollywood,16,1.33,27
+hn,DeepSeek,before,GPE,Python,15,1.25,28
+hn,DeepSeek,before,GPE,Australia,15,1.25,29
+hn,DeepSeek,before,GPE,Netflix,14,1.17,30
+hn,DeepSeek,before,GPE,Israel,14,1.17,31
+hn,DeepSeek,before,GPE,n’t,13,1.08,32
+hn,DeepSeek,before,GPE,VRAM,13,1.08,33
+hn,DeepSeek,before,GPE,Github,13,1.08,34
+hn,DeepSeek,before,GPE,Ukraine,12,1.0,35
+hn,DeepSeek,before,GPE,Shopify,12,1.0,36
+hn,DeepSeek,before,GPE,cursor,11,0.92,37
+hn,DeepSeek,before,GPE,P.S,11,0.92,38
+hn,DeepSeek,before,GPE,Los Angeles,11,0.92,39
+hn,DeepSeek,before,GPE,France,11,0.92,40
+hn,DeepSeek,before,ORG,AI,2251,187.58,1
+hn,DeepSeek,before,ORG,LLM,499,41.58,2
+hn,DeepSeek,before,ORG,Google,398,33.17,3
+hn,DeepSeek,before,ORG,Apple,209,17.42,4
+hn,DeepSeek,before,ORG,AGI,179,14.92,5
+hn,DeepSeek,before,ORG,API,172,14.33,6
+hn,DeepSeek,before,ORG,Microsoft,161,13.42,7
+hn,DeepSeek,before,ORG,GPU,101,8.42,8
+hn,DeepSeek,before,ORG,ML,99,8.25,9
+hn,DeepSeek,before,ORG,OpenAI,96,8.0,10
+hn,DeepSeek,before,ORG,UI,82,6.83,11
+hn,DeepSeek,before,ORG,Meta,79,6.58,12
+hn,DeepSeek,before,ORG,Amazon,69,5.75,13
+hn,DeepSeek,before,ORG,GPT,68,5.67,14
+hn,DeepSeek,before,ORG,EU,64,5.33,15
+hn,DeepSeek,before,ORG,SEO,56,4.67,16
+hn,DeepSeek,before,ORG,AMD,56,4.67,17
+hn,DeepSeek,before,ORG,AWS,54,4.5,18
+hn,DeepSeek,before,ORG,Intel,53,4.42,19
+hn,DeepSeek,before,ORG,AI/ML,53,4.42,20
+hn,DeepSeek,before,ORG,YouTube,52,4.33,21
+hn,DeepSeek,before,ORG,TypeScript,52,4.33,22
+hn,DeepSeek,before,ORG,CPU,48,4.0,23
+hn,DeepSeek,before,ORG,JavaScript,46,3.83,24
+hn,DeepSeek,before,ORG,Claude,39,3.25,25
+hn,DeepSeek,before,ORG,Android,38,3.17,26
+hn,DeepSeek,before,ORG,IDE,37,3.08,27
+hn,DeepSeek,before,ORG,SQL,36,3.0,28
+hn,DeepSeek,before,ORG,CS,35,2.92,29
+hn,DeepSeek,before,ORG,GitHub,34,2.83,30
+hn,DeepSeek,before,ORG,HTML,33,2.75,31
+hn,DeepSeek,before,ORG,CUDA,33,2.75,32
+hn,DeepSeek,before,ORG,RAM,32,2.67,33
+hn,DeepSeek,before,ORG,IP,31,2.58,34
+hn,DeepSeek,before,ORG,Hacker News,31,2.58,35
+hn,DeepSeek,before,ORG,Apple Intelligence,29,2.42,36
+hn,DeepSeek,before,ORG,CSS,28,2.33,37
+hn,DeepSeek,before,ORG,TikTok,27,2.25,38
+hn,DeepSeek,before,ORG,REMOTE,27,2.25,39
+hn,DeepSeek,before,ORG,PDF,27,2.25,40
+hn,DeepSeek,before,PERSON,OpenAI,121,10.08,1
+hn,DeepSeek,before,PERSON,Claude,101,8.42,2
+hn,DeepSeek,before,PERSON,devs,87,7.25,3
+hn,DeepSeek,before,PERSON,Java,41,3.42,4
+hn,DeepSeek,before,PERSON,Email,40,3.33,5
+hn,DeepSeek,before,PERSON,Twitter,39,3.25,6
+hn,DeepSeek,before,PERSON,RAG,38,3.17,7
+hn,DeepSeek,before,PERSON,Generative AI,33,2.75,8
+hn,DeepSeek,before,PERSON,Gen AI,28,2.33,9
+hn,DeepSeek,before,PERSON,Docker,28,2.33,10
+hn,DeepSeek,before,PERSON,Sam Altman,27,2.25,11
+hn,DeepSeek,before,PERSON,Linux,26,2.17,12
+hn,DeepSeek,before,PERSON,Meta,25,2.08,13
+hn,DeepSeek,before,PERSON,Gemini,25,2.08,14
+hn,DeepSeek,before,PERSON,GPT-4,23,1.92,15
+hn,DeepSeek,before,PERSON,Remote,22,1.83,16
+hn,DeepSeek,before,PERSON,Chrome,21,1.75,17
+hn,DeepSeek,before,PERSON,Elon Musk,19,1.58,18
+hn,DeepSeek,before,PERSON,Sora,18,1.5,19
+hn,DeepSeek,before,PERSON,Firefox,18,1.5,20
+hn,DeepSeek,before,PERSON,Gmail,17,1.42,21
+hn,DeepSeek,before,PERSON,Anthropic,16,1.33,22
+hn,DeepSeek,before,PERSON,Python,15,1.25,23
+hn,DeepSeek,before,PERSON,Mozilla,15,1.25,24
+hn,DeepSeek,before,PERSON,Mac,15,1.25,25
+hn,DeepSeek,before,PERSON,Crypto,15,1.25,26
+hn,DeepSeek,before,PERSON,C++,15,1.25,27
+hn,DeepSeek,before,PERSON,Zuckerberg,14,1.17,28
+hn,DeepSeek,before,PERSON,Bing,13,1.08,29
+hn,DeepSeek,before,PERSON,Javascript,12,1.0,30
+hn,DeepSeek,before,PERSON,Git,12,1.0,31
+hn,DeepSeek,before,PERSON,Bluesky,12,1.0,32
+hn,DeepSeek,before,PERSON,max,11,0.92,33
+hn,DeepSeek,before,PERSON,Zuck,11,0.92,34
+hn,DeepSeek,before,PERSON,Suno,11,0.92,35
+hn,DeepSeek,before,PERSON,Replit,11,0.92,36
+hn,DeepSeek,before,PERSON,Grok,11,0.92,37
+hn,DeepSeek,before,PERSON,GB,11,0.92,38
+hn,DeepSeek,before,PERSON,Devin,11,0.92,39
+hn,DeepSeek,before,PERSON,Trump,10,0.83,40
+hn,DeepSeek,before,LOC,Europe,48,4.0,1
+hn,DeepSeek,before,LOC,Silicon Valley,24,2.0,2
+hn,DeepSeek,before,LOC,Earth,15,1.25,3
+hn,DeepSeek,before,LOC,Windows,13,1.08,4
+hn,DeepSeek,before,LOC,NYC,11,0.92,5
+hn,DeepSeek,before,LOC,Asia,7,0.58,6
+hn,DeepSeek,before,LOC,West,6,0.5,7
+hn,DeepSeek,before,LOC,Mars,5,0.42,8
+hn,DeepSeek,before,LOC,Google AI,5,0.42,9
+hn,DeepSeek,before,LOC,Bay Area,5,0.42,10
+hn,DeepSeek,before,LOC,WebRTC,4,0.33,11
+hn,DeepSeek,before,LOC,SF Bay Area,4,0.33,12
+hn,DeepSeek,before,LOC,Ollama,4,0.33,13
+hn,DeepSeek,before,LOC,North America,4,0.33,14
+hn,DeepSeek,before,LOC,Middle East,4,0.33,15
+hn,DeepSeek,before,LOC,Google Docs,4,0.33,16
+hn,DeepSeek,before,LOC,Google Maps,3,0.25,17
+hn,DeepSeek,before,LOC,Africa,3,0.25,18
+hn,DeepSeek,before,LOC,Windows XP,2,0.17,19
+hn,DeepSeek,before,LOC,TFA,2,0.17,20
+hn,DeepSeek,before,LOC,SF Bay,2,0.17,21
+hn,DeepSeek,before,LOC,Nova,2,0.17,22
+hn,DeepSeek,before,LOC,Kubernetes,2,0.17,23
+hn,DeepSeek,before,LOC,Kindle,2,0.17,24
+hn,DeepSeek,before,LOC,Eastern Europe,2,0.17,25
+hn,DeepSeek,before,LOC,Duolingo,2,0.17,26
+hn,DeepSeek,before,LOC,Atlantic,2,0.17,27
+hn,DeepSeek,before,LOC,Arxiv,2,0.17,28
+hn,DeepSeek,before,LOC,Americas,2,0.17,29
+hn,DeepSeek,before,LOC,vineyards,1,0.08,30
+hn,DeepSeek,before,LOC,southeast asia,1,0.08,31
+hn,DeepSeek,before,LOC,google auth,1,0.08,32
+hn,DeepSeek,before,LOC,europe,1,0.08,33
+hn,DeepSeek,before,LOC,eastern europe,1,0.08,34
+hn,DeepSeek,before,LOC,bay area,1,0.08,35
+hn,DeepSeek,before,LOC,assets--,1,0.08,36
+hn,DeepSeek,before,LOC,Windows and,1,0.08,37
+hn,DeepSeek,before,LOC,Windows Vista,1,0.08,38
+hn,DeepSeek,before,LOC,Windows Phone,1,0.08,39
+hn,DeepSeek,before,LOC,Windows NT,1,0.08,40
+hn,DeepSeek,before,PRODUCT,YouTube,42,3.5,1
+hn,DeepSeek,before,PRODUCT,GitHub,32,2.67,2
+hn,DeepSeek,before,PRODUCT,VC,26,2.17,3
+hn,DeepSeek,before,PRODUCT,Llama,19,1.58,4
+hn,DeepSeek,before,PRODUCT,100x,15,1.25,5
+hn,DeepSeek,before,PRODUCT,Excel,14,1.17,6
+hn,DeepSeek,before,PRODUCT,CA,12,1.0,7
+hn,DeepSeek,before,PRODUCT,Linux,10,0.83,8
+hn,DeepSeek,before,PRODUCT,CRM,10,0.83,9
+hn,DeepSeek,before,PRODUCT,LLM,9,0.75,10
+hn,DeepSeek,before,PRODUCT,Claude 3.5 Sonnet,8,0.67,11
+hn,DeepSeek,before,PRODUCT,VS Code,7,0.58,12
+hn,DeepSeek,before,PRODUCT,google,6,0.5,13
+hn,DeepSeek,before,PRODUCT,Claude 3.5,6,0.5,14
+hn,DeepSeek,before,PRODUCT,Windows,5,0.42,15
+hn,DeepSeek,before,PRODUCT,JS,5,0.42,16
+hn,DeepSeek,before,PRODUCT,CO2,5,0.42,17
+hn,DeepSeek,before,PRODUCT,M1,4,0.33,18
+hn,DeepSeek,before,PRODUCT,JavaScript,4,0.33,19
+hn,DeepSeek,before,PRODUCT,Google Docs,4,0.33,20
+hn,DeepSeek,before,PRODUCT,DeepSeek,4,0.33,21
+hn,DeepSeek,before,PRODUCT,Stable Diffusion,3,0.25,22
+hn,DeepSeek,before,PRODUCT,Photoshop,3,0.25,23
+hn,DeepSeek,before,PRODUCT,Notes,3,0.25,24
+hn,DeepSeek,before,PRODUCT,M4 Max,3,0.25,25
+hn,DeepSeek,before,PRODUCT,Llama 3.1,3,0.25,26
+hn,DeepSeek,before,PRODUCT,IPs,3,0.25,27
+hn,DeepSeek,before,PRODUCT,Helm,3,0.25,28
+hn,DeepSeek,before,PRODUCT,H100,3,0.25,29
+hn,DeepSeek,before,PRODUCT,Google Lens,3,0.25,30
+hn,DeepSeek,before,PRODUCT,Classic,3,0.25,31
+hn,DeepSeek,before,PRODUCT,CA Freeform,3,0.25,32
+hn,DeepSeek,before,PRODUCT,401k,3,0.25,33
+hn,DeepSeek,before,PRODUCT,• Creating,2,0.17,34
+hn,DeepSeek,before,PRODUCT,Youtube,2,0.17,35
+hn,DeepSeek,before,PRODUCT,Y2K,2,0.17,36
+hn,DeepSeek,before,PRODUCT,XML,2,0.17,37
+hn,DeepSeek,before,PRODUCT,Windows 10,2,0.17,38
+hn,DeepSeek,before,PRODUCT,Verilog,2,0.17,39
+hn,DeepSeek,before,PRODUCT,VS,2,0.17,40
+hn,DeepSeek,before,NORP,Chinese,65,5.42,1
+hn,DeepSeek,before,NORP,American,27,2.25,2
+hn,DeepSeek,before,NORP,Japanese,22,1.83,3
+hn,DeepSeek,before,NORP,Russian,14,1.17,4
+hn,DeepSeek,before,NORP,German,13,1.08,5
+hn,DeepSeek,before,NORP,European,13,1.08,6
+hn,DeepSeek,before,NORP,French,11,0.92,7
+hn,DeepSeek,before,NORP,English,11,0.92,8
+hn,DeepSeek,before,NORP,British,11,0.92,9
+hn,DeepSeek,before,NORP,Windows,10,0.83,10
+hn,DeepSeek,before,NORP,non-zero,7,0.58,11
+hn,DeepSeek,before,NORP,Tesla,7,0.58,12
+hn,DeepSeek,before,NORP,Greek,7,0.58,13
+hn,DeepSeek,before,NORP,Americans,7,0.58,14
+hn,DeepSeek,before,NORP,german,6,0.5,15
+hn,DeepSeek,before,NORP,creepy,6,0.5,16
+hn,DeepSeek,before,NORP,Reddit,6,0.5,17
+hn,DeepSeek,before,NORP,Polish,6,0.5,18
+hn,DeepSeek,before,NORP,Israeli,6,0.5,19
+hn,DeepSeek,before,NORP,clinicians,5,0.42,20
+hn,DeepSeek,before,NORP,Spanish,5,0.42,21
+hn,DeepSeek,before,NORP,Dutch,5,0.42,22
+hn,DeepSeek,before,NORP,Asian,5,0.42,23
+hn,DeepSeek,before,NORP,Stockfish,4,0.33,24
+hn,DeepSeek,before,NORP,Prolog,4,0.33,25
+hn,DeepSeek,before,NORP,OnlyFans,4,0.33,26
+hn,DeepSeek,before,NORP,Indian,4,0.33,27
+hn,DeepSeek,before,NORP,Debian,4,0.33,28
+hn,DeepSeek,before,NORP,Australian,4,0.33,29
+hn,DeepSeek,before,NORP,Arabs,4,0.33,30
+hn,DeepSeek,before,NORP,russian,3,0.25,31
+hn,DeepSeek,before,NORP,chinese,3,0.25,32
+hn,DeepSeek,before,NORP,Western,3,0.25,33
+hn,DeepSeek,before,NORP,Valve,3,0.25,34
+hn,DeepSeek,before,NORP,Obsidian,3,0.25,35
+hn,DeepSeek,before,NORP,Nigerian,3,0.25,36
+hn,DeepSeek,before,NORP,Indians,3,0.25,37
+hn,DeepSeek,before,NORP,Hunyuan,3,0.25,38
+hn,DeepSeek,before,NORP,Humanity,3,0.25,39
+hn,DeepSeek,before,NORP,Christians,3,0.25,40
+hn,DeepSeek,before,EVENT,WWII,5,0.42,1
+hn,DeepSeek,before,EVENT,New Year,5,0.42,2
+hn,DeepSeek,before,EVENT,Cold War,4,0.33,3
+hn,DeepSeek,before,EVENT,VS Code,3,0.25,4
+hn,DeepSeek,before,EVENT,Résumé/CV,3,0.25,5
+hn,DeepSeek,before,EVENT,World Wide Web,2,0.17,6
+hn,DeepSeek,before,EVENT,US Constitution,2,0.17,7
+hn,DeepSeek,before,EVENT,Industrial Revolution,2,0.17,8
+hn,DeepSeek,before,EVENT,Hugo,2,0.17,9
+hn,DeepSeek,before,EVENT,~150ppm,1,0.08,10
+hn,DeepSeek,before,EVENT,zerostep.com Fully Open-Source: MIT-licensed,1,0.08,11
+hn,DeepSeek,before,EVENT,pre-LLM,1,0.08,12
+hn,DeepSeek,before,EVENT,post-LLM,1,0.08,13
+hn,DeepSeek,before,EVENT,YC Summer 2023,1,0.08,14
+hn,DeepSeek,before,EVENT,World War II,1,0.08,15
+hn,DeepSeek,before,EVENT,World War 2,1,0.08,16
+hn,DeepSeek,before,EVENT,War of the Worlds,1,0.08,17
+hn,DeepSeek,before,EVENT,War,1,0.08,18
+hn,DeepSeek,before,EVENT,Traditional Hiring Process,1,0.08,19
+hn,DeepSeek,before,EVENT,Software Revolution,1,0.08,20
+hn,DeepSeek,before,EVENT,Series,1,0.08,21
+hn,DeepSeek,before,EVENT,Roomba,1,0.08,22
+hn,DeepSeek,before,EVENT,Olympic,1,0.08,23
+hn,DeepSeek,before,EVENT,October Revolution,1,0.08,24
+hn,DeepSeek,before,EVENT,Occupation,1,0.08,25
+hn,DeepSeek,before,EVENT,Nuclear Revolution Takes Off,1,0.08,26
+hn,DeepSeek,before,EVENT,No-Code,1,0.08,27
+hn,DeepSeek,before,EVENT,New Year Bonus,1,0.08,28
+hn,DeepSeek,before,EVENT,MongoDB/PostgreSQL,1,0.08,29
+hn,DeepSeek,before,EVENT,ISO 13485,1,0.08,30
+hn,DeepSeek,before,EVENT,Hurricane Otis,1,0.08,31
+hn,DeepSeek,before,EVENT,Great Translation Argument,1,0.08,32
+hn,DeepSeek,before,EVENT,Github - Open Pull Request,1,0.08,33
+hn,DeepSeek,before,EVENT,Gigwatt,1,0.08,34
+hn,DeepSeek,before,EVENT,F#,1,0.08,35
+hn,DeepSeek,before,EVENT,Expo / React Native,1,0.08,36
+hn,DeepSeek,before,EVENT,Expo,1,0.08,37
+hn,DeepSeek,before,EVENT,Eternal September,1,0.08,38
+hn,DeepSeek,before,EVENT,Curbing Code,1,0.08,39
+hn,DeepSeek,before,EVENT,Canon/Molecular Imprints,1,0.08,40
+hn,DeepSeek,before,LAW,Claude 3.5 Sonnet,5,0.42,1
+hn,DeepSeek,before,LAW,Windows 11,3,0.25,2
+hn,DeepSeek,before,LAW,Fortune 100,3,0.25,3
+hn,DeepSeek,before,LAW,Windows 10,2,0.17,4
+hn,DeepSeek,before,LAW,Napster-of-Everything,2,0.17,5
+hn,DeepSeek,before,LAW,Fortune 500,2,0.17,6
+hn,DeepSeek,before,LAW,Chapter 2,2,0.17,7
+hn,DeepSeek,before,LAW,AI Act,2,0.17,8
+hn,DeepSeek,before,LAW,section 230,1,0.08,9
+hn,DeepSeek,before,LAW,chapter 21,1,0.08,10
+hn,DeepSeek,before,LAW,chapter 11,1,0.08,11
+hn,DeepSeek,before,LAW,article 17,1,0.08,12
+hn,DeepSeek,before,LAW,a Section 230,1,0.08,13
+hn,DeepSeek,before,LAW,a Pull Request,1,0.08,14
+hn,DeepSeek,before,LAW,"a ""Vulture Culture",1,0.08,15
+hn,DeepSeek,before,LAW,Windows 11 X1 Carbon,1,0.08,16
+hn,DeepSeek,before,LAW,Warcraft 3,1,0.08,17
+hn,DeepSeek,before,LAW,Section 3,1,0.08,18
+hn,DeepSeek,before,LAW,Section 230,1,0.08,19
+hn,DeepSeek,before,LAW,Second Law of Thermodynamics,1,0.08,20
+hn,DeepSeek,before,LAW,RIP Advent of Code,1,0.08,21
+hn,DeepSeek,before,LAW,Privacy Act 1988,1,0.08,22
+hn,DeepSeek,before,LAW,Pixel 6,1,0.08,23
+hn,DeepSeek,before,LAW,Ollama 3,1,0.08,24
+hn,DeepSeek,before,LAW,No-Code Database,1,0.08,25
+hn,DeepSeek,before,LAW,Matlab,1,0.08,26
+hn,DeepSeek,before,LAW,Marshall Plan,1,0.08,27
+hn,DeepSeek,before,LAW,Magnificent 7,1,0.08,28
+hn,DeepSeek,before,LAW,Mac Pro,1,0.08,29
+hn,DeepSeek,before,LAW,Leadership 25,1,0.08,30
+hn,DeepSeek,before,LAW,LLMs.txt Generator,1,0.08,31
+hn,DeepSeek,before,LAW,Kurtz - Apocalypse Now,1,0.08,32
+hn,DeepSeek,before,LAW,Kessler Syndrome,1,0.08,33
+hn,DeepSeek,before,LAW,Infrastructure Headache,1,0.08,34
+hn,DeepSeek,before,LAW,Hacker | Information Architect | Information Security,1,0.08,35
+hn,DeepSeek,before,LAW,Gemini Code Assist,1,0.08,36
+hn,DeepSeek,before,LAW,Future of SEO,1,0.08,37
+hn,DeepSeek,before,LAW,Flows,1,0.08,38
+hn,DeepSeek,before,LAW,First Amendment,1,0.08,39
+hn,DeepSeek,before,LAW,Drizzle,1,0.08,40
+hn,DeepSeek,immediate,GPE,AI,6549,545.75,1
+hn,DeepSeek,immediate,GPE,US,289,24.08,2
+hn,DeepSeek,immediate,GPE,China,227,18.92,3
+hn,DeepSeek,immediate,GPE,OpenAI,148,12.33,4
+hn,DeepSeek,immediate,GPE,Cursor,121,10.08,5
+hn,DeepSeek,immediate,GPE,Nvidia,103,8.58,6
+hn,DeepSeek,immediate,GPE,React,64,5.33,7
+hn,DeepSeek,immediate,GPE,Gemini,46,3.83,8
+hn,DeepSeek,immediate,GPE,UK,44,3.67,9
+hn,DeepSeek,immediate,GPE,U.S,40,3.33,10
+hn,DeepSeek,immediate,GPE,Reddit,36,3.0,11
+hn,DeepSeek,immediate,GPE,America,34,2.83,12
+hn,DeepSeek,immediate,GPE,USA,28,2.33,13
+hn,DeepSeek,immediate,GPE,San Francisco,28,2.33,14
+hn,DeepSeek,immediate,GPE,India,27,2.25,15
+hn,DeepSeek,immediate,GPE,Russia,25,2.08,16
+hn,DeepSeek,immediate,GPE,United States,23,1.92,17
+hn,DeepSeek,immediate,GPE,California,19,1.58,18
+hn,DeepSeek,immediate,GPE,cursor,18,1.5,19
+hn,DeepSeek,immediate,GPE,Taiwan,18,1.5,20
+hn,DeepSeek,immediate,GPE,Germany,18,1.5,21
+hn,DeepSeek,immediate,GPE,Ukraine,17,1.42,22
+hn,DeepSeek,immediate,GPE,Next.js,17,1.42,23
+hn,DeepSeek,immediate,GPE,London,16,1.33,24
+hn,DeepSeek,immediate,GPE,Canada,16,1.33,25
+hn,DeepSeek,immediate,GPE,PostgreSQL,15,1.25,26
+hn,DeepSeek,immediate,GPE,n’t,14,1.17,27
+hn,DeepSeek,immediate,GPE,Node.js,14,1.17,28
+hn,DeepSeek,immediate,GPE,node,13,1.08,29
+hn,DeepSeek,immediate,GPE,SF,13,1.08,30
+hn,DeepSeek,immediate,GPE,Python,13,1.08,31
+hn,DeepSeek,immediate,GPE,Node,13,1.08,32
+hn,DeepSeek,immediate,GPE,GB,13,1.08,33
+hn,DeepSeek,immediate,GPE,Japan,12,1.0,34
+hn,DeepSeek,immediate,GPE,china,11,0.92,35
+hn,DeepSeek,immediate,GPE,Netflix,11,0.92,36
+hn,DeepSeek,immediate,GPE,Windsurf,10,0.83,37
+hn,DeepSeek,immediate,GPE,Israel,10,0.83,38
+hn,DeepSeek,immediate,GPE,France,10,0.83,39
+hn,DeepSeek,immediate,GPE,Shopify,9,0.75,40
+hn,DeepSeek,immediate,PERSON,OpenAI,179,14.92,1
+hn,DeepSeek,immediate,PERSON,Deepseek,155,12.92,2
+hn,DeepSeek,immediate,PERSON,Claude,111,9.25,3
+hn,DeepSeek,immediate,PERSON,devs,85,7.08,4
+hn,DeepSeek,immediate,PERSON,RL,42,3.5,5
+hn,DeepSeek,immediate,PERSON,Email,42,3.5,6
+hn,DeepSeek,immediate,PERSON,Sam Altman,39,3.25,7
+hn,DeepSeek,immediate,PERSON,Java,39,3.25,8
+hn,DeepSeek,immediate,PERSON,Docker,38,3.17,9
+hn,DeepSeek,immediate,PERSON,Grok,35,2.92,10
+hn,DeepSeek,immediate,PERSON,Twitter,34,2.83,11
+hn,DeepSeek,immediate,PERSON,Qwen,34,2.83,12
+hn,DeepSeek,immediate,PERSON,Trump,29,2.42,13
+hn,DeepSeek,immediate,PERSON,Linux,28,2.33,14
+hn,DeepSeek,immediate,PERSON,Firefox,26,2.17,15
+hn,DeepSeek,immediate,PERSON,RAG,25,2.08,16
+hn,DeepSeek,immediate,PERSON,Gemini,25,2.08,17
+hn,DeepSeek,immediate,PERSON,Remote,23,1.92,18
+hn,DeepSeek,immediate,PERSON,Chrome,23,1.92,19
+hn,DeepSeek,immediate,PERSON,Meta,22,1.83,20
+hn,DeepSeek,immediate,PERSON,Generative AI,18,1.5,21
+hn,DeepSeek,immediate,PERSON,Elon Musk,18,1.5,22
+hn,DeepSeek,immediate,PERSON,Git,17,1.42,23
+hn,DeepSeek,immediate,PERSON,Django,17,1.42,24
+hn,DeepSeek,immediate,PERSON,Javascript,16,1.33,25
+hn,DeepSeek,immediate,PERSON,Zed,15,1.25,26
+hn,DeepSeek,immediate,PERSON,Gen AI,15,1.25,27
+hn,DeepSeek,immediate,PERSON,GPT-4,14,1.17,28
+hn,DeepSeek,immediate,PERSON,Anthropic,14,1.17,29
+hn,DeepSeek,immediate,PERSON,max,13,1.08,30
+hn,DeepSeek,immediate,PERSON,Gmail,13,1.08,31
+hn,DeepSeek,immediate,PERSON,Zuckerberg,12,1.0,32
+hn,DeepSeek,immediate,PERSON,Python,12,1.0,33
+hn,DeepSeek,immediate,PERSON,GPU,12,1.0,34
+hn,DeepSeek,immediate,PERSON,Biden,12,1.0,35
+hn,DeepSeek,immediate,PERSON,Midjourney,11,0.92,36
+hn,DeepSeek,immediate,PERSON,GB,11,0.92,37
+hn,DeepSeek,immediate,PERSON,App Store,11,0.92,38
+hn,DeepSeek,immediate,PERSON,al,10,0.83,39
+hn,DeepSeek,immediate,PERSON,Vercel,10,0.83,40
+hn,DeepSeek,immediate,ORG,AI,2098,174.83,1
+hn,DeepSeek,immediate,ORG,LLM,483,40.25,2
+hn,DeepSeek,immediate,ORG,Google,336,28.0,3
+hn,DeepSeek,immediate,ORG,API,216,18.0,4
+hn,DeepSeek,immediate,ORG,AGI,151,12.58,5
+hn,DeepSeek,immediate,ORG,OpenAI,148,12.33,6
+hn,DeepSeek,immediate,ORG,Apple,134,11.17,7
+hn,DeepSeek,immediate,ORG,UI,113,9.42,8
+hn,DeepSeek,immediate,ORG,Microsoft,107,8.92,9
+hn,DeepSeek,immediate,ORG,ML,103,8.58,10
+hn,DeepSeek,immediate,ORG,GPU,100,8.33,11
+hn,DeepSeek,immediate,ORG,MCP,78,6.5,12
+hn,DeepSeek,immediate,ORG,EU,75,6.25,13
+hn,DeepSeek,immediate,ORG,Amazon,68,5.67,14
+hn,DeepSeek,immediate,ORG,Meta,65,5.42,15
+hn,DeepSeek,immediate,ORG,IP,59,4.92,16
+hn,DeepSeek,immediate,ORG,GPT,56,4.67,17
+hn,DeepSeek,immediate,ORG,TypeScript,52,4.33,18
+hn,DeepSeek,immediate,ORG,AWS,50,4.17,19
+hn,DeepSeek,immediate,ORG,DeepSeek-R1,49,4.08,20
+hn,DeepSeek,immediate,ORG,GitHub,42,3.5,21
+hn,DeepSeek,immediate,ORG,SQL,41,3.42,22
+hn,DeepSeek,immediate,ORG,CPU,41,3.42,23
+hn,DeepSeek,immediate,ORG,AI/ML,41,3.42,24
+hn,DeepSeek,immediate,ORG,Claude,40,3.33,25
+hn,DeepSeek,immediate,ORG,Trump,39,3.25,26
+hn,DeepSeek,immediate,ORG,DeepSeek R1,39,3.25,27
+hn,DeepSeek,immediate,ORG,AMD,37,3.08,28
+hn,DeepSeek,immediate,ORG,JavaScript,36,3.0,29
+hn,DeepSeek,immediate,ORG,YouTube,35,2.92,30
+hn,DeepSeek,immediate,ORG,PDF,33,2.75,31
+hn,DeepSeek,immediate,ORG,CS,33,2.75,32
+hn,DeepSeek,immediate,ORG,Wikipedia,32,2.67,33
+hn,DeepSeek,immediate,ORG,TikTok,32,2.67,34
+hn,DeepSeek,immediate,ORG,OCR,32,2.67,35
+hn,DeepSeek,immediate,ORG,IDE,32,2.67,36
+hn,DeepSeek,immediate,ORG,Deepseek R1,32,2.67,37
+hn,DeepSeek,immediate,ORG,RAM,31,2.58,38
+hn,DeepSeek,immediate,ORG,Intel,30,2.5,39
+hn,DeepSeek,immediate,ORG,CSS,28,2.33,40
+hn,DeepSeek,immediate,LOC,Europe,41,3.42,1
+hn,DeepSeek,immediate,LOC,Silicon Valley,23,1.92,2
+hn,DeepSeek,immediate,LOC,Earth,19,1.58,3
+hn,DeepSeek,immediate,LOC,Windows,14,1.17,4
+hn,DeepSeek,immediate,LOC,West,10,0.83,5
+hn,DeepSeek,immediate,LOC,NYC,10,0.83,6
+hn,DeepSeek,immediate,LOC,Mars,7,0.58,7
+hn,DeepSeek,immediate,LOC,Bay Area,5,0.42,8
+hn,DeepSeek,immediate,LOC,Africa,5,0.42,9
+hn,DeepSeek,immediate,LOC,Duolingo,4,0.33,10
+hn,DeepSeek,immediate,LOC,middle east,3,0.25,11
+hn,DeepSeek,immediate,LOC,SF Bay Area,3,0.25,12
+hn,DeepSeek,immediate,LOC,Ollama,3,0.25,13
+hn,DeepSeek,immediate,LOC,North America,3,0.25,14
+hn,DeepSeek,immediate,LOC,Jinja,3,0.25,15
+hn,DeepSeek,immediate,LOC,Google AI,3,0.25,16
+hn,DeepSeek,immediate,LOC,Asia,3,0.25,17
+hn,DeepSeek,immediate,LOC,Windows 11,2,0.17,18
+hn,DeepSeek,immediate,LOC,Wild West,2,0.17,19
+hn,DeepSeek,immediate,LOC,Western AI,2,0.17,20
+hn,DeepSeek,immediate,LOC,TFA,2,0.17,21
+hn,DeepSeek,immediate,LOC,Milky Way,2,0.17,22
+hn,DeepSeek,immediate,LOC,Lean 4,2,0.17,23
+hn,DeepSeek,immediate,LOC,Latin America,2,0.17,24
+hn,DeepSeek,immediate,LOC,Google Maps,2,0.17,25
+hn,DeepSeek,immediate,LOC,Google Docs,2,0.17,26
+hn,DeepSeek,immediate,LOC,East,2,0.17,27
+hn,DeepSeek,immediate,LOC,Agentic AI,2,0.17,28
+hn,DeepSeek,immediate,LOC,• Eliminates,1,0.08,29
+hn,DeepSeek,immediate,LOC,shizophasia,1,0.08,30
+hn,DeepSeek,immediate,LOC,moon landing,1,0.08,31
+hn,DeepSeek,immediate,LOC,midwest,1,0.08,32
+hn,DeepSeek,immediate,LOC,medina,1,0.08,33
+hn,DeepSeek,immediate,LOC,kagi premium,1,0.08,34
+hn,DeepSeek,immediate,LOC,europe,1,0.08,35
+hn,DeepSeek,immediate,LOC,africa,1,0.08,36
+hn,DeepSeek,immediate,LOC,Zig,1,0.08,37
+hn,DeepSeek,immediate,LOC,Zarin,1,0.08,38
+hn,DeepSeek,immediate,LOC,Windows Vista,1,0.08,39
+hn,DeepSeek,immediate,LOC,Windows OS,1,0.08,40
+hn,DeepSeek,immediate,NORP,Chinese,162,13.5,1
+hn,DeepSeek,immediate,NORP,American,60,5.0,2
+hn,DeepSeek,immediate,NORP,Americans,26,2.17,3
+hn,DeepSeek,immediate,NORP,Japanese,24,2.0,4
+hn,DeepSeek,immediate,NORP,DeepSeek,24,2.0,5
+hn,DeepSeek,immediate,NORP,German,22,1.83,6
+hn,DeepSeek,immediate,NORP,European,18,1.5,7
+hn,DeepSeek,immediate,NORP,chinese,12,1.0,8
+hn,DeepSeek,immediate,NORP,Russian,12,1.0,9
+hn,DeepSeek,immediate,NORP,Indian,12,1.0,10
+hn,DeepSeek,immediate,NORP,Windows,11,0.92,11
+hn,DeepSeek,immediate,NORP,Ghibli,11,0.92,12
+hn,DeepSeek,immediate,NORP,French,10,0.83,13
+hn,DeepSeek,immediate,NORP,Deepseek,10,0.83,14
+hn,DeepSeek,immediate,NORP,English,9,0.75,15
+hn,DeepSeek,immediate,NORP,British,9,0.75,16
+hn,DeepSeek,immediate,NORP,Western,8,0.67,17
+hn,DeepSeek,immediate,NORP,Tesla,8,0.67,18
+hn,DeepSeek,immediate,NORP,Spanish,8,0.67,19
+hn,DeepSeek,immediate,NORP,Reddit,7,0.58,20
+hn,DeepSeek,immediate,NORP,Israeli,7,0.58,21
+hn,DeepSeek,immediate,NORP,Democrats,7,0.58,22
+hn,DeepSeek,immediate,NORP,Canadian,7,0.58,23
+hn,DeepSeek,immediate,NORP,creepy,6,0.5,24
+hn,DeepSeek,immediate,NORP,Nazi,6,0.5,25
+hn,DeepSeek,immediate,NORP,Italian,6,0.5,26
+hn,DeepSeek,immediate,NORP,Greek,6,0.5,27
+hn,DeepSeek,immediate,NORP,non-US,5,0.42,28
+hn,DeepSeek,immediate,NORP,Vibe,5,0.42,29
+hn,DeepSeek,immediate,NORP,Dutch,5,0.42,30
+hn,DeepSeek,immediate,NORP,Cambrian,5,0.42,31
+hn,DeepSeek,immediate,NORP,C++,5,0.42,32
+hn,DeepSeek,immediate,NORP,Bayesian,5,0.42,33
+hn,DeepSeek,immediate,NORP,english,4,0.33,34
+hn,DeepSeek,immediate,NORP,Swiss,4,0.33,35
+hn,DeepSeek,immediate,NORP,South Korean,4,0.33,36
+hn,DeepSeek,immediate,NORP,Russians,4,0.33,37
+hn,DeepSeek,immediate,NORP,Ollama,4,0.33,38
+hn,DeepSeek,immediate,NORP,Nazis,4,0.33,39
+hn,DeepSeek,immediate,NORP,Korean,4,0.33,40
+hn,DeepSeek,immediate,PRODUCT,DeepSeek,477,39.75,1
+hn,DeepSeek,immediate,PRODUCT,GitHub,22,1.83,2
+hn,DeepSeek,immediate,PRODUCT,YouTube,21,1.75,3
+hn,DeepSeek,immediate,PRODUCT,100x,21,1.75,4
+hn,DeepSeek,immediate,PRODUCT,Llama,20,1.67,5
+hn,DeepSeek,immediate,PRODUCT,DeepSeek-V3,15,1.25,6
+hn,DeepSeek,immediate,PRODUCT,MoE,14,1.17,7
+hn,DeepSeek,immediate,PRODUCT,Linux,13,1.08,8
+hn,DeepSeek,immediate,PRODUCT,LLM,12,1.0,9
+hn,DeepSeek,immediate,PRODUCT,DeepSeek R1,12,1.0,10
+hn,DeepSeek,immediate,PRODUCT,VS Code,11,0.92,11
+hn,DeepSeek,immediate,PRODUCT,VC,11,0.92,12
+hn,DeepSeek,immediate,PRODUCT,Photoshop,11,0.92,13
+hn,DeepSeek,immediate,PRODUCT,Excel,9,0.75,14
+hn,DeepSeek,immediate,PRODUCT,CRM,8,0.67,15
+hn,DeepSeek,immediate,PRODUCT,JS,6,0.5,16
+hn,DeepSeek,immediate,PRODUCT,Windows,5,0.42,17
+hn,DeepSeek,immediate,PRODUCT,Model Context Protocol,5,0.42,18
+hn,DeepSeek,immediate,PRODUCT,DeepSeek-R1,5,0.42,19
+hn,DeepSeek,immediate,PRODUCT,DeepMind,5,0.42,20
+hn,DeepSeek,immediate,PRODUCT,google,4,0.33,21
+hn,DeepSeek,immediate,PRODUCT,JavaScript,4,0.33,22
+hn,DeepSeek,immediate,PRODUCT,Claude 3.5 Sonnet,4,0.33,23
+hn,DeepSeek,immediate,PRODUCT,CA,4,0.33,24
+hn,DeepSeek,immediate,PRODUCT,100k,4,0.33,25
+hn,DeepSeek,immediate,PRODUCT,Youtube,3,0.25,26
+hn,DeepSeek,immediate,PRODUCT,Tetris,3,0.25,27
+hn,DeepSeek,immediate,PRODUCT,Swift,3,0.25,28
+hn,DeepSeek,immediate,PRODUCT,R1,3,0.25,29
+hn,DeepSeek,immediate,PRODUCT,Open,3,0.25,30
+hn,DeepSeek,immediate,PRODUCT,Minecraft,3,0.25,31
+hn,DeepSeek,immediate,PRODUCT,Llama 3,3,0.25,32
+hn,DeepSeek,immediate,PRODUCT,Janus,3,0.25,33
+hn,DeepSeek,immediate,PRODUCT,Google Docs,3,0.25,34
+hn,DeepSeek,immediate,PRODUCT,DeepSeek-V3-0324,3,0.25,35
+hn,DeepSeek,immediate,PRODUCT,DeepSeek-R1-Zero,3,0.25,36
+hn,DeepSeek,immediate,PRODUCT,DeepSeek V3,3,0.25,37
+hn,DeepSeek,immediate,PRODUCT,Claude 3.5,3,0.25,38
+hn,DeepSeek,immediate,PRODUCT,Classic,3,0.25,39
+hn,DeepSeek,immediate,PRODUCT,CO2,3,0.25,40
+hn,DeepSeek,immediate,LAW,DeepSeek,89,7.42,1
+hn,DeepSeek,immediate,LAW,AI Act,5,0.42,2
+hn,DeepSeek,immediate,LAW,First Amendment,4,0.33,3
+hn,DeepSeek,immediate,LAW,Claude 3.7,4,0.33,4
+hn,DeepSeek,immediate,LAW,Windows 11,3,0.25,5
+hn,DeepSeek,immediate,LAW,Pixel 9,2,0.17,6
+hn,DeepSeek,immediate,LAW,No-Code,2,0.17,7
+hn,DeepSeek,immediate,LAW,Deepseek V3,2,0.17,8
+hn,DeepSeek,immediate,LAW,Chapter 2,2,0.17,9
+hn,DeepSeek,immediate,LAW,section 2.3.2,1,0.08,10
+hn,DeepSeek,immediate,LAW,iPod HiFi,1,0.08,11
+hn,DeepSeek,immediate,LAW,chapter 3.2,1,0.08,12
+hn,DeepSeek,immediate,LAW,article nov 2024,1,0.08,13
+hn,DeepSeek,immediate,LAW,anti-LLM/AI,1,0.08,14
+hn,DeepSeek,immediate,LAW,a “User Agreement,1,0.08,15
+hn,DeepSeek,immediate,LAW,a Xeon 6748P,1,0.08,16
+hn,DeepSeek,immediate,LAW,"a ""Dorian Gray",1,0.08,17
+hn,DeepSeek,immediate,LAW,\n,1,0.08,18
+hn,DeepSeek,immediate,LAW,Turing Test,1,0.08,19
+hn,DeepSeek,immediate,LAW,Thinking Code,1,0.08,20
+hn,DeepSeek,immediate,LAW,These 2 cents,1,0.08,21
+hn,DeepSeek,immediate,LAW,Tesseract 5.5,1,0.08,22
+hn,DeepSeek,immediate,LAW,Site-Content,1,0.08,23
+hn,DeepSeek,immediate,LAW,Section 5.6,1,0.08,24
+hn,DeepSeek,immediate,LAW,Screen Capture API,1,0.08,25
+hn,DeepSeek,immediate,LAW,Recital 12 So,1,0.08,26
+hn,DeepSeek,immediate,LAW,Recital 12,1,0.08,27
+hn,DeepSeek,immediate,LAW,Point 5,1,0.08,28
+hn,DeepSeek,immediate,LAW,Phase 2,1,0.08,29
+hn,DeepSeek,immediate,LAW,No-Code AI Workflow,1,0.08,30
+hn,DeepSeek,immediate,LAW,No 1 with Style,1,0.08,31
+hn,DeepSeek,immediate,LAW,No 1,1,0.08,32
+hn,DeepSeek,immediate,LAW,Natural Language Revolution in App Development Source,1,0.08,33
+hn,DeepSeek,immediate,LAW,Move 37,1,0.08,34
+hn,DeepSeek,immediate,LAW,Miranda,1,0.08,35
+hn,DeepSeek,immediate,LAW,Merchant Marine Act,1,0.08,36
+hn,DeepSeek,immediate,LAW,Magnitsky Act,1,0.08,37
+hn,DeepSeek,immediate,LAW,Lean 4,1,0.08,38
+hn,DeepSeek,immediate,LAW,Jones Act,1,0.08,39
+hn,DeepSeek,immediate,LAW,Ironies of Automation,1,0.08,40
+hn,DeepSeek,immediate,WORK_OF_ART,AI,125,10.42,1
+hn,DeepSeek,immediate,WORK_OF_ART,PhD,25,2.08,2
+hn,DeepSeek,immediate,WORK_OF_ART,Claude Code,11,0.92,3
+hn,DeepSeek,immediate,WORK_OF_ART,DeepSeek R1,9,0.75,4
+hn,DeepSeek,immediate,WORK_OF_ART,Waymo,8,0.67,5
+hn,DeepSeek,immediate,WORK_OF_ART,XYZ,4,0.33,6
+hn,DeepSeek,immediate,WORK_OF_ART,VR,4,0.33,7
+hn,DeepSeek,immediate,WORK_OF_ART,Terminator,4,0.33,8
+hn,DeepSeek,immediate,WORK_OF_ART,Gemini 2.5,4,0.33,9
+hn,DeepSeek,immediate,WORK_OF_ART,Open,3,0.25,10
+hn,DeepSeek,immediate,WORK_OF_ART,MBA,3,0.25,11
+hn,DeepSeek,immediate,WORK_OF_ART,Gemini,3,0.25,12
+hn,DeepSeek,immediate,WORK_OF_ART,Bible,3,0.25,13
+hn,DeepSeek,immediate,WORK_OF_ART,Y Combinator,2,0.17,14
+hn,DeepSeek,immediate,WORK_OF_ART,"Verilog, VHDL Management",2,0.17,15
+hn,DeepSeek,immediate,WORK_OF_ART,Trump,2,0.17,16
+hn,DeepSeek,immediate,WORK_OF_ART,Terminator 2,2,0.17,17
+hn,DeepSeek,immediate,WORK_OF_ART,Stargate,2,0.17,18
+hn,DeepSeek,immediate,WORK_OF_ART,Star Trek,2,0.17,19
+hn,DeepSeek,immediate,WORK_OF_ART,Roo Code,2,0.17,20
+hn,DeepSeek,immediate,WORK_OF_ART,Nobel Prize,2,0.17,21
+hn,DeepSeek,immediate,WORK_OF_ART,Magnificent Seven,2,0.17,22
+hn,DeepSeek,immediate,WORK_OF_ART,Love Your Feedback,2,0.17,23
+hn,DeepSeek,immediate,WORK_OF_ART,Llama 3.3 70B,2,0.17,24
+hn,DeepSeek,immediate,WORK_OF_ART,Humanity's Last Exam,2,0.17,25
+hn,DeepSeek,immediate,WORK_OF_ART,Humane AI Pin,2,0.17,26
+hn,DeepSeek,immediate,WORK_OF_ART,Hey Google,2,0.17,27
+hn,DeepSeek,immediate,WORK_OF_ART,Grok-3,2,0.17,28
+hn,DeepSeek,immediate,WORK_OF_ART,Gemini Advanced,2,0.17,29
+hn,DeepSeek,immediate,WORK_OF_ART,Gemini 2.0 Flash,2,0.17,30
+hn,DeepSeek,immediate,WORK_OF_ART,GPT-4,2,0.17,31
+hn,DeepSeek,immediate,WORK_OF_ART,Facebook and Instagram,2,0.17,32
+hn,DeepSeek,immediate,WORK_OF_ART,Deepseek V3,2,0.17,33
+hn,DeepSeek,immediate,WORK_OF_ART,DeepThink (R1,2,0.17,34
+hn,DeepSeek,immediate,WORK_OF_ART,Deep Research,2,0.17,35
+hn,DeepSeek,immediate,WORK_OF_ART,Deep Learning,2,0.17,36
+hn,DeepSeek,immediate,WORK_OF_ART,Comp AI,2,0.17,37
+hn,DeepSeek,immediate,WORK_OF_ART,CV,2,0.17,38
+hn,DeepSeek,immediate,WORK_OF_ART,AI Startup School,2,0.17,39
+hn,DeepSeek,immediate,WORK_OF_ART,AI Music,2,0.17,40
+hn,DeepSeek,immediate,EVENT,Cold War,5,0.42,1
+hn,DeepSeek,immediate,EVENT,Industrial Revolution,4,0.33,2
+hn,DeepSeek,immediate,EVENT,No-Code,3,0.25,3
+hn,DeepSeek,immediate,EVENT,WWII,2,0.17,4
+hn,DeepSeek,immediate,EVENT,Super Bowl,2,0.17,5
+hn,DeepSeek,immediate,EVENT,Series,2,0.17,6
+hn,DeepSeek,immediate,EVENT,R1-Zero,2,0.17,7
+hn,DeepSeek,immediate,EVENT,“No AI,1,0.08,8
+hn,DeepSeek,immediate,EVENT,‘Titanic’ risks of overconfidence,1,0.08,9
+hn,DeepSeek,immediate,EVENT,World War,1,0.08,10
+hn,DeepSeek,immediate,EVENT,World ID,1,0.08,11
+hn,DeepSeek,immediate,EVENT,Whiskey-Tango-Foxtrot BOOGALOO AI,1,0.08,12
+hn,DeepSeek,immediate,EVENT,Weekly Discovery and Made For You,1,0.08,13
+hn,DeepSeek,immediate,EVENT,War on Terror,1,0.08,14
+hn,DeepSeek,immediate,EVENT,WW II,1,0.08,15
+hn,DeepSeek,immediate,EVENT,VS Code,1,0.08,16
+hn,DeepSeek,immediate,EVENT,VR,1,0.08,17
+hn,DeepSeek,immediate,EVENT,Tianamen Square Massacre,1,0.08,18
+hn,DeepSeek,immediate,EVENT,Tianamen Square Event,1,0.08,19
+hn,DeepSeek,immediate,EVENT,ThinkPad X250 and,1,0.08,20
+hn,DeepSeek,immediate,EVENT,These Super Bowl,1,0.08,21
+hn,DeepSeek,immediate,EVENT,Telum II,1,0.08,22
+hn,DeepSeek,immediate,EVENT,SF/Bay Area,1,0.08,23
+hn,DeepSeek,immediate,EVENT,Real-World Examples,1,0.08,24
+hn,DeepSeek,immediate,EVENT,ROS1/ROS2,1,0.08,25
+hn,DeepSeek,immediate,EVENT,Pytorch,1,0.08,26
+hn,DeepSeek,immediate,EVENT,Protocol Revolution,1,0.08,27
+hn,DeepSeek,immediate,EVENT,Proclamation 10043,1,0.08,28
+hn,DeepSeek,immediate,EVENT,Plan/Act,1,0.08,29
+hn,DeepSeek,immediate,EVENT,No/Low Code,1,0.08,30
+hn,DeepSeek,immediate,EVENT,New Year,1,0.08,31
+hn,DeepSeek,immediate,EVENT,Mistral Series - Mistral Nemo: Flagship,1,0.08,32
+hn,DeepSeek,immediate,EVENT,January 25 Revolution,1,0.08,33
+hn,DeepSeek,immediate,EVENT,Inboto,1,0.08,34
+hn,DeepSeek,immediate,EVENT,IdP,1,0.08,35
+hn,DeepSeek,immediate,EVENT,ISO 27001,1,0.08,36
+hn,DeepSeek,immediate,EVENT,High Noon,1,0.08,37
+hn,DeepSeek,immediate,EVENT,Great AI Wars,1,0.08,38
+hn,DeepSeek,immediate,EVENT,Gravitas Code is Open for Viewing,1,0.08,39
+hn,DeepSeek,immediate,EVENT,GB/s,1,0.08,40
+hn,DeepSeek,long,ORG,AI,2654,221.17,1
+hn,DeepSeek,long,ORG,LLM,545,45.42,2
+hn,DeepSeek,long,ORG,API,303,25.25,3
+hn,DeepSeek,long,ORG,Google,248,20.67,4
+hn,DeepSeek,long,ORG,MCP,183,15.25,5
+hn,DeepSeek,long,ORG,UI,143,11.92,6
+hn,DeepSeek,long,ORG,CLI,137,11.42,7
+hn,DeepSeek,long,ORG,Claude,119,9.92,8
+hn,DeepSeek,long,ORG,Apple,110,9.17,9
+hn,DeepSeek,long,ORG,Microsoft,101,8.42,10
+hn,DeepSeek,long,ORG,TypeScript,91,7.58,11
+hn,DeepSeek,long,ORG,AGI,78,6.5,12
+hn,DeepSeek,long,ORG,MIT,71,5.92,13
+hn,DeepSeek,long,ORG,GPU,70,5.83,14
+hn,DeepSeek,long,ORG,GitHub,69,5.75,15
+hn,DeepSeek,long,ORG,Amazon,66,5.5,16
+hn,DeepSeek,long,ORG,AWS,63,5.25,17
+hn,DeepSeek,long,ORG,CI,61,5.08,18
+hn,DeepSeek,long,ORG,ML,56,4.67,19
+hn,DeepSeek,long,ORG,RAM,55,4.58,20
+hn,DeepSeek,long,ORG,OpenAI,55,4.58,21
+hn,DeepSeek,long,ORG,CPU,51,4.25,22
+hn,DeepSeek,long,ORG,GPT,49,4.08,23
+hn,DeepSeek,long,ORG,PDF,47,3.92,24
+hn,DeepSeek,long,ORG,EU,45,3.75,25
+hn,DeepSeek,long,ORG,Android,45,3.75,26
+hn,DeepSeek,long,ORG,SQL,44,3.67,27
+hn,DeepSeek,long,ORG,IP,42,3.5,28
+hn,DeepSeek,long,ORG,HTML,42,3.5,29
+hn,DeepSeek,long,ORG,SDK,40,3.33,30
+hn,DeepSeek,long,ORG,Meta,39,3.25,31
+hn,DeepSeek,long,ORG,CS,38,3.17,32
+hn,DeepSeek,long,ORG,JavaScript,36,3.0,33
+hn,DeepSeek,long,ORG,SEO,34,2.83,34
+hn,DeepSeek,long,ORG,YouTube,31,2.58,35
+hn,DeepSeek,long,ORG,CSS,31,2.58,36
+hn,DeepSeek,long,ORG,Slack,29,2.42,37
+hn,DeepSeek,long,ORG,Markdown,29,2.42,38
+hn,DeepSeek,long,ORG,LangChain,28,2.33,39
+hn,DeepSeek,long,ORG,Software,27,2.25,40
+hn,DeepSeek,long,PRODUCT,OpenClaw,56,4.67,1
+hn,DeepSeek,long,PRODUCT,GitHub,48,4.0,2
+hn,DeepSeek,long,PRODUCT,DeepSeek,35,2.92,3
+hn,DeepSeek,long,PRODUCT,VC,25,2.08,4
+hn,DeepSeek,long,PRODUCT,Excel,24,2.0,5
+hn,DeepSeek,long,PRODUCT,Linux,19,1.58,6
+hn,DeepSeek,long,PRODUCT,CRM,17,1.42,7
+hn,DeepSeek,long,PRODUCT,VS Code,16,1.33,8
+hn,DeepSeek,long,PRODUCT,YouTube,15,1.25,9
+hn,DeepSeek,long,PRODUCT,Photoshop,14,1.17,10
+hn,DeepSeek,long,PRODUCT,OpenCode,14,1.17,11
+hn,DeepSeek,long,PRODUCT,Claude Code,13,1.08,12
+hn,DeepSeek,long,PRODUCT,Opus 4.6,12,1.0,13
+hn,DeepSeek,long,PRODUCT,LLM,12,1.0,14
+hn,DeepSeek,long,PRODUCT,Apache 2.0,12,1.0,15
+hn,DeepSeek,long,PRODUCT,100x,12,1.0,16
+hn,DeepSeek,long,PRODUCT,Windows,9,0.75,17
+hn,DeepSeek,long,PRODUCT,JS,9,0.75,18
+hn,DeepSeek,long,PRODUCT,google,7,0.58,19
+hn,DeepSeek,long,PRODUCT,MoE,7,0.58,20
+hn,DeepSeek,long,PRODUCT,CA,7,0.58,21
+hn,DeepSeek,long,PRODUCT,Emacs,6,0.5,22
+hn,DeepSeek,long,PRODUCT,SHA-256,5,0.42,23
+hn,DeepSeek,long,PRODUCT,M1,5,0.42,24
+hn,DeepSeek,long,PRODUCT,Llama,5,0.42,25
+hn,DeepSeek,long,PRODUCT,JavaScript,5,0.42,26
+hn,DeepSeek,long,PRODUCT,100k,5,0.42,27
+hn,DeepSeek,long,PRODUCT,Model Context Protocol,4,0.33,28
+hn,DeepSeek,long,PRODUCT,Google Cloud,4,0.33,29
+hn,DeepSeek,long,PRODUCT,Discovery,4,0.33,30
+hn,DeepSeek,long,PRODUCT,DeepMind,4,0.33,31
+hn,DeepSeek,long,PRODUCT,Telegram,3,0.25,32
+hn,DeepSeek,long,PRODUCT,Ramp Inspect,3,0.25,33
+hn,DeepSeek,long,PRODUCT,IPs,3,0.25,34
+hn,DeepSeek,long,PRODUCT,401k,3,0.25,35
+hn,DeepSeek,long,PRODUCT,300k,3,0.25,36
+hn,DeepSeek,long,PRODUCT,101,3,0.25,37
+hn,DeepSeek,long,PRODUCT,ZigZag,2,0.17,38
+hn,DeepSeek,long,PRODUCT,Xcelerator,2,0.17,39
+hn,DeepSeek,long,PRODUCT,Vibe,2,0.17,40
+hn,DeepSeek,long,GPE,AI,7286,607.17,1
+hn,DeepSeek,long,GPE,US,218,18.17,2
+hn,DeepSeek,long,GPE,Cursor,121,10.08,3
+hn,DeepSeek,long,GPE,OpenAI,98,8.17,4
+hn,DeepSeek,long,GPE,Gemini,88,7.33,5
+hn,DeepSeek,long,GPE,China,79,6.58,6
+hn,DeepSeek,long,GPE,React,78,6.5,7
+hn,DeepSeek,long,GPE,Nvidia,47,3.92,8
+hn,DeepSeek,long,GPE,PostgreSQL,40,3.33,9
+hn,DeepSeek,long,GPE,Next.js,38,3.17,10
+hn,DeepSeek,long,GPE,Reddit,34,2.83,11
+hn,DeepSeek,long,GPE,Node.js,31,2.58,12
+hn,DeepSeek,long,GPE,Linux,31,2.58,13
+hn,DeepSeek,long,GPE,UK,29,2.42,14
+hn,DeepSeek,long,GPE,America,29,2.42,15
+hn,DeepSeek,long,GPE,U.S,28,2.33,16
+hn,DeepSeek,long,GPE,USA,23,1.92,17
+hn,DeepSeek,long,GPE,n’t,21,1.75,18
+hn,DeepSeek,long,GPE,San Francisco,21,1.75,19
+hn,DeepSeek,long,GPE,India,20,1.67,20
+hn,DeepSeek,long,GPE,United States,18,1.5,21
+hn,DeepSeek,long,GPE,LinkedIn,18,1.5,22
+hn,DeepSeek,long,GPE,cursor,17,1.42,23
+hn,DeepSeek,long,GPE,SF,17,1.42,24
+hn,DeepSeek,long,GPE,Windsurf,16,1.33,25
+hn,DeepSeek,long,GPE,Github,16,1.33,26
+hn,DeepSeek,long,GPE,Taiwan,15,1.25,27
+hn,DeepSeek,long,GPE,Canada,15,1.25,28
+hn,DeepSeek,long,GPE,Iran,14,1.17,29
+hn,DeepSeek,long,GPE,Anthropic,13,1.08,30
+hn,DeepSeek,long,GPE,Germany,12,1.0,31
+hn,DeepSeek,long,GPE,node,11,0.92,32
+hn,DeepSeek,long,GPE,Spotify,11,0.92,33
+hn,DeepSeek,long,GPE,Hollywood,11,0.92,34
+hn,DeepSeek,long,GPE,California,11,0.92,35
+hn,DeepSeek,long,GPE,Ukraine,9,0.75,36
+hn,DeepSeek,long,GPE,New York,9,0.75,37
+hn,DeepSeek,long,GPE,MS,9,0.75,38
+hn,DeepSeek,long,GPE,CV,9,0.75,39
+hn,DeepSeek,long,GPE,CI,9,0.75,40
+hn,DeepSeek,long,PERSON,Claude,297,24.75,1
+hn,DeepSeek,long,PERSON,devs,95,7.92,2
+hn,DeepSeek,long,PERSON,OpenAI,81,6.75,3
+hn,DeepSeek,long,PERSON,Claude Code,80,6.67,4
+hn,DeepSeek,long,PERSON,Docker,78,6.5,5
+hn,DeepSeek,long,PERSON,JSON,57,4.75,6
+hn,DeepSeek,long,PERSON,Gemini,42,3.5,7
+hn,DeepSeek,long,PERSON,Linux,39,3.25,8
+hn,DeepSeek,long,PERSON,Anthropic,39,3.25,9
+hn,DeepSeek,long,PERSON,Grok,38,3.17,10
+hn,DeepSeek,long,PERSON,Twitter,35,2.92,11
+hn,DeepSeek,long,PERSON,RAG,35,2.92,12
+hn,DeepSeek,long,PERSON,Email,31,2.58,13
+hn,DeepSeek,long,PERSON,Git,29,2.42,14
+hn,DeepSeek,long,PERSON,Java,26,2.17,15
+hn,DeepSeek,long,PERSON,Deepseek,26,2.17,16
+hn,DeepSeek,long,PERSON,Vercel,24,2.0,17
+hn,DeepSeek,long,PERSON,Sam Altman,24,2.0,18
+hn,DeepSeek,long,PERSON,max,21,1.75,19
+hn,DeepSeek,long,PERSON,Palantir,20,1.67,20
+hn,DeepSeek,long,PERSON,Repo,19,1.58,21
+hn,DeepSeek,long,PERSON,Redis,18,1.5,22
+hn,DeepSeek,long,PERSON,Jira,18,1.5,23
+hn,DeepSeek,long,PERSON,App Store,18,1.5,24
+hn,DeepSeek,long,PERSON,C++,17,1.42,25
+hn,DeepSeek,long,PERSON,Trump,16,1.33,26
+hn,DeepSeek,long,PERSON,Qwen,16,1.33,27
+hn,DeepSeek,long,PERSON,OpenClaw,16,1.33,28
+hn,DeepSeek,long,PERSON,Firefox,16,1.33,29
+hn,DeepSeek,long,PERSON,Python,15,1.25,30
+hn,DeepSeek,long,PERSON,Kimi,15,1.25,31
+hn,DeepSeek,long,PERSON,Gemini CLI,15,1.25,32
+hn,DeepSeek,long,PERSON,Elon Musk,15,1.25,33
+hn,DeepSeek,long,PERSON,Chrome,15,1.25,34
+hn,DeepSeek,long,PERSON,AI,15,1.25,35
+hn,DeepSeek,long,PERSON,Gmail,14,1.17,36
+hn,DeepSeek,long,PERSON,Mac,13,1.08,37
+hn,DeepSeek,long,PERSON,Bob,13,1.08,38
+hn,DeepSeek,long,PERSON,Remote,12,1.0,39
+hn,DeepSeek,long,PERSON,Meta,12,1.0,40
+hn,DeepSeek,long,NORP,Chinese,69,5.75,1
+hn,DeepSeek,long,NORP,American,32,2.67,2
+hn,DeepSeek,long,NORP,European,26,2.17,3
+hn,DeepSeek,long,NORP,Windows,24,2.0,4
+hn,DeepSeek,long,NORP,Americans,16,1.33,5
+hn,DeepSeek,long,NORP,German,11,0.92,6
+hn,DeepSeek,long,NORP,Anthropic,11,0.92,7
+hn,DeepSeek,long,NORP,Tesla,10,0.83,8
+hn,DeepSeek,long,NORP,Obsidian,10,0.83,9
+hn,DeepSeek,long,NORP,C++,10,0.83,10
+hn,DeepSeek,long,NORP,Lambda,9,0.75,11
+hn,DeepSeek,long,NORP,French,9,0.75,12
+hn,DeepSeek,long,NORP,English,9,0.75,13
+hn,DeepSeek,long,NORP,scan,8,0.67,14
+hn,DeepSeek,long,NORP,Reddit,7,0.58,15
+hn,DeepSeek,long,NORP,PyPI,7,0.58,16
+hn,DeepSeek,long,NORP,Japanese,7,0.58,17
+hn,DeepSeek,long,NORP,Europeans,7,0.58,18
+hn,DeepSeek,long,NORP,non-zero,6,0.5,19
+hn,DeepSeek,long,NORP,British,6,0.5,20
+hn,DeepSeek,long,NORP,non-US,5,0.42,21
+hn,DeepSeek,long,NORP,Western,5,0.42,22
+hn,DeepSeek,long,NORP,Swiss,5,0.42,23
+hn,DeepSeek,long,NORP,Dutch,5,0.42,24
+hn,DeepSeek,long,NORP,english,4,0.33,25
+hn,DeepSeek,long,NORP,chinese,4,0.33,26
+hn,DeepSeek,long,NORP,Tiktok,4,0.33,27
+hn,DeepSeek,long,NORP,Prolog,4,0.33,28
+hn,DeepSeek,long,NORP,Nazi,4,0.33,29
+hn,DeepSeek,long,NORP,Indian,4,0.33,30
+hn,DeepSeek,long,NORP,Debian,4,0.33,31
+hn,DeepSeek,long,NORP,Bayesian,4,0.33,32
+hn,DeepSeek,long,NORP,Atlassian,4,0.33,33
+hn,DeepSeek,long,NORP,Asian,4,0.33,34
+hn,DeepSeek,long,NORP,polish,3,0.25,35
+hn,DeepSeek,long,NORP,american,3,0.25,36
+hn,DeepSeek,long,NORP,Ukrainian,3,0.25,37
+hn,DeepSeek,long,NORP,Spanish,3,0.25,38
+hn,DeepSeek,long,NORP,Socratic,3,0.25,39
+hn,DeepSeek,long,NORP,Russian,3,0.25,40
+hn,DeepSeek,long,WORK_OF_ART,Claude Code,172,14.33,1
+hn,DeepSeek,long,WORK_OF_ART,AI,125,10.42,2
+hn,DeepSeek,long,WORK_OF_ART,PhD,23,1.92,3
+hn,DeepSeek,long,WORK_OF_ART,OpenClaw,7,0.58,4
+hn,DeepSeek,long,WORK_OF_ART,Waymo,6,0.5,5
+hn,DeepSeek,long,WORK_OF_ART,Résumé/CV,6,0.5,6
+hn,DeepSeek,long,WORK_OF_ART,Terminator,5,0.42,7
+hn,DeepSeek,long,WORK_OF_ART,Gemini,5,0.42,8
+hn,DeepSeek,long,WORK_OF_ART,OpenCode,4,0.33,9
+hn,DeepSeek,long,WORK_OF_ART,Notion,3,0.25,10
+hn,DeepSeek,long,WORK_OF_ART,Love,3,0.25,11
+hn,DeepSeek,long,WORK_OF_ART,Gemini 3,3,0.25,12
+hn,DeepSeek,long,WORK_OF_ART,XYZ,2,0.17,13
+hn,DeepSeek,long,WORK_OF_ART,VR,2,0.17,14
+hn,DeepSeek,long,WORK_OF_ART,Universal Basic Income,2,0.17,15
+hn,DeepSeek,long,WORK_OF_ART,Star Trek,2,0.17,16
+hn,DeepSeek,long,WORK_OF_ART,Product and Engineering,2,0.17,17
+hn,DeepSeek,long,WORK_OF_ART,Postgres Hey HN,2,0.17,18
+hn,DeepSeek,long,WORK_OF_ART,Play Store,2,0.17,19
+hn,DeepSeek,long,WORK_OF_ART,Ph.D,2,0.17,20
+hn,DeepSeek,long,WORK_OF_ART,Lovable,2,0.17,21
+hn,DeepSeek,long,WORK_OF_ART,Hello World,2,0.17,22
+hn,DeepSeek,long,WORK_OF_ART,Fortune 500,2,0.17,23
+hn,DeepSeek,long,WORK_OF_ART,Content-Type,2,0.17,24
+hn,DeepSeek,long,WORK_OF_ART,Claude,2,0.17,25
+hn,DeepSeek,long,WORK_OF_ART,Bible,2,0.17,26
+hn,DeepSeek,long,WORK_OF_ART,AI Slop,2,0.17,27
+hn,DeepSeek,long,WORK_OF_ART,iCloud,1,0.08,28
+hn,DeepSeek,long,WORK_OF_ART,gpt,1,0.08,29
+hn,DeepSeek,long,WORK_OF_ART,a Galaxy S5,1,0.08,30
+hn,DeepSeek,long,WORK_OF_ART,"a ""Magnificent 7",1,0.08,31
+hn,DeepSeek,long,WORK_OF_ART,``` Requires,1,0.08,32
+hn,DeepSeek,long,WORK_OF_ART,Zombie Barbies,1,0.08,33
+hn,DeepSeek,long,WORK_OF_ART,Zero Trust,1,0.08,34
+hn,DeepSeek,long,WORK_OF_ART,ZX Spectrums,1,0.08,35
+hn,DeepSeek,long,WORK_OF_ART,Yappy,1,0.08,36
+hn,DeepSeek,long,WORK_OF_ART,YYY,1,0.08,37
+hn,DeepSeek,long,WORK_OF_ART,Y.” Please,1,0.08,38
+hn,DeepSeek,long,WORK_OF_ART,XXX,1,0.08,39
+hn,DeepSeek,long,WORK_OF_ART,"X Æ A-12""s",1,0.08,40
+hn,DeepSeek,long,LAW,Claude Code,35,2.92,1
+hn,DeepSeek,long,LAW,Windows 11,8,0.67,2
+hn,DeepSeek,long,LAW,DeepSeek,4,0.33,3
+hn,DeepSeek,long,LAW,Turing Test,2,0.17,4
+hn,DeepSeek,long,LAW,Remote EU Hours,2,0.17,5
+hn,DeepSeek,long,LAW,Layer 1,2,0.17,6
+hn,DeepSeek,long,LAW,Fortune 500,2,0.17,7
+hn,DeepSeek,long,LAW,Dell Latitude 7280,2,0.17,8
+hn,DeepSeek,long,LAW,Constitution,2,0.17,9
+hn,DeepSeek,long,LAW,Clean Code,2,0.17,10
+hn,DeepSeek,long,LAW,~/.config/Dashboard,1,0.08,11
+hn,DeepSeek,long,LAW,xBASE/FoxPro/Clipper,1,0.08,12
+hn,DeepSeek,long,LAW,section 2.3.6,1,0.08,13
+hn,DeepSeek,long,LAW,article - Speed,1,0.08,14
+hn,DeepSeek,long,LAW,a “Human Authorship,1,0.08,15
+hn,DeepSeek,long,LAW,"a ""Rabbit Hole",1,0.08,16
+hn,DeepSeek,long,LAW,Windows 12 Reportedly,1,0.08,17
+hn,DeepSeek,long,LAW,Weight We Give,1,0.08,18
+hn,DeepSeek,long,LAW,Vult DSP,1,0.08,19
+hn,DeepSeek,long,LAW,U.S./Thiel/Musk,1,0.08,20
+hn,DeepSeek,long,LAW,Trans Pacific Partnership,1,0.08,21
+hn,DeepSeek,long,LAW,Total Addressable Userbase,1,0.08,22
+hn,DeepSeek,long,LAW,Section 4.3,1,0.08,23
+hn,DeepSeek,long,LAW,Ryzen 5,1,0.08,24
+hn,DeepSeek,long,LAW,Right to Compute Act,1,0.08,25
+hn,DeepSeek,long,LAW,Resume/CV,1,0.08,26
+hn,DeepSeek,long,LAW,Phaser 3,1,0.08,27
+hn,DeepSeek,long,LAW,No-Code,1,0.08,28
+hn,DeepSeek,long,LAW,Netscape 2.02 Browser,1,0.08,29
+hn,DeepSeek,long,LAW,MUP,1,0.08,30
+hn,DeepSeek,long,LAW,Lyria 3,1,0.08,31
+hn,DeepSeek,long,LAW,LLM API,1,0.08,32
+hn,DeepSeek,long,LAW,Kagi 3,1,0.08,33
+hn,DeepSeek,long,LAW,Jupiter 2,1,0.08,34
+hn,DeepSeek,long,LAW,Jevons,1,0.08,35
+hn,DeepSeek,long,LAW,Gate 3,1,0.08,36
+hn,DeepSeek,long,LAW,Gate 2,1,0.08,37
+hn,DeepSeek,long,LAW,Gate 1,1,0.08,38
+hn,DeepSeek,long,LAW,GGUF 5,1,0.08,39
+hn,DeepSeek,long,LAW,GCC 10,1,0.08,40
+hn,DeepSeek,long,LOC,Europe,44,3.67,1
+hn,DeepSeek,long,LOC,Windows,33,2.75,2
+hn,DeepSeek,long,LOC,Earth,19,1.58,3
+hn,DeepSeek,long,LOC,Silicon Valley,10,0.83,4
+hn,DeepSeek,long,LOC,NYC,8,0.67,5
+hn,DeepSeek,long,LOC,Ollama,5,0.42,6
+hn,DeepSeek,long,LOC,Mars,5,0.42,7
+hn,DeepSeek,long,LOC,North America,4,0.33,8
+hn,DeepSeek,long,LOC,Teams,3,0.25,9
+hn,DeepSeek,long,LOC,Mythos,3,0.25,10
+hn,DeepSeek,long,LOC,Bay Area,3,0.25,11
+hn,DeepSeek,long,LOC,Asia,3,0.25,12
+hn,DeepSeek,long,LOC,Agentic AI,3,0.25,13
+hn,DeepSeek,long,LOC,Africa,3,0.25,14
+hn,DeepSeek,long,LOC,europe,2,0.17,15
+hn,DeepSeek,long,LOC,Windows Server,2,0.17,16
+hn,DeepSeek,long,LOC,Windows 95,2,0.17,17
+hn,DeepSeek,long,LOC,West,2,0.17,18
+hn,DeepSeek,long,LOC,Southeast Asia,2,0.17,19
+hn,DeepSeek,long,LOC,South America,2,0.17,20
+hn,DeepSeek,long,LOC,Middle East,2,0.17,21
+hn,DeepSeek,long,LOC,Google AI,2,0.17,22
+hn,DeepSeek,long,LOC,EU Proposal,2,0.17,23
+hn,DeepSeek,long,LOC,ELF .rela,2,0.17,24
+hn,DeepSeek,long,LOC,Digital Ocean,2,0.17,25
+hn,DeepSeek,long,LOC,Build,2,0.17,26
+hn,DeepSeek,long,LOC,• Vectorize,1,0.08,27
+hn,DeepSeek,long,LOC,• Validates,1,0.08,28
+hn,DeepSeek,long,LOC,western europe,1,0.08,29
+hn,DeepSeek,long,LOC,west coast,1,0.08,30
+hn,DeepSeek,long,LOC,post-Mythos,1,0.08,31
+hn,DeepSeek,long,LOC,pod bay,1,0.08,32
+hn,DeepSeek,long,LOC,pacific ocean,1,0.08,33
+hn,DeepSeek,long,LOC,midwest,1,0.08,34
+hn,DeepSeek,long,LOC,middle east,1,0.08,35
+hn,DeepSeek,long,LOC,google drive,1,0.08,36
+hn,DeepSeek,long,LOC,east coast,1,0.08,37
+hn,DeepSeek,long,LOC,duolingo,1,0.08,38
+hn,DeepSeek,long,LOC,bay area,1,0.08,39
+hn,DeepSeek,long,LOC,Windows WSL,1,0.08,40
+hn,DeepSeek,long,EVENT,VS Code,5,0.42,1
+hn,DeepSeek,long,EVENT,Hugo,4,0.33,2
+hn,DeepSeek,long,EVENT,Expo,4,0.33,3
+hn,DeepSeek,long,EVENT,WWII,2,0.17,4
+hn,DeepSeek,long,EVENT,Résumé/CV,2,0.17,5
+hn,DeepSeek,long,EVENT,Industrial Revolution,2,0.17,6
+hn,DeepSeek,long,EVENT,ISO 27001,2,0.17,7
+hn,DeepSeek,long,EVENT,Expedition 33,2,0.17,8
+hn,DeepSeek,long,EVENT,Cold War,2,0.17,9
+hn,DeepSeek,long,EVENT,post-WWII,1,0.08,10
+hn,DeepSeek,long,EVENT,post-LLM,1,0.08,11
+hn,DeepSeek,long,EVENT,post 2010ish,1,0.08,12
+hn,DeepSeek,long,EVENT,nights & weekends,1,0.08,13
+hn,DeepSeek,long,EVENT,hugo,1,0.08,14
+hn,DeepSeek,long,EVENT,ZERO,1,0.08,15
+hn,DeepSeek,long,EVENT,World Wide Web,1,0.08,16
+hn,DeepSeek,long,EVENT,War of the Worlds,1,0.08,17
+hn,DeepSeek,long,EVENT,Task Automation → Agentic Enterprise,1,0.08,18
+hn,DeepSeek,long,EVENT,TW/year,1,0.08,19
+hn,DeepSeek,long,EVENT,Super Bowl Ad,1,0.08,20
+hn,DeepSeek,long,EVENT,Star Trek 4 where,1,0.08,21
+hn,DeepSeek,long,EVENT,PostgreSQL Résumé/CV,1,0.08,22
+hn,DeepSeek,long,EVENT,Plan 9,1,0.08,23
+hn,DeepSeek,long,EVENT,PRScope,1,0.08,24
+hn,DeepSeek,long,EVENT,Nuclear War,1,0.08,25
+hn,DeepSeek,long,EVENT,No-Code,1,0.08,26
+hn,DeepSeek,long,EVENT,New Year's Day,1,0.08,27
+hn,DeepSeek,long,EVENT,Minit Games,1,0.08,28
+hn,DeepSeek,long,EVENT,Level II,1,0.08,29
+hn,DeepSeek,long,EVENT,LOVE,1,0.08,30
+hn,DeepSeek,long,EVENT,Iraq War,1,0.08,31
+hn,DeepSeek,long,EVENT,Iran war,1,0.08,32
+hn,DeepSeek,long,EVENT,Industrial Revolution - the,1,0.08,33
+hn,DeepSeek,long,EVENT,Illegal War,1,0.08,34
+hn,DeepSeek,long,EVENT,Gulf War,1,0.08,35
+hn,DeepSeek,long,EVENT,Global War on Terror,1,0.08,36
+hn,DeepSeek,long,EVENT,Generate War,1,0.08,37
+hn,DeepSeek,long,EVENT,First War,1,0.08,38
+hn,DeepSeek,long,EVENT,Daily - 5,1,0.08,39
+hn,DeepSeek,long,EVENT,California Labor Code §,1,0.08,40
+reddit_sample,AlphaGo,before,GPE,AI,23,403.51,1
+reddit_sample,AlphaGo,before,GPE,US,1,17.54,2
+reddit_sample,AlphaGo,before,GPE,U.S,1,17.54,3
+reddit_sample,AlphaGo,before,GPE,SF,1,17.54,4
+reddit_sample,AlphaGo,before,GPE,Pakistan,1,17.54,5
+reddit_sample,AlphaGo,before,GPE,Oregon,1,17.54,6
+reddit_sample,AlphaGo,before,GPE,New York City,1,17.54,7
+reddit_sample,AlphaGo,before,GPE,Nevada,1,17.54,8
+reddit_sample,AlphaGo,before,GPE,Mobile,1,17.54,9
+reddit_sample,AlphaGo,before,GPE,Companys,1,17.54,10
+reddit_sample,AlphaGo,before,GPE,China,1,17.54,11
+reddit_sample,AlphaGo,before,GPE,California,1,17.54,12
+reddit_sample,AlphaGo,before,ORG,AI,10,175.44,1
+reddit_sample,AlphaGo,before,ORG,Google,6,105.26,2
+reddit_sample,AlphaGo,before,ORG,Microsoft,2,35.09,3
+reddit_sample,AlphaGo,before,ORG,AI Learned,2,35.09,4
+reddit_sample,AlphaGo,before,ORG,AI Beat a Human,2,35.09,5
+reddit_sample,AlphaGo,before,ORG,eBay,1,17.54,6
+reddit_sample,AlphaGo,before,ORG,cor,1,17.54,7
+reddit_sample,AlphaGo,before,ORG,Yahoo,1,17.54,8
+reddit_sample,AlphaGo,before,ORG,UN,1,17.54,9
+reddit_sample,AlphaGo,before,ORG,Tesla,1,17.54,10
+reddit_sample,AlphaGo,before,ORG,TB,1,17.54,11
+reddit_sample,AlphaGo,before,ORG,Pioneer,1,17.54,12
+reddit_sample,AlphaGo,before,ORG,Panel - The Future of AI,1,17.54,13
+reddit_sample,AlphaGo,before,ORG,NLP,1,17.54,14
+reddit_sample,AlphaGo,before,ORG,Jarvis in Iron Man,1,17.54,15
+reddit_sample,AlphaGo,before,ORG,Integration of Artificial Intelligence (AI,1,17.54,16
+reddit_sample,AlphaGo,before,ORG,Human-Level AI Multi-conference,1,17.54,17
+reddit_sample,AlphaGo,before,ORG,Google System,1,17.54,18
+reddit_sample,AlphaGo,before,ORG,Future of Life Instutute,1,17.54,19
+reddit_sample,AlphaGo,before,ORG,Eyeriss - MIT,1,17.54,20
+reddit_sample,AlphaGo,before,ORG,Develop,1,17.54,21
+reddit_sample,AlphaGo,before,ORG,DMV,1,17.54,22
+reddit_sample,AlphaGo,before,ORG,Control Problem,1,17.54,23
+reddit_sample,AlphaGo,before,ORG,Artificial Intelligence,1,17.54,24
+reddit_sample,AlphaGo,before,ORG,Artificial General Intelligence 2016,1,17.54,25
+reddit_sample,AlphaGo,before,ORG,Apple buys Emotient,1,17.54,26
+reddit_sample,AlphaGo,before,ORG,ASI,1,17.54,27
+reddit_sample,AlphaGo,before,ORG,AI Sucks,1,17.54,28
+reddit_sample,AlphaGo,before,ORG,AGI,1,17.54,29
+reddit_sample,AlphaGo,before,PERSON,Mark Zuckerberg,3,52.63,1
+reddit_sample,AlphaGo,before,PERSON,Lucifer,2,35.09,2
+reddit_sample,AlphaGo,before,PERSON,Artificial Intelligence,2,35.09,3
+reddit_sample,AlphaGo,before,PERSON,Ray Kurzweil,1,17.54,4
+reddit_sample,AlphaGo,before,PERSON,Pigeon,1,17.54,5
+reddit_sample,AlphaGo,before,PERSON,Netflix’s Hastings,1,17.54,6
+reddit_sample,AlphaGo,before,PERSON,Max Tegmark,1,17.54,7
+reddit_sample,AlphaGo,before,PERSON,Mark Zuckerburg,1,17.54,8
+reddit_sample,AlphaGo,before,PERSON,Kurzweils Ideas,1,17.54,9
+reddit_sample,AlphaGo,before,PERSON,Kurzweil,1,17.54,10
+reddit_sample,AlphaGo,before,PERSON,Isaac Asimov,1,17.54,11
+reddit_sample,AlphaGo,before,PERSON,HLAI-16,1,17.54,12
+reddit_sample,AlphaGo,before,PERSON,George Holtz,1,17.54,13
+reddit_sample,AlphaGo,before,PERSON,Elon Musk,1,17.54,14
+reddit_sample,AlphaGo,before,PERSON,Elliot Edge,1,17.54,15
+reddit_sample,AlphaGo,before,PERSON,Beats Top Player,1,17.54,16
+reddit_sample,AlphaGo,before,PERSON,Alex Jones,1,17.54,17
+reddit_sample,AlphaGo,before,PERSON,AI Breakthrough,1,17.54,18
+reddit_sample,AlphaGo,before,PERSON,AGI-16,1,17.54,19
+reddit_sample,AlphaGo,before,NORP,Transhumanism,1,17.54,1
+reddit_sample,AlphaGo,before,NORP,Tesla,1,17.54,2
+reddit_sample,AlphaGo,before,NORP,Chinese,1,17.54,3
+reddit_sample,AlphaGo,before,LOC,Earth,1,17.54,1
+reddit_sample,AlphaGo,before,WORK_OF_ART,Progress,1,17.54,1
+reddit_sample,AlphaGo,before,WORK_OF_ART,Matrix,1,17.54,2
+reddit_sample,AlphaGo,before,WORK_OF_ART,Freedom,1,17.54,3
+reddit_sample,AlphaGo,before,WORK_OF_ART,AI,1,17.54,4
+reddit_sample,AlphaGo,before,PRODUCT,Apocalypse,1,17.54,1
+reddit_sample,AlphaGo,immediate,GPE,AI,26,346.67,1
+reddit_sample,AlphaGo,immediate,GPE,piggy,1,13.33,2
+reddit_sample,AlphaGo,immediate,GPE,Washington,1,13.33,3
+reddit_sample,AlphaGo,immediate,GPE,Siri,1,13.33,4
+reddit_sample,AlphaGo,immediate,GPE,Fermi,1,13.33,5
+reddit_sample,AlphaGo,immediate,GPE,China,1,13.33,6
+reddit_sample,AlphaGo,immediate,PRODUCT,Huawei GR5,1,13.33,1
+reddit_sample,AlphaGo,immediate,ORG,AI,10,133.33,1
+reddit_sample,AlphaGo,immediate,ORG,Google,3,40.0,2
+reddit_sample,AlphaGo,immediate,ORG,Microsoft,2,26.67,3
+reddit_sample,AlphaGo,immediate,ORG,applications––military,1,13.33,4
+reddit_sample,AlphaGo,immediate,ORG,Worst Nightmare,1,13.33,5
+reddit_sample,AlphaGo,immediate,ORG,Wikipedia,1,13.33,6
+reddit_sample,AlphaGo,immediate,ORG,U.S. Congress Discusses AI,1,13.33,7
+reddit_sample,AlphaGo,immediate,ORG,Trolls,1,13.33,8
+reddit_sample,AlphaGo,immediate,ORG,Texas A&M University,1,13.33,9
+reddit_sample,AlphaGo,immediate,ORG,Technological Singularity,1,13.33,10
+reddit_sample,AlphaGo,immediate,ORG,Technologial Singularity,1,13.33,11
+reddit_sample,AlphaGo,immediate,ORG,Technical Fellow,1,13.33,12
+reddit_sample,AlphaGo,immediate,ORG,Tay the Social Media AI and,1,13.33,13
+reddit_sample,AlphaGo,immediate,ORG,SmarterChild,1,13.33,14
+reddit_sample,AlphaGo,immediate,ORG,Slack,1,13.33,15
+reddit_sample,AlphaGo,immediate,ORG,Red Guard,1,13.33,16
+reddit_sample,AlphaGo,immediate,ORG,Queer,1,13.33,17
+reddit_sample,AlphaGo,immediate,ORG,"Private Consultant, Aerospace",1,13.33,18
+reddit_sample,AlphaGo,immediate,ORG,Microsoft Research-Redmond Lab,1,13.33,19
+reddit_sample,AlphaGo,immediate,ORG,Microsoft AI Bot,1,13.33,20
+reddit_sample,AlphaGo,immediate,ORG,JavaScript,1,13.33,21
+reddit_sample,AlphaGo,immediate,ORG,IBM Invents,1,13.33,22
+reddit_sample,AlphaGo,immediate,ORG,IBM,1,13.33,23
+reddit_sample,AlphaGo,immediate,ORG,Hostile ASI,1,13.33,24
+reddit_sample,AlphaGo,immediate,ORG,Hidden Dangers of AI,1,13.33,25
+reddit_sample,AlphaGo,immediate,ORG,Future of Humanity’s Food Supply,1,13.33,26
+reddit_sample,AlphaGo,immediate,ORG,First AI Powered Mobile,1,13.33,27
+reddit_sample,AlphaGo,immediate,ORG,"Facebook, Apple",1,13.33,28
+reddit_sample,AlphaGo,immediate,ORG,Elon Musks Artificial Intelligence Group,1,13.33,29
+reddit_sample,AlphaGo,immediate,ORG,EURISKO,1,13.33,30
+reddit_sample,AlphaGo,immediate,ORG,Center for Robot-Assisted Search and Rescue,1,13.33,31
+reddit_sample,AlphaGo,immediate,ORG,Automation of Jobs,1,13.33,32
+reddit_sample,AlphaGo,immediate,ORG,Amazon,1,13.33,33
+reddit_sample,AlphaGo,immediate,ORG,ASI,1,13.33,34
+reddit_sample,AlphaGo,immediate,ORG,AI Box Experiment,1,13.33,35
+reddit_sample,AlphaGo,immediate,ORG,AI Bot Reports,1,13.33,36
+reddit_sample,AlphaGo,immediate,ORG,AGI,1,13.33,37
+reddit_sample,AlphaGo,immediate,ORG,AD.DEV.2016,1,13.33,38
+reddit_sample,AlphaGo,immediate,ORG,3D,1,13.33,39
+reddit_sample,AlphaGo,immediate,PERSON,Tay,2,26.67,1
+reddit_sample,AlphaGo,immediate,PERSON,Zuckerberg’s AI,1,13.33,2
+reddit_sample,AlphaGo,immediate,PERSON,Viv,1,13.33,3
+reddit_sample,AlphaGo,immediate,PERSON,Transhuman,1,13.33,4
+reddit_sample,AlphaGo,immediate,PERSON,Trans People,1,13.33,5
+reddit_sample,AlphaGo,immediate,PERSON,Sundar Pichai,1,13.33,6
+reddit_sample,AlphaGo,immediate,PERSON,Sam Harris,1,13.33,7
+reddit_sample,AlphaGo,immediate,PERSON,Robin Murphy,1,13.33,8
+reddit_sample,AlphaGo,immediate,PERSON,Ray Kurzweil,1,13.33,9
+reddit_sample,AlphaGo,immediate,PERSON,Manna-,1,13.33,10
+reddit_sample,AlphaGo,immediate,PERSON,Lenat,1,13.33,11
+reddit_sample,AlphaGo,immediate,PERSON,LITERALLY- Tech AI,1,13.33,12
+reddit_sample,AlphaGo,immediate,PERSON,Karl Chapman - AI,1,13.33,13
+reddit_sample,AlphaGo,immediate,PERSON,Joe Rogan,1,13.33,14
+reddit_sample,AlphaGo,immediate,PERSON,James D. Shields,1,13.33,15
+reddit_sample,AlphaGo,immediate,PERSON,Groups,1,13.33,16
+reddit_sample,AlphaGo,immediate,PERSON,Eric Horvitz,1,13.33,17
+reddit_sample,AlphaGo,immediate,PERSON,Elon Musk Talking,1,13.33,18
+reddit_sample,AlphaGo,immediate,PERSON,Elon Musk,1,13.33,19
+reddit_sample,AlphaGo,immediate,PERSON,Douglas Lenat,1,13.33,20
+reddit_sample,AlphaGo,immediate,PERSON,Crossing AI,1,13.33,21
+reddit_sample,AlphaGo,immediate,PERSON,Bill,1,13.33,22
+reddit_sample,AlphaGo,immediate,WORK_OF_ART,"Swarm"" Intelligence",2,26.67,1
+reddit_sample,AlphaGo,immediate,WORK_OF_ART,Who’s Right,1,13.33,2
+reddit_sample,AlphaGo,immediate,WORK_OF_ART,Robotics and Basic Income,1,13.33,3
+reddit_sample,AlphaGo,immediate,WORK_OF_ART,Resistive' Chip That Can Speed Up AI Training,1,13.33,4
+reddit_sample,AlphaGo,immediate,WORK_OF_ART,Facebook Is Building AI That Builds AI,1,13.33,5
+reddit_sample,AlphaGo,immediate,WORK_OF_ART,AI Revolution,1,13.33,6
+reddit_sample,AlphaGo,immediate,EVENT,AI Revolution,1,13.33,1
+reddit_sample,AlphaGo,immediate,NORP,Japanese,1,13.33,1
+reddit_sample,AlphaGo,immediate,LOC,Mars,2,26.67,1
+reddit_sample,AlphaGo,immediate,LOC,Earth,1,13.33,2
+reddit_sample,AlphaGo,long,ORG,AI,6,80.0,1
+reddit_sample,AlphaGo,long,ORG,Google,4,53.33,2
+reddit_sample,AlphaGo,long,ORG,New Data Centers,2,26.67,3
+reddit_sample,AlphaGo,long,ORG,FaceApp,2,26.67,4
+reddit_sample,AlphaGo,long,ORG,Worst Traffic -,1,13.33,5
+reddit_sample,AlphaGo,long,ORG,World,1,13.33,6
+reddit_sample,AlphaGo,long,ORG,Workplace,1,13.33,7
+reddit_sample,AlphaGo,long,ORG,Universal Basic Income and,1,13.33,8
+reddit_sample,AlphaGo,long,ORG,U.S. Losing Its Edge,1,13.33,9
+reddit_sample,AlphaGo,long,ORG,Super AI,1,13.33,10
+reddit_sample,AlphaGo,long,ORG,Super,1,13.33,11
+reddit_sample,AlphaGo,long,ORG,Software,1,13.33,12
+reddit_sample,AlphaGo,long,ORG,Socratic,1,13.33,13
+reddit_sample,AlphaGo,long,ORG,Princeton's Computer Vision & Robotics Labs,1,13.33,14
+reddit_sample,AlphaGo,long,ORG,OpenAI,1,13.33,15
+reddit_sample,AlphaGo,long,ORG,Nvidia,1,13.33,16
+reddit_sample,AlphaGo,long,ORG,Next Big War Will Turn on,1,13.33,17
+reddit_sample,AlphaGo,long,ORG,New Century,1,13.33,18
+reddit_sample,AlphaGo,long,ORG,National Automation Index,1,13.33,19
+reddit_sample,AlphaGo,long,ORG,ML,1,13.33,20
+reddit_sample,AlphaGo,long,ORG,Limits Of Human Intelligence,1,13.33,21
+reddit_sample,AlphaGo,long,ORG,Just Replace Workers,1,13.33,22
+reddit_sample,AlphaGo,long,ORG,Intel,1,13.33,23
+reddit_sample,AlphaGo,long,ORG,Guardian Angels,1,13.33,24
+reddit_sample,AlphaGo,long,ORG,Google Home,1,13.33,25
+reddit_sample,AlphaGo,long,ORG,Google Created,1,13.33,26
+reddit_sample,AlphaGo,long,ORG,Genius AI Princeton Professor,1,13.33,27
+reddit_sample,AlphaGo,long,ORG,Future of Publishing: AI,1,13.33,28
+reddit_sample,AlphaGo,long,ORG,Future of Cinema,1,13.33,29
+reddit_sample,AlphaGo,long,ORG,Founder Sees,1,13.33,30
+reddit_sample,AlphaGo,long,ORG,First-Ever LSD Microdosing Study,1,13.33,31
+reddit_sample,AlphaGo,long,ORG,DeepMind,1,13.33,32
+reddit_sample,AlphaGo,long,ORG,Carnegie Mellon Is Using Drones,1,13.33,33
+reddit_sample,AlphaGo,long,ORG,Business Automation Tax,1,13.33,34
+reddit_sample,AlphaGo,long,ORG,Business Automation Index,1,13.33,35
+reddit_sample,AlphaGo,long,ORG,Bosch,1,13.33,36
+reddit_sample,AlphaGo,long,ORG,Automation Tax,1,13.33,37
+reddit_sample,AlphaGo,long,ORG,Artificial Intelligence (AI,1,13.33,38
+reddit_sample,AlphaGo,long,ORG,Artificial Intelligence,1,13.33,39
+reddit_sample,AlphaGo,long,ORG,An Israeli AI Company,1,13.33,40
+reddit_sample,AlphaGo,long,GPE,AI,28,373.33,1
+reddit_sample,AlphaGo,long,GPE,Nvidia,1,13.33,2
+reddit_sample,AlphaGo,long,GPE,Neurala,1,13.33,3
+reddit_sample,AlphaGo,long,GPE,Lyrebird.ai,1,13.33,4
+reddit_sample,AlphaGo,long,GPE,India,1,13.33,5
+reddit_sample,AlphaGo,long,GPE,DeepMind,1,13.33,6
+reddit_sample,AlphaGo,long,GPE,Cortica,1,13.33,7
+reddit_sample,AlphaGo,long,GPE,China,1,13.33,8
+reddit_sample,AlphaGo,long,PERSON,Rodney Brooks,1,13.33,1
+reddit_sample,AlphaGo,long,PERSON,Nathan Benaich,1,13.33,2
+reddit_sample,AlphaGo,long,PERSON,Meet Sally - Personal,1,13.33,3
+reddit_sample,AlphaGo,long,PERSON,Machine Learning Podcast,1,13.33,4
+reddit_sample,AlphaGo,long,PERSON,Lens,1,13.33,5
+reddit_sample,AlphaGo,long,PERSON,Garry Kasparov,1,13.33,6
+reddit_sample,AlphaGo,long,PERSON,Eluga Ray X,1,13.33,7
+reddit_sample,AlphaGo,long,PERSON,Eluga Ray Max,1,13.33,8
+reddit_sample,AlphaGo,long,PERSON,Elon Musk launches Neuralink,1,13.33,9
+reddit_sample,AlphaGo,long,PERSON,Elon Musk,1,13.33,10
+reddit_sample,AlphaGo,long,WORK_OF_ART,Verge Of Giving Machines The Gift Of Sight,1,13.33,1
+reddit_sample,AlphaGo,long,WORK_OF_ART,VR,1,13.33,2
+reddit_sample,AlphaGo,long,WORK_OF_ART,Silver Screen: Who Gets It Right,1,13.33,3
+reddit_sample,AlphaGo,long,PRODUCT,Magic AI,1,13.33,1
+reddit_sample,AlphaGo,long,LOC,Africa,1,13.33,1
+reddit_sample,ChatGPT,before,PERSON,LeCun,2,28.57,1
+reddit_sample,ChatGPT,before,PERSON,UnrealEngine,1,14.29,2
+reddit_sample,ChatGPT,before,PERSON,Univ,1,14.29,3
+reddit_sample,ChatGPT,before,PERSON,Twitter Posts,1,14.29,4
+reddit_sample,ChatGPT,before,PERSON,Roland,1,14.29,5
+reddit_sample,ChatGPT,before,PERSON,OpenAI,1,14.29,6
+reddit_sample,ChatGPT,before,PERSON,Midjourney Meets,1,14.29,7
+reddit_sample,ChatGPT,before,PERSON,Metahuman,1,14.29,8
+reddit_sample,ChatGPT,before,PERSON,Mad Max,1,14.29,9
+reddit_sample,ChatGPT,before,PERSON,Eric Schmidt,1,14.29,10
+reddit_sample,ChatGPT,before,PERSON,Chatbots,1,14.29,11
+reddit_sample,ChatGPT,before,PERSON,Blog Posts,1,14.29,12
+reddit_sample,ChatGPT,before,PERSON,Bitcoin,1,14.29,13
+reddit_sample,ChatGPT,before,PERSON,Bernie Sanders,1,14.29,14
+reddit_sample,ChatGPT,before,PERSON,Artificial Intelligence,1,14.29,15
+reddit_sample,ChatGPT,before,PERSON,AI Breakthrough,1,14.29,16
+reddit_sample,ChatGPT,before,GPE,AI,25,357.14,1
+reddit_sample,ChatGPT,before,GPE,Nvidia,2,28.57,2
+reddit_sample,ChatGPT,before,GPE,Washington,1,14.29,3
+reddit_sample,ChatGPT,before,GPE,France,1,14.29,4
+reddit_sample,ChatGPT,before,ORG,AI,11,157.14,1
+reddit_sample,ChatGPT,before,ORG,Google,4,57.14,2
+reddit_sample,ChatGPT,before,ORG,Meta,3,42.86,3
+reddit_sample,ChatGPT,before,ORG,DeviantArt,2,28.57,4
+reddit_sample,ChatGPT,before,ORG,VFX,1,14.29,5
+reddit_sample,ChatGPT,before,ORG,Stable Diffusion and SD Deforum,1,14.29,6
+reddit_sample,ChatGPT,before,ORG,New Nvidia,1,14.29,7
+reddit_sample,ChatGPT,before,ORG,New AI Discovers Alternative Physics,1,14.29,8
+reddit_sample,ChatGPT,before,ORG,NLP,1,14.29,9
+reddit_sample,ChatGPT,before,ORG,MidJourney,1,14.29,10
+reddit_sample,ChatGPT,before,ORG,Meta’s AI-powered,1,14.29,11
+reddit_sample,ChatGPT,before,ORG,Koe Recast,1,14.29,12
+reddit_sample,ChatGPT,before,ORG,Keep User Art Safe From AI Image Generators,1,14.29,13
+reddit_sample,ChatGPT,before,ORG,Inputs (Thoughts,1,14.29,14
+reddit_sample,ChatGPT,before,ORG,Imagen,1,14.29,15
+reddit_sample,ChatGPT,before,ORG,General AI,1,14.29,16
+reddit_sample,ChatGPT,before,ORG,GeForce AI,1,14.29,17
+reddit_sample,ChatGPT,before,ORG,Fishial Recognition,1,14.29,18
+reddit_sample,ChatGPT,before,ORG,DeviantArt Is Fully Embracing AI Art,1,14.29,19
+reddit_sample,ChatGPT,before,ORG,DeviantArt AI Update: Now Artists,1,14.29,20
+reddit_sample,ChatGPT,before,ORG,Dance Diffusion Model,1,14.29,21
+reddit_sample,ChatGPT,before,ORG,DISASTROUS,1,14.29,22
+reddit_sample,ChatGPT,before,ORG,DALLE,1,14.29,23
+reddit_sample,ChatGPT,before,ORG,Cabal,1,14.29,24
+reddit_sample,ChatGPT,before,ORG,Art-Generating AI,1,14.29,25
+reddit_sample,ChatGPT,before,ORG,AIEthics,1,14.29,26
+reddit_sample,ChatGPT,before,ORG,AI-Driven Storytelling,1,14.29,27
+reddit_sample,ChatGPT,before,ORG,AI of News Headlines,1,14.29,28
+reddit_sample,ChatGPT,before,ORG,AI Video Generation Predictions,1,14.29,29
+reddit_sample,ChatGPT,before,ORG,AI Technology,1,14.29,30
+reddit_sample,ChatGPT,before,ORG,AI Music Generator,1,14.29,31
+reddit_sample,ChatGPT,before,ORG,AI Ethics,1,14.29,32
+reddit_sample,ChatGPT,before,ORG,AI & ML Software Development Services Company,1,14.29,33
+reddit_sample,ChatGPT,before,ORG,AGI,1,14.29,34
+reddit_sample,ChatGPT,before,NORP,north african,1,14.29,1
+reddit_sample,ChatGPT,before,NORP,Archivist,1,14.29,2
+reddit_sample,ChatGPT,before,PRODUCT,Whisper,1,14.29,1
+reddit_sample,ChatGPT,before,PRODUCT,II Update,1,14.29,2
+reddit_sample,ChatGPT,before,WORK_OF_ART,View Poll,1,14.29,1
+reddit_sample,ChatGPT,before,WORK_OF_ART,Date Weakly General AI,1,14.29,2
+reddit_sample,ChatGPT,immediate,GPE,AI,43,505.88,1
+reddit_sample,ChatGPT,immediate,GPE,China,3,35.29,2
+reddit_sample,ChatGPT,immediate,GPE,Videos,1,11.76,3
+reddit_sample,ChatGPT,immediate,GPE,US,1,11.76,4
+reddit_sample,ChatGPT,immediate,ORG,AI,13,152.94,1
+reddit_sample,ChatGPT,immediate,ORG,Microsoft,4,47.06,2
+reddit_sample,ChatGPT,immediate,ORG,AGI,3,35.29,3
+reddit_sample,ChatGPT,immediate,ORG,Google,2,23.53,4
+reddit_sample,ChatGPT,immediate,ORG,fed,1,11.76,5
+reddit_sample,ChatGPT,immediate,ORG,XYZ,1,11.76,6
+reddit_sample,ChatGPT,immediate,ORG,WordPress,1,11.76,7
+reddit_sample,ChatGPT,immediate,ORG,Vox Article on Existential Risks of AI Detailed,1,11.76,8
+reddit_sample,ChatGPT,immediate,ORG,TOS,1,11.76,9
+reddit_sample,ChatGPT,immediate,ORG,SMBC,1,11.76,10
+reddit_sample,ChatGPT,immediate,ORG,Revolutionary AI,1,11.76,11
+reddit_sample,ChatGPT,immediate,ORG,Printing Press AI,1,11.76,12
+reddit_sample,ChatGPT,immediate,ORG,Perception AI Generated Art is Similar,1,11.76,13
+reddit_sample,ChatGPT,immediate,ORG,Midst of Chaos,1,11.76,14
+reddit_sample,ChatGPT,immediate,ORG,Metaculus,1,11.76,15
+reddit_sample,ChatGPT,immediate,ORG,ML/AI,1,11.76,16
+reddit_sample,ChatGPT,immediate,ORG,MIT,1,11.76,17
+reddit_sample,ChatGPT,immediate,ORG,Las Vegas School Implementing AI-Based Security System,1,11.76,18
+reddit_sample,ChatGPT,immediate,ORG,Kurzweil,1,11.76,19
+reddit_sample,ChatGPT,immediate,ORG,Januar,1,11.76,20
+reddit_sample,ChatGPT,immediate,ORG,InfoWorld,1,11.76,21
+reddit_sample,ChatGPT,immediate,ORG,IP,1,11.76,22
+reddit_sample,ChatGPT,immediate,ORG,Google Quantum AI,1,11.76,23
+reddit_sample,ChatGPT,immediate,ORG,GitHub,1,11.76,24
+reddit_sample,ChatGPT,immediate,ORG,GPT,1,11.76,25
+reddit_sample,ChatGPT,immediate,ORG,Fucker,1,11.76,26
+reddit_sample,ChatGPT,immediate,ORG,EPCOT,1,11.76,27
+reddit_sample,ChatGPT,immediate,ORG,Disney,1,11.76,28
+reddit_sample,ChatGPT,immediate,ORG,DeviantArt,1,11.76,29
+reddit_sample,ChatGPT,immediate,ORG,Deity,1,11.76,30
+reddit_sample,ChatGPT,immediate,ORG,Copilot AI,1,11.76,31
+reddit_sample,ChatGPT,immediate,ORG,ChatGPT,1,11.76,32
+reddit_sample,ChatGPT,immediate,ORG,Artist,1,11.76,33
+reddit_sample,ChatGPT,immediate,ORG,Android,1,11.76,34
+reddit_sample,ChatGPT,immediate,ORG,AnalignedASI,1,11.76,35
+reddit_sample,ChatGPT,immediate,ORG,Advent Of Machine Learning,1,11.76,36
+reddit_sample,ChatGPT,immediate,ORG,AI Predicts Heart Disease Risk Using Single X-Ray,1,11.76,37
+reddit_sample,ChatGPT,immediate,ORG,AI ARTS,1,11.76,38
+reddit_sample,ChatGPT,immediate,ORG,2D Animated AI,1,11.76,39
+reddit_sample,ChatGPT,immediate,WORK_OF_ART,VR,1,11.76,1
+reddit_sample,ChatGPT,immediate,WORK_OF_ART,Stable Diffusion,1,11.76,2
+reddit_sample,ChatGPT,immediate,WORK_OF_ART,Date Weakly General AI,1,11.76,3
+reddit_sample,ChatGPT,immediate,PERSON,Drop,2,23.53,1
+reddit_sample,ChatGPT,immediate,PERSON,Bing AI,2,23.53,2
+reddit_sample,ChatGPT,immediate,PERSON,Bing,2,23.53,3
+reddit_sample,ChatGPT,immediate,PERSON,m\*\*re,1,11.76,4
+reddit_sample,ChatGPT,immediate,PERSON,kinda,1,11.76,5
+reddit_sample,ChatGPT,immediate,PERSON,Wharton,1,11.76,6
+reddit_sample,ChatGPT,immediate,PERSON,Ray Kurzweil,1,11.76,7
+reddit_sample,ChatGPT,immediate,PERSON,Moore,1,11.76,8
+reddit_sample,ChatGPT,immediate,PERSON,Midjourney,1,11.76,9
+reddit_sample,ChatGPT,immediate,PERSON,Lensa AI,1,11.76,10
+reddit_sample,ChatGPT,immediate,PERSON,Lensa,1,11.76,11
+reddit_sample,ChatGPT,immediate,PERSON,John Green,1,11.76,12
+reddit_sample,ChatGPT,immediate,PERSON,Instagram Co-Founders Launch AI-Powered Personalized News App,1,11.76,13
+reddit_sample,ChatGPT,immediate,PERSON,Graphs,1,11.76,14
+reddit_sample,ChatGPT,immediate,PERSON,Chat GPT,1,11.76,15
+reddit_sample,ChatGPT,immediate,PERSON,Ai,1,11.76,16
+reddit_sample,ChatGPT,immediate,PERSON,Abe Lincoln,1,11.76,17
+reddit_sample,ChatGPT,immediate,LAW,Chat-GPT,1,11.76,1
+reddit_sample,ChatGPT,immediate,PRODUCT,Stable Diffusion,1,11.76,1
+reddit_sample,ChatGPT,long,WORK_OF_ART,View Poll,1,11.76,1
+reddit_sample,ChatGPT,long,WORK_OF_ART,Peril and Promise Pakistani,1,11.76,2
+reddit_sample,ChatGPT,long,WORK_OF_ART,AI,1,11.76,3
+reddit_sample,ChatGPT,long,ORG,AI,13,152.94,1
+reddit_sample,ChatGPT,long,ORG,Turing,2,23.53,2
+reddit_sample,ChatGPT,long,ORG,Microsoft,2,23.53,3
+reddit_sample,ChatGPT,long,ORG,Google,2,23.53,4
+reddit_sample,ChatGPT,long,ORG,AGI,2,23.53,5
+reddit_sample,ChatGPT,long,ORG,WIP,1,11.76,6
+reddit_sample,ChatGPT,long,ORG,VIMA,1,11.76,7
+reddit_sample,ChatGPT,long,ORG,Ultimate Email Management Solution,1,11.76,8
+reddit_sample,ChatGPT,long,ORG,Time,1,11.76,9
+reddit_sample,ChatGPT,long,ORG,Tech,1,11.76,10
+reddit_sample,ChatGPT,long,ORG,Software,1,11.76,11
+reddit_sample,ChatGPT,long,ORG,"Size (Small & Medium Enterprises, Large Enterprises",1,11.76,12
+reddit_sample,ChatGPT,long,ORG,Selfishness,1,11.76,13
+reddit_sample,ChatGPT,long,ORG,SAP,1,11.76,14
+reddit_sample,ChatGPT,long,ORG,RvT,1,11.76,15
+reddit_sample,ChatGPT,long,ORG,RPA,1,11.76,16
+reddit_sample,ChatGPT,long,ORG,Q4,1,11.76,17
+reddit_sample,ChatGPT,long,ORG,Post Scarcity World People,1,11.76,18
+reddit_sample,ChatGPT,long,ORG,PaLM,1,11.76,19
+reddit_sample,ChatGPT,long,ORG,Nikon,1,11.76,20
+reddit_sample,ChatGPT,long,ORG,New Multi Model Free,1,11.76,21
+reddit_sample,ChatGPT,long,ORG,New Google,1,11.76,22
+reddit_sample,ChatGPT,long,ORG,New Era of Communicating,1,11.76,23
+reddit_sample,ChatGPT,long,ORG,Mo Gawdat,1,11.76,24
+reddit_sample,ChatGPT,long,ORG,Machines,1,11.76,25
+reddit_sample,ChatGPT,long,ORG,ML,1,11.76,26
+reddit_sample,ChatGPT,long,ORG,Linear,1,11.76,27
+reddit_sample,ChatGPT,long,ORG,IoT,1,11.76,28
+reddit_sample,ChatGPT,long,ORG,ImageNet,1,11.76,29
+reddit_sample,ChatGPT,long,ORG,IMF,1,11.76,30
+reddit_sample,ChatGPT,long,ORG,Hardware,1,11.76,31
+reddit_sample,ChatGPT,long,ORG,Google AI Studio,1,11.76,32
+reddit_sample,ChatGPT,long,ORG,GPT 4,1,11.76,33
+reddit_sample,ChatGPT,long,ORG,GPT,1,11.76,34
+reddit_sample,ChatGPT,long,ORG,Future of Work - IMF,1,11.76,35
+reddit_sample,ChatGPT,long,ORG,EU,1,11.76,36
+reddit_sample,ChatGPT,long,ORG,Creating Digital Clones of Themselves,1,11.76,37
+reddit_sample,ChatGPT,long,ORG,Chery,1,11.76,38
+reddit_sample,ChatGPT,long,ORG,ChatGPt,1,11.76,39
+reddit_sample,ChatGPT,long,ORG,CNN,1,11.76,40
+reddit_sample,ChatGPT,long,GPE,AI,41,482.35,1
+reddit_sample,ChatGPT,long,GPE,US,2,23.53,2
+reddit_sample,ChatGPT,long,GPE,UK,1,11.76,3
+reddit_sample,ChatGPT,long,GPE,Suspected,1,11.76,4
+reddit_sample,ChatGPT,long,GPE,Stanford,1,11.76,5
+reddit_sample,ChatGPT,long,GPE,Sanctuary,1,11.76,6
+reddit_sample,ChatGPT,long,GPE,Offering,1,11.76,7
+reddit_sample,ChatGPT,long,GPE,New York City,1,11.76,8
+reddit_sample,ChatGPT,long,GPE,Humanity,1,11.76,9
+reddit_sample,ChatGPT,long,GPE,Berkeley,1,11.76,10
+reddit_sample,ChatGPT,long,GPE,Arizona,1,11.76,11
+reddit_sample,ChatGPT,long,GPE,Altman,1,11.76,12
+reddit_sample,ChatGPT,long,GPE,Achilles,1,11.76,13
+reddit_sample,ChatGPT,long,NORP,Chinese,2,23.53,1
+reddit_sample,ChatGPT,long,NORP,Pakistani,1,11.76,2
+reddit_sample,ChatGPT,long,NORP,American,1,11.76,3
+reddit_sample,ChatGPT,long,PERSON,Sora,2,23.53,1
+reddit_sample,ChatGPT,long,PERSON,Generative AI,2,23.53,2
+reddit_sample,ChatGPT,long,PERSON,✓ Amazon,1,11.76,3
+reddit_sample,ChatGPT,long,PERSON,Yas,1,11.76,4
+reddit_sample,ChatGPT,long,PERSON,Will Smith,1,11.76,5
+reddit_sample,ChatGPT,long,PERSON,Trevor Noah,1,11.76,6
+reddit_sample,ChatGPT,long,PERSON,Taylor Swift,1,11.76,7
+reddit_sample,ChatGPT,long,PERSON,TED,1,11.76,8
+reddit_sample,ChatGPT,long,PERSON,Steve Jobs,1,11.76,9
+reddit_sample,ChatGPT,long,PERSON,Sam Altman,1,11.76,10
+reddit_sample,ChatGPT,long,PERSON,Ray Kurzweil,1,11.76,11
+reddit_sample,ChatGPT,long,PERSON,Octo,1,11.76,12
+reddit_sample,ChatGPT,long,PERSON,Moravec,1,11.76,13
+reddit_sample,ChatGPT,long,PERSON,Magic.dev,1,11.76,14
+reddit_sample,ChatGPT,long,PERSON,Khan’s ‘Victory Speech,1,11.76,15
+reddit_sample,ChatGPT,long,PERSON,Jony,1,11.76,16
+reddit_sample,ChatGPT,long,PERSON,Jim Fan,1,11.76,17
+reddit_sample,ChatGPT,long,PERSON,Imran khan,1,11.76,18
+reddit_sample,ChatGPT,long,PERSON,Grok AI Is Pushing Misinformation,1,11.76,19
+reddit_sample,ChatGPT,long,PERSON,Gemini Ultra,1,11.76,20
+reddit_sample,ChatGPT,long,PERSON,Gemini Pro,1,11.76,21
+reddit_sample,ChatGPT,long,PERSON,GPT-4,1,11.76,22
+reddit_sample,ChatGPT,long,PERSON,Eureka,1,11.76,23
+reddit_sample,ChatGPT,long,PERSON,Elon Musk,1,11.76,24
+reddit_sample,ChatGPT,long,PERSON,Deployment Mode,1,11.76,25
+reddit_sample,ChatGPT,long,PERSON,DeepMind,1,11.76,26
+reddit_sample,ChatGPT,long,PERSON,Charlie Munger,1,11.76,27
+reddit_sample,ChatGPT,long,PERSON,Border,1,11.76,28
+reddit_sample,ChatGPT,long,PERSON,Apptronik,1,11.76,29
+reddit_sample,ChatGPT,long,PRODUCT,PerAct,1,11.76,1
+reddit_sample,ChatGPT,long,PRODUCT,LoveFrom,1,11.76,2
+reddit_sample,ChatGPT,long,PRODUCT,CO2,1,11.76,3
+reddit_sample,ChatGPT,long,LOC,Bay Area,1,11.76,1
+reddit_sample,DeepSeek,before,ORG,AI,11,146.67,1
+reddit_sample,DeepSeek,before,ORG,Google,5,66.67,2
+reddit_sample,DeepSeek,before,ORG,AGI,4,53.33,3
+reddit_sample,DeepSeek,before,ORG,Nvidia,2,26.67,4
+reddit_sample,DeepSeek,before,ORG,Microsoft,2,26.67,5
+reddit_sample,DeepSeek,before,ORG,InkSight,2,26.67,6
+reddit_sample,DeepSeek,before,ORG,GPU,2,26.67,7
+reddit_sample,DeepSeek,before,ORG,Apple,2,26.67,8
+reddit_sample,DeepSeek,before,ORG,openAI,1,13.33,9
+reddit_sample,DeepSeek,before,ORG,iPhones,1,13.33,10
+reddit_sample,DeepSeek,before,ORG,genAI,1,13.33,11
+reddit_sample,DeepSeek,before,ORG,WebArena,1,13.33,12
+reddit_sample,DeepSeek,before,ORG,Unlock the Future: Cryptocurrency,1,13.33,13
+reddit_sample,DeepSeek,before,ORG,United Health Care’s AI,1,13.33,14
+reddit_sample,DeepSeek,before,ORG,US Military,1,13.33,15
+reddit_sample,DeepSeek,before,ORG,Stanford,1,13.33,16
+reddit_sample,DeepSeek,before,ORG,Runway,1,13.33,17
+reddit_sample,DeepSeek,before,ORG,Nvidia AI,1,13.33,18
+reddit_sample,DeepSeek,before,ORG,Next Frontier For AI,1,13.33,19
+reddit_sample,DeepSeek,before,ORG,MIT,1,13.33,20
+reddit_sample,DeepSeek,before,ORG,LLM,1,13.33,21
+reddit_sample,DeepSeek,before,ORG,KLING AI,1,13.33,22
+reddit_sample,DeepSeek,before,ORG,JavaScript,1,13.33,23
+reddit_sample,DeepSeek,before,ORG,Iain M Banks,1,13.33,24
+reddit_sample,DeepSeek,before,ORG,Goldman Sach,1,13.33,25
+reddit_sample,DeepSeek,before,ORG,Gemini Flash & Nano,1,13.33,26
+reddit_sample,DeepSeek,before,ORG,Gemini 2.0,1,13.33,27
+reddit_sample,DeepSeek,before,ORG,Gemini - CNBC,1,13.33,28
+reddit_sample,DeepSeek,before,ORG,GAIA,1,13.33,29
+reddit_sample,DeepSeek,before,ORG,Frontier AI Development,1,13.33,30
+reddit_sample,DeepSeek,before,ORG,Friend.com,1,13.33,31
+reddit_sample,DeepSeek,before,ORG,China AI,1,13.33,32
+reddit_sample,DeepSeek,before,ORG,Broadcom Delivers Industry,1,13.33,33
+reddit_sample,DeepSeek,before,ORG,AssistantBench,1,13.33,34
+reddit_sample,DeepSeek,before,ORG,Artificial Limitations,1,13.33,35
+reddit_sample,DeepSeek,before,ORG,ASI,1,13.33,36
+reddit_sample,DeepSeek,before,ORG,ARC-AGI,1,13.33,37
+reddit_sample,DeepSeek,before,ORG,ARC,1,13.33,38
+reddit_sample,DeepSeek,before,ORG,AI Project,1,13.33,39
+reddit_sample,DeepSeek,before,ORG,AI Investment Boom,1,13.33,40
+reddit_sample,DeepSeek,before,GPE,AI,31,413.33,1
+reddit_sample,DeepSeek,before,GPE,US,2,26.67,2
+reddit_sample,DeepSeek,before,GPE,Russia,2,26.67,3
+reddit_sample,DeepSeek,before,GPE,Nvidia,2,26.67,4
+reddit_sample,DeepSeek,before,GPE,China,2,26.67,5
+reddit_sample,DeepSeek,before,GPE,U.S,1,13.33,6
+reddit_sample,DeepSeek,before,GPE,Magentic,1,13.33,7
+reddit_sample,DeepSeek,before,GPE,Las Vegas,1,13.33,8
+reddit_sample,DeepSeek,before,GPE,California,1,13.33,9
+reddit_sample,DeepSeek,before,PERSON,𝒕𝒉𝒆,1,13.33,1
+reddit_sample,DeepSeek,before,PERSON,Yuval Noah Harari,1,13.33,2
+reddit_sample,DeepSeek,before,PERSON,Trump Wants,1,13.33,3
+reddit_sample,DeepSeek,before,PERSON,Suno,1,13.33,4
+reddit_sample,DeepSeek,before,PERSON,Rewards - Grass DePIN,1,13.33,5
+reddit_sample,DeepSeek,before,PERSON,Midjourney,1,13.33,6
+reddit_sample,DeepSeek,before,PERSON,Markup,1,13.33,7
+reddit_sample,DeepSeek,before,PERSON,Jensen Huang,1,13.33,8
+reddit_sample,DeepSeek,before,PERSON,Hailuo.ai,1,13.33,9
+reddit_sample,DeepSeek,before,PERSON,Every Website,1,13.33,10
+reddit_sample,DeepSeek,before,PERSON,Dell,1,13.33,11
+reddit_sample,DeepSeek,before,PERSON,AI Pen,1,13.33,12
+reddit_sample,DeepSeek,before,LOC,Silicon Valley,1,13.33,1
+reddit_sample,DeepSeek,before,NORP,Indian,2,26.67,1
+reddit_sample,DeepSeek,before,NORP,Chinese,1,13.33,2
+reddit_sample,DeepSeek,before,WORK_OF_ART,Summarize with Perplexity,1,13.33,1
+reddit_sample,DeepSeek,before,WORK_OF_ART,More Power,1,13.33,2
+reddit_sample,DeepSeek,before,WORK_OF_ART,Joeverse,1,13.33,3
+reddit_sample,DeepSeek,before,EVENT,Black Friday,1,13.33,1
+reddit_sample,DeepSeek,before,PRODUCT,Google DeepMind,1,13.33,1
+reddit_sample,DeepSeek,immediate,ORG,AI,5,76.92,1
+reddit_sample,DeepSeek,immediate,ORG,AGI,3,46.15,2
+reddit_sample,DeepSeek,immediate,ORG,Google’s AI,2,30.77,3
+reddit_sample,DeepSeek,immediate,ORG,EU,2,30.77,4
+reddit_sample,DeepSeek,immediate,ORG,Claude 3.7 Sonnet,2,30.77,5
+reddit_sample,DeepSeek,immediate,ORG,AI Replaces Boyfriends In,2,30.77,6
+reddit_sample,DeepSeek,immediate,ORG,AI Music - Good or,2,30.77,7
+reddit_sample,DeepSeek,immediate,ORG,AI Development,2,30.77,8
+reddit_sample,DeepSeek,immediate,ORG,Tzu,1,15.38,9
+reddit_sample,DeepSeek,immediate,ORG,Twain,1,15.38,10
+reddit_sample,DeepSeek,immediate,ORG,Trump,1,15.38,11
+reddit_sample,DeepSeek,immediate,ORG,Studio Ghibli Drama & Artist Crisis,1,15.38,12
+reddit_sample,DeepSeek,immediate,ORG,Strunk & White,1,15.38,13
+reddit_sample,DeepSeek,immediate,ORG,Reitz,1,15.38,14
+reddit_sample,DeepSeek,immediate,ORG,Perplexity,1,15.38,15
+reddit_sample,DeepSeek,immediate,ORG,Pentagon,1,15.38,16
+reddit_sample,DeepSeek,immediate,ORG,Orwell,1,15.38,17
+reddit_sample,DeepSeek,immediate,ORG,OpenAI Deep Research,1,15.38,18
+reddit_sample,DeepSeek,immediate,ORG,NVIDIA,1,15.38,19
+reddit_sample,DeepSeek,immediate,ORG,Mirrai.xyz,1,15.38,20
+reddit_sample,DeepSeek,immediate,ORG,Mind-Blowing Tech Facts,1,15.38,21
+reddit_sample,DeepSeek,immediate,ORG,Meta's Black,1,15.38,22
+reddit_sample,DeepSeek,immediate,ORG,Meta,1,15.38,23
+reddit_sample,DeepSeek,immediate,ORG,Manus Goes Viral Overnight,1,15.38,24
+reddit_sample,DeepSeek,immediate,ORG,MOU,1,15.38,25
+reddit_sample,DeepSeek,immediate,ORG,Livebench Falls,1,15.38,26
+reddit_sample,DeepSeek,immediate,ORG,LibGen,1,15.38,27
+reddit_sample,DeepSeek,immediate,ORG,LLM,1,15.38,28
+reddit_sample,DeepSeek,immediate,ORG,Imminent Rise of Openrouter: Powered,1,15.38,29
+reddit_sample,DeepSeek,immediate,ORG,Identity and Access Management,1,15.38,30
+reddit_sample,DeepSeek,immediate,ORG,IAM,1,15.38,31
+reddit_sample,DeepSeek,immediate,ORG,Humanoid Robotics Updates Clone Robotics,1,15.38,32
+reddit_sample,DeepSeek,immediate,ORG,HIIT,1,15.38,33
+reddit_sample,DeepSeek,immediate,ORG,Google,1,15.38,34
+reddit_sample,DeepSeek,immediate,ORG,Goldratt,1,15.38,35
+reddit_sample,DeepSeek,immediate,ORG,GTC,1,15.38,36
+reddit_sample,DeepSeek,immediate,ORG,Feynman,1,15.38,37
+reddit_sample,DeepSeek,immediate,ORG,Education,1,15.38,38
+reddit_sample,DeepSeek,immediate,ORG,DeepSeek Shock,1,15.38,39
+reddit_sample,DeepSeek,immediate,ORG,Claude,1,15.38,40
+reddit_sample,DeepSeek,immediate,GPE,AI,29,446.15,1
+reddit_sample,DeepSeek,immediate,GPE,China,3,46.15,2
+reddit_sample,DeepSeek,immediate,GPE,UK,2,30.77,3
+reddit_sample,DeepSeek,immediate,GPE,Wilde,1,15.38,4
+reddit_sample,DeepSeek,immediate,GPE,Vonnegut,1,15.38,5
+reddit_sample,DeepSeek,immediate,GPE,US,1,15.38,6
+reddit_sample,DeepSeek,immediate,GPE,Singapore,1,15.38,7
+reddit_sample,DeepSeek,immediate,GPE,Pennsylvania,1,15.38,8
+reddit_sample,DeepSeek,immediate,GPE,OpenAI,1,15.38,9
+reddit_sample,DeepSeek,immediate,GPE,New Delhi,1,15.38,10
+reddit_sample,DeepSeek,immediate,GPE,New Anthropic,1,15.38,11
+reddit_sample,DeepSeek,immediate,GPE,Lean,1,15.38,12
+reddit_sample,DeepSeek,immediate,GPE,India,1,15.38,13
+reddit_sample,DeepSeek,immediate,GPE,Epoch,1,15.38,14
+reddit_sample,DeepSeek,immediate,NORP,issues**—not,1,15.38,1
+reddit_sample,DeepSeek,immediate,NORP,Romans,1,15.38,2
+reddit_sample,DeepSeek,immediate,NORP,Reddit,1,15.38,3
+reddit_sample,DeepSeek,immediate,PERSON,Grok,2,30.77,1
+reddit_sample,DeepSeek,immediate,PERSON,Entrepreneur Yao Runhao,2,30.77,2
+reddit_sample,DeepSeek,immediate,PERSON,Zuck,1,15.38,3
+reddit_sample,DeepSeek,immediate,PERSON,Wittgenstein,1,15.38,4
+reddit_sample,DeepSeek,immediate,PERSON,Volunteer Computing,1,15.38,5
+reddit_sample,DeepSeek,immediate,PERSON,Sam,1,15.38,6
+reddit_sample,DeepSeek,immediate,PERSON,Russell,1,15.38,7
+reddit_sample,DeepSeek,immediate,PERSON,Pokémon,1,15.38,8
+reddit_sample,DeepSeek,immediate,PERSON,OpenAI,1,15.38,9
+reddit_sample,DeepSeek,immediate,PERSON,O3-Mini,1,15.38,10
+reddit_sample,DeepSeek,immediate,PERSON,O1,1,15.38,11
+reddit_sample,DeepSeek,immediate,PERSON,Mathematica,1,15.38,12
+reddit_sample,DeepSeek,immediate,PERSON,Holmes,1,15.38,13
+reddit_sample,DeepSeek,immediate,PERSON,Hemingway,1,15.38,14
+reddit_sample,DeepSeek,immediate,PERSON,Gödel,1,15.38,15
+reddit_sample,DeepSeek,immediate,PERSON,Gervais,1,15.38,16
+reddit_sample,DeepSeek,immediate,PERSON,Generating Courses,1,15.38,17
+reddit_sample,DeepSeek,immediate,PERSON,GPT-4,1,15.38,18
+reddit_sample,DeepSeek,immediate,PERSON,Find,1,15.38,19
+reddit_sample,DeepSeek,immediate,PERSON,Elon Musk,1,15.38,20
+reddit_sample,DeepSeek,immediate,PERSON,Edison,1,15.38,21
+reddit_sample,DeepSeek,immediate,PERSON,Dario,1,15.38,22
+reddit_sample,DeepSeek,immediate,PERSON,Claude Sonnet,1,15.38,23
+reddit_sample,DeepSeek,immediate,PERSON,Claude 3.7 Sonnet,1,15.38,24
+reddit_sample,DeepSeek,immediate,PERSON,Claude 3.7,1,15.38,25
+reddit_sample,DeepSeek,immediate,PERSON,Claude,1,15.38,26
+reddit_sample,DeepSeek,immediate,PERSON,Anything,1,15.38,27
+reddit_sample,DeepSeek,immediate,PERSON,Anna,1,15.38,28
+reddit_sample,DeepSeek,immediate,PRODUCT,DeepSeek,3,46.15,1
+reddit_sample,DeepSeek,immediate,LAW,Grok 3,1,15.38,1
+reddit_sample,DeepSeek,immediate,WORK_OF_ART,Strawberry,1,15.38,1
+reddit_sample,DeepSeek,long,GPE,AI,36,514.29,1
+reddit_sample,DeepSeek,long,GPE,Gemini,5,71.43,2
+reddit_sample,DeepSeek,long,GPE,US,2,28.57,3
+reddit_sample,DeepSeek,long,GPE,India,2,28.57,4
+reddit_sample,DeepSeek,long,GPE,China,2,28.57,5
+reddit_sample,DeepSeek,long,GPE,n’t,1,14.29,6
+reddit_sample,DeepSeek,long,GPE,U.S,1,14.29,7
+reddit_sample,DeepSeek,long,GPE,Pichai,1,14.29,8
+reddit_sample,DeepSeek,long,GPE,OpenAI,1,14.29,9
+reddit_sample,DeepSeek,long,GPE,Nvidia,1,14.29,10
+reddit_sample,DeepSeek,long,GPE,Las Vegas,1,14.29,11
+reddit_sample,DeepSeek,long,GPE,LA,1,14.29,12
+reddit_sample,DeepSeek,long,GPE,Israel,1,14.29,13
+reddit_sample,DeepSeek,long,GPE,Iran,1,14.29,14
+reddit_sample,DeepSeek,long,GPE,Hollywood,1,14.29,15
+reddit_sample,DeepSeek,long,GPE,Emirati,1,14.29,16
+reddit_sample,DeepSeek,long,GPE,Cursor,1,14.29,17
+reddit_sample,DeepSeek,long,GPE,Arena,1,14.29,18
+reddit_sample,DeepSeek,long,ORG,AI,10,142.86,1
+reddit_sample,DeepSeek,long,ORG,Google,5,71.43,2
+reddit_sample,DeepSeek,long,ORG,Meta,4,57.14,3
+reddit_sample,DeepSeek,long,ORG,Pentagon,3,42.86,4
+reddit_sample,DeepSeek,long,ORG,GPU,3,42.86,5
+reddit_sample,DeepSeek,long,ORG,xAi News,1,14.29,6
+reddit_sample,DeepSeek,long,ORG,pro-AI,1,14.29,7
+reddit_sample,DeepSeek,long,ORG,YouTube,1,14.29,8
+reddit_sample,DeepSeek,long,ORG,WWE,1,14.29,9
+reddit_sample,DeepSeek,long,ORG,Teens Are Using AI-Fueled ‘Slander Pages,1,14.29,10
+reddit_sample,DeepSeek,long,ORG,Spark,1,14.29,11
+reddit_sample,DeepSeek,long,ORG,Palantir Says AI Means You'll Have to Work With Your Hands Like a Peasant,1,14.29,12
+reddit_sample,DeepSeek,long,ORG,OpenAI &,1,14.29,13
+reddit_sample,DeepSeek,long,ORG,Nvidia,1,14.29,14
+reddit_sample,DeepSeek,long,ORG,Medicare,1,14.29,15
+reddit_sample,DeepSeek,long,ORG,Maverick AI Pro & More,1,14.29,16
+reddit_sample,DeepSeek,long,ORG,LightRest Ltd,1,14.29,17
+reddit_sample,DeepSeek,long,ORG,Leverage-Aware Governance Kernel,1,14.29,18
+reddit_sample,DeepSeek,long,ORG,Laggards,1,14.29,19
+reddit_sample,DeepSeek,long,ORG,LMArena **,1,14.29,20
+reddit_sample,DeepSeek,long,ORG,LMArena,1,14.29,21
+reddit_sample,DeepSeek,long,ORG,IRL,1,14.29,22
+reddit_sample,DeepSeek,long,ORG,IGN,1,14.29,23
+reddit_sample,DeepSeek,long,ORG,HuffPost Latest News,1,14.29,24
+reddit_sample,DeepSeek,long,ORG,HighGuard,1,14.29,25
+reddit_sample,DeepSeek,long,ORG,HighGaurd,1,14.29,26
+reddit_sample,DeepSeek,long,ORG,Grounding OFF,1,14.29,27
+reddit_sample,DeepSeek,long,ORG,Gemini 3.1 Pro,1,14.29,28
+reddit_sample,DeepSeek,long,ORG,Gemini 3,1,14.29,29
+reddit_sample,DeepSeek,long,ORG,Gallup,1,14.29,30
+reddit_sample,DeepSeek,long,ORG,GTC,1,14.29,31
+reddit_sample,DeepSeek,long,ORG,GPT 5.2 Pro,1,14.29,32
+reddit_sample,DeepSeek,long,ORG,GCC,1,14.29,33
+reddit_sample,DeepSeek,long,ORG,DePIN,1,14.29,34
+reddit_sample,DeepSeek,long,ORG,DataHub,1,14.29,35
+reddit_sample,DeepSeek,long,ORG,DLSS,1,14.29,36
+reddit_sample,DeepSeek,long,ORG,Core Automation,1,14.29,37
+reddit_sample,DeepSeek,long,ORG,Claude,1,14.29,38
+reddit_sample,DeepSeek,long,ORG,ByteDance,1,14.29,39
+reddit_sample,DeepSeek,long,ORG,Boston Consulting Group,1,14.29,40
+reddit_sample,DeepSeek,long,PERSON,Claude,2,28.57,1
+reddit_sample,DeepSeek,long,PERSON,Ai,2,28.57,2
+reddit_sample,DeepSeek,long,PERSON,jack dorsey,1,14.29,3
+reddit_sample,DeepSeek,long,PERSON,andrew ng,1,14.29,4
+reddit_sample,DeepSeek,long,PERSON,andrej karpathy,1,14.29,5
+reddit_sample,DeepSeek,long,PERSON,Tldr,1,14.29,6
+reddit_sample,DeepSeek,long,PERSON,Stellaris,1,14.29,7
+reddit_sample,DeepSeek,long,PERSON,Sam Altman,1,14.29,8
+reddit_sample,DeepSeek,long,PERSON,Said,1,14.29,9
+reddit_sample,DeepSeek,long,PERSON,Reveals Massive AI,1,14.29,10
+reddit_sample,DeepSeek,long,PERSON,Repo,1,14.29,11
+reddit_sample,DeepSeek,long,PERSON,Powell,1,14.29,12
+reddit_sample,DeepSeek,long,PERSON,Peter Singer,1,14.29,13
+reddit_sample,DeepSeek,long,PERSON,Overhyped,1,14.29,14
+reddit_sample,DeepSeek,long,PERSON,OpenAI,1,14.29,15
+reddit_sample,DeepSeek,long,PERSON,OORT,1,14.29,16
+reddit_sample,DeepSeek,long,PERSON,Muse Spark,1,14.29,17
+reddit_sample,DeepSeek,long,PERSON,Miles,1,14.29,18
+reddit_sample,DeepSeek,long,PERSON,Massively Overhyped,1,14.29,19
+reddit_sample,DeepSeek,long,PERSON,Jerry Tworek,1,14.29,20
+reddit_sample,DeepSeek,long,PERSON,Jensen Huang,1,14.29,21
+reddit_sample,DeepSeek,long,PERSON,Jensen,1,14.29,22
+reddit_sample,DeepSeek,long,PERSON,Huang,1,14.29,23
+reddit_sample,DeepSeek,long,PERSON,Hegseth Warns Anthropic,1,14.29,24
+reddit_sample,DeepSeek,long,PERSON,Grok Imagine,1,14.29,25
+reddit_sample,DeepSeek,long,PERSON,Asymmetric Chokepoints,1,14.29,26
+reddit_sample,DeepSeek,long,PERSON,Arena,1,14.29,27
+reddit_sample,DeepSeek,long,WORK_OF_ART,Youer Not Ready,1,14.29,1
+reddit_sample,DeepSeek,long,WORK_OF_ART,Lyft and Uber,1,14.29,2
+reddit_sample,DeepSeek,long,WORK_OF_ART,Code Voilet,1,14.29,3
+reddit_sample,DeepSeek,long,EVENT,Olympics,1,14.29,1
+reddit_sample,DeepSeek,long,NORP,Saudi,2,28.57,1
+reddit_sample,DeepSeek,long,NORP,Leaders,1,14.29,2
+reddit_sample,DeepSeek,long,NORP,Laggards,1,14.29,3
+reddit_sample,DeepSeek,long,NORP,Japanese,1,14.29,4
+reddit_sample,DeepSeek,long,NORP,Israeli,1,14.29,5
+reddit_sample,DeepSeek,long,NORP,Chinese,1,14.29,6
+reddit_sample,DeepSeek,long,NORP,Catholic,1,14.29,7
+reddit_sample,DeepSeek,long,PRODUCT,DeepSeek,1,14.29,1
+reddit_sample,DeepSeek,long,PRODUCT,Claude Opus 4.6,1,14.29,2
+reddit_sample,DeepSeek,long,LAW,DLSS 5,1,14.29,1
+reddit_sample,DeepSeek,long,LOC,gulf,1,14.29,1
+reddit_sample,DeepSeek,long,LOC,Strait of Hormuz,1,14.29,2
+reddit_sample,DeepSeek,long,LOC,Red Sea,1,14.29,3
+reddit_sample,DeepSeek,long,LOC,Persian Gulf,1,14.29,4

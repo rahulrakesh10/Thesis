@@ -1,0 +1,541 @@
+event,window,term,z,count_window,count_rest,doc_freq
+AlphaGo,before,dangerous,8.66,86,56,60
+AlphaGo,before,ai,8.39,4451,11127,2661
+AlphaGo,before,bostrom,8.34,59,18,36
+AlphaGo,before,nuclear,8.18,80,55,48
+AlphaGo,before,threat,8.05,83,62,61
+AlphaGo,before,evil,7.39,64,43,42
+AlphaGo,before,drivers,7.31,69,52,46
+AlphaGo,before,labor,7.2,73,60,47
+AlphaGo,before,intelligence,7.15,746,1570,520
+AlphaGo,before,guns,6.9,40,11,17
+AlphaGo,before,human level,6.73,66,56,44
+AlphaGo,before,lawyers,6.7,55,39,34
+AlphaGo,before,religion,6.45,38,16,24
+AlphaGo,before,weapons,6.4,53,40,35
+AlphaGo,before,minsky,5.95,39,24,34
+AlphaGo,before,science fiction,5.94,35,18,28
+AlphaGo,before,argument,5.93,123,177,91
+AlphaGo,before,iq,5.87,41,28,15
+AlphaGo,before,religious,5.86,37,22,26
+AlphaGo,before,danger,5.78,37,23,31
+AlphaGo,before,dangers,5.71,30,13,27
+AlphaGo,before,marvin,5.67,31,15,29
+AlphaGo,before,safety,5.62,63,68,50
+AlphaGo,before,scenario,5.57,67,76,54
+AlphaGo,before,marvin minsky,5.54,27,10,26
+AlphaGo,before,law,5.53,99,138,68
+AlphaGo,before,nuclear weapons,5.52,28,12,20
+AlphaGo,before,mind,5.35,160,271,119
+AlphaGo,before,superintelligence,5.32,49,48,37
+AlphaGo,before,biological,5.3,58,64,42
+AlphaGo,before,evil ai,5.24,23,6,15
+AlphaGo,before,neurons,5.23,43,39,26
+AlphaGo,before,miri,5.21,27,14,16
+AlphaGo,before,level ai,5.13,38,32,29
+AlphaGo,before,issue,5.12,101,151,86
+AlphaGo,before,doomsday,5.09,22,4,16
+AlphaGo,before,ai safety,5.08,32,23,26
+AlphaGo,before,world,5.08,392,830,286
+AlphaGo,before,human-level,5.04,48,50,39
+AlphaGo,before,evidence,5.01,72,95,51
+AlphaGo,before,benevolent,4.9,23,11,18
+AlphaGo,before,searle,4.89,20,5,10
+AlphaGo,before,friendly,4.89,44,45,29
+AlphaGo,before,planet,4.89,44,45,36
+AlphaGo,before,existential threat,4.87,21,8,19
+AlphaGo,before,cars,4.84,162,291,113
+AlphaGo,before,entities,4.81,27,18,22
+AlphaGo,before,driving,4.79,125,210,86
+AlphaGo,before,ai may,4.77,28,20,26
+AlphaGo,before,inequality,4.74,22,11,9
+AlphaGo,before,friendly ai,4.71,27,19,22
+AlphaGo,before,imminent,4.69,21,10,13
+AlphaGo,before,bostrom's,4.68,19,3,17
+AlphaGo,before,existential,4.65,40,41,32
+AlphaGo,before,lawyer,4.58,30,25,20
+AlphaGo,before,increases,4.54,24,16,24
+AlphaGo,before,kill,4.52,59,78,51
+AlphaGo,before,chinese room,4.52,20,10,14
+AlphaGo,before,inbox,4.5,18,7,8
+AlphaGo,before,scenarios,4.49,36,36,33
+AlphaGo,immediate,alphago,31.84,1550,518,1069
+AlphaGo,immediate,lee,16.86,377,49,274
+AlphaGo,immediate,go,16.11,1090,881,713
+AlphaGo,immediate,sedol,16.07,344,43,251
+AlphaGo,immediate,moves,15.85,392,135,238
+AlphaGo,immediate,game,15.53,933,725,590
+AlphaGo,immediate,lee sedol,14.13,263,38,211
+AlphaGo,immediate,play,14.01,563,369,384
+AlphaGo,immediate,games,12.14,512,376,345
+AlphaGo,immediate,move,11.29,326,197,224
+AlphaGo,immediate,alphago's,10.28,140,27,126
+AlphaGo,immediate,playing,9.32,281,198,238
+AlphaGo,immediate,win,9.21,216,130,162
+AlphaGo,immediate,beat,8.63,223,150,181
+AlphaGo,immediate,opponent,8.08,99,32,65
+AlphaGo,immediate,winning,7.95,121,56,99
+AlphaGo,immediate,tree,7.86,151,88,113
+AlphaGo,immediate,mcts,7.69,80,18,48
+AlphaGo,immediate,bot,7.68,174,116,123
+AlphaGo,immediate,match,7.54,156,99,131
+AlphaGo,immediate,players,7.37,211,164,158
+AlphaGo,immediate,monte,7.29,74,19,67
+AlphaGo,immediate,search,7.21,357,347,208
+AlphaGo,immediate,tree search,7.19,79,26,61
+AlphaGo,immediate,carlo,7.16,72,19,65
+AlphaGo,immediate,monte carlo,7.16,72,19,65
+AlphaGo,immediate,intuition,6.98,77,27,54
+AlphaGo,immediate,starcraft,6.91,79,30,50
+AlphaGo,immediate,plays,6.83,89,41,77
+AlphaGo,immediate,board,6.74,158,116,124
+AlphaGo,immediate,deepmind,6.72,147,104,129
+AlphaGo,immediate,played,6.54,137,96,115
+AlphaGo,immediate,play go,6.23,56,16,53
+AlphaGo,immediate,positions,6.19,95,56,67
+AlphaGo,immediate,brute,6.19,52,12,38
+AlphaGo,immediate,strength,5.84,54,19,40
+AlphaGo,immediate,position,5.84,136,107,107
+AlphaGo,immediate,brute force,5.78,44,8,33
+AlphaGo,immediate,professional,5.74,102,70,79
+AlphaGo,immediate,amateur,5.67,52,19,48
+AlphaGo,immediate,reinforcement,5.66,90,58,73
+AlphaGo,immediate,tay,5.66,66,2,52
+AlphaGo,immediate,mistake,5.58,67,35,56
+AlphaGo,immediate,bots,5.43,124,100,92
+AlphaGo,immediate,mistakes,5.41,65,35,48
+AlphaGo,immediate,neural,5.27,330,371,245
+AlphaGo,immediate,pro,5.22,49,21,43
+AlphaGo,immediate,reinforcement learning,5.14,78,52,66
+AlphaGo,immediate,dan,5.13,44,17,35
+AlphaGo,immediate,losing,5.12,52,25,46
+AlphaGo,immediate,ahead,5.12,85,60,73
+AlphaGo,immediate,search space,5.11,37,10,25
+AlphaGo,immediate,cpus,5.04,41,15,31
+AlphaGo,immediate,player,5.0,230,243,173
+AlphaGo,immediate,evaluation,4.98,65,40,38
+AlphaGo,immediate,carlo tree,4.93,35,10,34
+AlphaGo,immediate,matches,4.88,63,39,58
+AlphaGo,immediate,commentary,4.84,37,13,31
+AlphaGo,immediate,go players,4.84,36,12,32
+AlphaGo,immediate,achievement,4.84,40,16,37
+AlphaGo,long,ml,12.69,429,275,285
+AlphaGo,long,engineer,10.15,219,117,119
+AlphaGo,long,software engineer,8.12,87,19,47
+AlphaGo,long,python,7.27,137,86,91
+AlphaGo,long,ai ml,6.61,125,84,100
+AlphaGo,long,data,6.6,811,1016,425
+AlphaGo,long,math,6.35,138,103,69
+AlphaGo,long,applied,6.24,116,80,69
+AlphaGo,long,amazon,6.13,100,64,69
+AlphaGo,long,prolog,6.01,67,31,17
+AlphaGo,long,fake,5.83,52,18,35
+AlphaGo,long,ml ai,5.78,74,41,68
+AlphaGo,long,applications,5.72,141,118,99
+AlphaGo,long,onsite,5.71,76,44,70
+AlphaGo,long,applied math,5.65,42,9,13
+AlphaGo,long,backend,5.57,52,21,38
+AlphaGo,long,stack,5.43,81,53,59
+AlphaGo,long,full stack,5.42,38,7,29
+AlphaGo,long,deep learning,5.4,240,252,161
+AlphaGo,long,women,5.37,41,12,20
+AlphaGo,long,companies,5.34,275,301,195
+AlphaGo,long,enemy,5.29,43,15,31
+AlphaGo,long,sales,5.26,67,40,36
+AlphaGo,long,news,5.23,133,117,82
+AlphaGo,long,roles,5.1,47,21,30
+AlphaGo,long,saas,5.06,35,9,28
+AlphaGo,long,machine learning,5.05,413,505,323
+AlphaGo,long,old,4.99,157,152,129
+AlphaGo,long,startup,4.98,131,119,100
+AlphaGo,long,vcs,4.95,33,8,14
+AlphaGo,long,automation,4.95,174,175,123
+AlphaGo,long,cloud,4.86,100,83,73
+AlphaGo,long,chip,4.81,46,23,39
+AlphaGo,long,team,4.73,226,250,143
+AlphaGo,long,intern,4.7,30,3,9
+AlphaGo,long,intel,4.69,35,13,22
+AlphaGo,long,developer,4.65,99,85,61
+AlphaGo,long,code,4.64,297,352,181
+AlphaGo,long,puzzle,4.55,28,7,13
+AlphaGo,long,infrastructure,4.52,74,57,52
+AlphaGo,long,tensorflow,4.51,48,28,37
+AlphaGo,long,doctor,4.5,45,25,32
+AlphaGo,long,heart,4.49,42,22,41
+AlphaGo,long,medical,4.4,71,55,51
+AlphaGo,long,advice,4.36,53,35,34
+AlphaGo,long,etc,4.36,488,642,367
+AlphaGo,long,fitting,4.36,28,9,13
+AlphaGo,long,career,4.34,60,43,46
+AlphaGo,long,autonomous vehicles,4.34,26,7,18
+AlphaGo,long,fighter,4.31,24,4,16
+AlphaGo,long,business,4.31,190,211,140
+AlphaGo,long,detection,4.26,39,21,21
+AlphaGo,long,join,4.26,39,21,32
+AlphaGo,long,medicine,4.25,35,17,28
+AlphaGo,long,managers,4.25,29,11,20
+AlphaGo,long,baidu,4.25,29,11,28
+AlphaGo,long,engineers,4.2,110,106,80
+AlphaGo,long,nvidia,4.13,35,18,30
+AlphaGo,long,sql,4.12,26,9,19
+AlphaGo,long,multiplayer,4.11,24,7,20
+ChatGPT,before,art,41.3,2182,4517,1138
+ChatGPT,before,images,24.57,1027,2508,695
+ChatGPT,before,stable diffusion,24.22,511,781,412
+ChatGPT,before,diffusion,23.74,564,974,449
+ChatGPT,before,image,23.61,1009,2543,731
+ChatGPT,before,stable,23.5,559,974,446
+ChatGPT,before,ai,21.95,14639,73090,10393
+ChatGPT,before,ai art,19.94,434,802,369
+ChatGPT,before,artists,19.52,718,1846,463
+ChatGPT,before,artist,19.05,476,999,340
+ChatGPT,before,copilot,14.93,440,1156,256
+ChatGPT,before,license,14.44,270,562,169
+ChatGPT,before,generated art,14.2,112,92,98
+ChatGPT,before,dall-e,14.0,212,389,180
+ChatGPT,before,ml,13.91,726,2446,557
+ChatGPT,before,animation,13.43,116,124,66
+ChatGPT,before,ea,13.31,88,52,46
+ChatGPT,before,ai image,13.3,156,241,153
+ChatGPT,before,sd,12.92,117,141,83
+ChatGPT,before,tesla,12.18,208,455,137
+ChatGPT,before,twitter,11.58,307,862,194
+ChatGPT,before,ai generated,11.53,480,1597,424
+ChatGPT,before,photos,11.22,218,537,154
+ChatGPT,before,artwork,11.1,130,234,98
+ChatGPT,before,generated,10.91,921,3740,774
+ChatGPT,before,remote,10.56,265,756,215
+ChatGPT,before,music,10.53,378,1234,255
+ChatGPT,before,artistic,10.09,130,268,109
+ChatGPT,before,stability,10.0,127,261,104
+ChatGPT,before,illustration,10.0,64,68,56
+ChatGPT,before,visual,9.91,202,541,161
+ChatGPT,before,machine learning,9.87,323,1045,261
+ChatGPT,before,artificial intelligence,9.76,381,1309,337
+ChatGPT,before,artificial,9.76,475,1738,408
+ChatGPT,before,stability ai,9.74,94,161,81
+ChatGPT,before,ai ml,9.72,244,720,225
+ChatGPT,before,generated images,9.71,87,140,83
+ChatGPT,before,deep,9.34,355,1226,267
+ChatGPT,before,camera,9.29,154,385,106
+ChatGPT,before,generation,9.18,464,1742,414
+ChatGPT,before,image generation,9.17,123,276,117
+ChatGPT,before,sensors,9.14,71,106,51
+ChatGPT,before,team,9.13,431,1592,292
+ChatGPT,before,copyright,9.04,668,2743,375
+ChatGPT,before,deep learning,8.95,156,407,111
+ChatGPT,before,learning,8.91,897,3912,610
+ChatGPT,before,licenses,8.89,100,205,76
+ChatGPT,before,stablediffusion,8.81,52,59,42
+ChatGPT,before,work,8.78,2144,10568,1504
+ChatGPT,before,photo,8.77,156,415,120
+ChatGPT,before,machine,8.63,671,2809,502
+ChatGPT,before,chess,8.55,179,517,99
+ChatGPT,before,ai-generated art,8.53,49,56,47
+ChatGPT,before,gpl,8.51,63,96,36
+ChatGPT,before,lisp,8.38,112,264,52
+ChatGPT,before,middle management,8.29,38,31,32
+ChatGPT,before,digital,8.12,271,939,203
+ChatGPT,before,full-time,7.94,114,287,106
+ChatGPT,before,clause,7.93,40,42,22
+ChatGPT,before,tesla ai,7.92,30,14,30
+ChatGPT,immediate,chatgpt,94.3,23218,8127,16848
+ChatGPT,immediate,answer,28.36,3135,1511,2228
+ChatGPT,immediate,answers,25.46,1778,647,1361
+ChatGPT,immediate,write,23.21,3001,1749,2298
+ChatGPT,immediate,language,23.05,3589,2265,2328
+ChatGPT,immediate,search,21.11,3717,2527,2360
+ChatGPT,immediate,language model,19.78,839,219,668
+ChatGPT,immediate,asked,19.54,1583,792,1313
+ChatGPT,immediate,responses,19.09,1000,364,757
+ChatGPT,immediate,correct,18.94,1583,821,1272
+ChatGPT,immediate,bing,18.78,905,306,710
+ChatGPT,immediate,text,16.36,3002,2225,2112
+ChatGPT,immediate,google,16.23,5096,4262,3123
+ChatGPT,immediate,response,16.09,1267,694,977
+ChatGPT,immediate,ask,15.87,2910,2173,2449
+ChatGPT,immediate,wrong,15.42,2239,1580,1806
+ChatGPT,immediate,gpt-3,15.26,859,399,648
+ChatGPT,immediate,output,15.21,2209,1565,1705
+ChatGPT,immediate,questions,14.98,1977,1367,1528
+ChatGPT,immediate,information,14.7,2544,1909,1784
+ChatGPT,immediate,students,14.67,657,264,429
+ChatGPT,immediate,question,14.58,2381,1764,1882
+ChatGPT,immediate,chatgpt's,14.37,487,148,463
+ChatGPT,immediate,human,14.15,6343,5742,4219
+ChatGPT,immediate,chatgpt write,14.04,409,100,393
+ChatGPT,immediate,asked chatgpt,13.38,419,126,409
+ChatGPT,immediate,incorrect,13.27,501,189,405
+ChatGPT,immediate,search engine,12.84,600,276,505
+ChatGPT,immediate,gpt3,12.77,363,101,288
+ChatGPT,immediate,writing,12.66,2008,1530,1565
+ChatGPT,immediate,facts,12.04,498,220,376
+ChatGPT,immediate,essay,11.96,356,116,255
+ChatGPT,immediate,understanding,11.94,1593,1179,1221
+ChatGPT,immediate,words,11.93,1329,935,947
+ChatGPT,immediate,gpt,11.81,1339,950,1015
+ChatGPT,immediate,bullshit,11.66,517,245,418
+ChatGPT,immediate,prompt,11.55,2085,1671,1521
+ChatGPT,immediate,ask chatgpt,11.49,440,190,424
+ChatGPT,immediate,written,11.47,1312,941,1108
+ChatGPT,immediate,humans,11.34,3524,3123,2478
+ChatGPT,immediate,language models,11.09,583,314,461
+ChatGPT,immediate,confidently,10.91,244,58,219
+ChatGPT,immediate,programming,10.91,1292,949,935
+ChatGPT,immediate,asking,10.88,1111,783,968
+ChatGPT,immediate,engine,10.86,950,638,767
+ChatGPT,immediate,consciousness,10.6,568,316,312
+ChatGPT,immediate,trained,10.59,1619,1275,1329
+ChatGPT,immediate,program,10.43,848,563,614
+ChatGPT,immediate,knowledge,10.43,1667,1330,1271
+ChatGPT,immediate,able,10.25,2909,2582,2416
+ChatGPT,immediate,search engines,10.04,353,158,281
+ChatGPT,immediate,ability,9.97,1251,954,1060
+ChatGPT,immediate,bot,9.88,736,483,589
+ChatGPT,immediate,stackoverflow,9.63,251,90,216
+ChatGPT,immediate,understand,9.6,2310,2019,1866
+ChatGPT,immediate,impressive,9.59,603,376,523
+ChatGPT,immediate,gave,9.58,620,391,538
+ChatGPT,immediate,programmers,9.51,507,296,381
+ChatGPT,immediate,model,9.48,4790,4613,3245
+ChatGPT,immediate,essays,9.42,214,67,151
+ChatGPT,long,llms,30.98,2148,990,1573
+ChatGPT,long,llm,29.1,1911,888,1433
+ChatGPT,long,ai,27.47,38803,48926,26342
+ChatGPT,long,generative ai,23.07,1352,699,1187
+ChatGPT,long,nvidia,21.03,849,327,531
+ChatGPT,long,gpt-4,20.88,628,82,450
+ChatGPT,long,generative,20.87,1612,1073,1378
+ChatGPT,long,companies,18.43,2244,1916,1721
+ChatGPT,long,apple,17.58,921,537,589
+ChatGPT,long,nyt,15.55,378,30,233
+ChatGPT,long,local,15.41,691,396,564
+ChatGPT,long,amd,14.81,391,135,233
+ChatGPT,long,gpt4,14.77,341,27,266
+ChatGPT,long,app,14.19,1255,1050,901
+ChatGPT,long,custom,14.12,493,249,390
+ChatGPT,long,openai,13.85,2258,2265,1639
+ChatGPT,long,altman,13.49,305,94,205
+ChatGPT,long,bard,12.91,370,169,269
+ChatGPT,long,eu,12.64,359,166,246
+ChatGPT,long,ai companies,12.49,356,167,323
+ChatGPT,long,agents,12.42,433,242,297
+ChatGPT,long,company,11.97,1944,2012,1458
+ChatGPT,long,chips,11.96,322,149,234
+ChatGPT,long,hardware,11.9,847,698,627
+ChatGPT,long,llama,11.83,213,19,172
+ChatGPT,long,open,11.54,1959,2061,1485
+ChatGPT,long,api,11.37,1075,986,772
+ChatGPT,long,gpts,10.94,178,18,133
+ChatGPT,long,video,10.88,1362,1359,1025
+ChatGPT,long,market,10.81,1278,1260,988
+ChatGPT,long,product,10.7,1824,1949,1336
+ChatGPT,long,pro,10.58,298,160,218
+ChatGPT,long,bubble,10.33,332,199,242
+ChatGPT,long,hallucinations,10.28,195,71,175
+ChatGPT,long,gen ai,10.09,152,15,133
+ChatGPT,long,cuda,9.96,190,73,117
+ChatGPT,long,open source,9.92,818,750,625
+ChatGPT,long,gen,9.86,226,108,196
+ChatGPT,long,gpu,9.79,529,423,374
+ChatGPT,long,gpus,9.7,406,292,318
+ChatGPT,long,ai agents,9.54,158,52,131
+ChatGPT,long,user,9.5,1380,1463,954
+ChatGPT,long,jetbrains,9.43,131,14,97
+ChatGPT,long,intel,9.36,232,124,175
+ChatGPT,long,ultra,9.35,129,27,94
+ChatGPT,long,gemini,9.31,790,2,520
+ChatGPT,long,year,9.28,1301,1376,1092
+ChatGPT,long,money,9.28,1647,1819,1310
+ChatGPT,long,browser,9.23,411,311,283
+ChatGPT,long,cloud,9.17,711,655,515
+ChatGPT,long,products,9.12,997,1004,761
+ChatGPT,long,chip,9.05,255,153,199
+ChatGPT,long,models,9.04,3622,4482,2475
+ChatGPT,long,show hn,9.0,715,667,702
+ChatGPT,long,sam,8.96,257,157,205
+ChatGPT,long,perplexity,8.72,125,37,100
+ChatGPT,long,turbo,8.7,120,9,87
+ChatGPT,long,safety,8.68,684,643,517
+ChatGPT,long,subscription,8.67,285,192,249
+ChatGPT,long,dropbox,8.65,108,19,73
+DeepSeek,before,generative,20.27,881,1832,753
+DeepSeek,before,generative ai,19.73,734,1430,652
+DeepSeek,before,content,17.6,2115,6500,1343
+DeepSeek,before,ml,14.24,760,1975,593
+DeepSeek,before,ai-powered,14.18,629,1534,572
+DeepSeek,before,video,13.9,1349,4167,993
+DeepSeek,before,quantum,13.89,240,360,125
+DeepSeek,before,images,13.82,733,1920,555
+DeepSeek,before,search,13.55,1747,5761,1080
+DeepSeek,before,intel,13.39,242,385,145
+DeepSeek,before,poetry,13.13,130,116,59
+DeepSeek,before,machine learning,12.78,317,627,253
+DeepSeek,before,nvidia,12.55,654,1757,450
+DeepSeek,before,photos,12.43,333,694,226
+DeepSeek,before,intelligence,12.36,1266,4060,916
+DeepSeek,before,agi,12.3,724,2029,472
+DeepSeek,before,google,12.26,1981,6919,1399
+DeepSeek,before,chatgpt,11.81,1130,3606,857
+DeepSeek,before,help,11.8,1819,6345,1535
+DeepSeek,before,apple,11.62,879,2670,555
+DeepSeek,before,learning,11.55,1354,4519,972
+DeepSeek,before,insights,11.47,399,962,315
+DeepSeek,before,artificial,11.45,552,1489,472
+DeepSeek,before,parents,11.29,186,312,124
+DeepSeek,before,data,11.26,4046,15843,2335
+DeepSeek,before,advanced,11.22,436,1103,380
+DeepSeek,before,personalized,11.2,211,386,185
+DeepSeek,before,applications,11.13,645,1851,544
+DeepSeek,before,climate,10.69,179,314,131
+DeepSeek,before,tailored,10.63,160,263,145
+DeepSeek,before,arc,10.56,122,165,62
+DeepSeek,before,llms,10.35,2431,9164,1692
+DeepSeek,before,amd,10.29,254,556,162
+DeepSeek,before,image,10.09,856,2753,634
+DeepSeek,before,videos,10.0,521,1495,398
+DeepSeek,before,artificial intelligence,9.97,401,1067,368
+DeepSeek,before,information,9.95,1093,3704,803
+DeepSeek,before,ai,9.91,38850,175631,26039
+DeepSeek,before,create,9.81,1399,4962,1176
+DeepSeek,before,art,9.8,914,3013,527
+DeepSeek,before,robot,9.67,268,632,178
+DeepSeek,before,ai ml,9.61,257,599,224
+DeepSeek,before,gen ai,9.47,174,344,162
+DeepSeek,before,challenges,9.45,303,761,269
+DeepSeek,before,algorithms,9.42,338,883,291
+DeepSeek,before,predictions,9.37,164,318,136
+DeepSeek,before,apple intelligence,9.3,97,134,78
+DeepSeek,before,excited share,9.24,86,108,86
+DeepSeek,before,suggestions,9.24,300,763,256
+DeepSeek,before,training,9.22,1523,5568,1167
+DeepSeek,before,excited,9.19,349,936,336
+DeepSeek,before,facebook,9.1,263,645,197
+DeepSeek,before,deep learning,9.03,121,205,94
+DeepSeek,before,features,8.99,1179,4184,946
+DeepSeek,before,youtube,8.98,415,1187,330
+DeepSeek,before,looking,8.97,1252,4486,1117
+DeepSeek,before,enhance,8.96,135,247,127
+DeepSeek,before,ai art,8.89,187,407,144
+DeepSeek,before,meta,8.79,490,1479,370
+DeepSeek,before,powered,8.68,262,664,241
+DeepSeek,immediate,deepseek,77.09,5331,869,4367
+DeepSeek,immediate,r1,30.26,1155,63,902
+DeepSeek,immediate,china,25.92,1212,1134,806
+DeepSeek,immediate,openai,23.62,2584,3873,1937
+DeepSeek,immediate,deepseek r1,23.13,646,39,588
+DeepSeek,immediate,models,22.24,5635,10672,3822
+DeepSeek,immediate,chinese,21.44,889,874,640
+DeepSeek,immediate,model,20.46,5478,10647,3656
+DeepSeek,immediate,o1,20.32,418,197,322
+DeepSeek,immediate,training,19.29,2627,4464,1938
+DeepSeek,immediate,deepseek-r1,18.82,438,25,372
+DeepSeek,immediate,reasoning,18.72,1345,1882,966
+DeepSeek,immediate,deepseek's,17.82,319,32,294
+DeepSeek,immediate,v3,16.92,313,171,263
+DeepSeek,immediate,nvidia,16.49,1012,1399,696
+DeepSeek,immediate,llama,15.96,493,485,384
+DeepSeek,immediate,rl,15.86,294,178,182
+DeepSeek,immediate,gpus,15.45,661,801,479
+DeepSeek,immediate,censorship,15.11,244,128,175
+DeepSeek,immediate,deepseek v3,14.75,193,57,176
+DeepSeek,immediate,train,14.73,1011,1518,888
+DeepSeek,immediate,distilled,14.46,200,82,174
+DeepSeek,immediate,interview,13.54,562,715,388
+DeepSeek,immediate,google,13.4,2948,5952,2023
+DeepSeek,immediate,reasoning models,13.26,154,39,141
+DeepSeek,immediate,intelligence,13.26,1859,3467,1312
+DeepSeek,immediate,research,12.99,2044,3915,1528
+DeepSeek,immediate,aider,12.99,184,100,115
+DeepSeek,immediate,chatgpt,12.92,1666,3070,1342
+DeepSeek,immediate,doge,12.73,142,30,100
+DeepSeek,immediate,ai-powered,12.61,843,1320,739
+DeepSeek,immediate,deep research,12.39,164,86,132
+DeepSeek,immediate,learning,11.86,1979,3894,1440
+DeepSeek,immediate,ccp,11.77,122,34,95
+DeepSeek,immediate,copyright,11.76,1009,1729,593
+DeepSeek,immediate,insights,11.73,560,801,439
+DeepSeek,immediate,openai's,11.59,259,254,234
+DeepSeek,immediate,square,11.47,188,144,122
+DeepSeek,immediate,agi,11.39,1005,1748,680
+DeepSeek,immediate,ml,11.33,998,1737,745
+DeepSeek,immediate,thoughts,11.13,835,1401,786
+DeepSeek,immediate,innovation,10.93,450,625,374
+DeepSeek,immediate,government,10.86,947,1661,671
+DeepSeek,immediate,candidates,10.84,319,383,231
+DeepSeek,immediate,trump,10.75,409,554,300
+DeepSeek,immediate,sonnet,10.59,318,390,252
+DeepSeek,immediate,data,10.37,5980,13909,3642
+DeepSeek,immediate,trained,10.36,921,1641,785
+DeepSeek,immediate,o3,10.34,152,116,125
+DeepSeek,immediate,hear thoughts,10.18,253,287,253
+DeepSeek,immediate,musk,10.13,346,459,246
+DeepSeek,immediate,interviews,10.06,356,481,283
+DeepSeek,immediate,artificial,9.9,747,1294,641
+DeepSeek,immediate,gpu,9.89,689,1170,492
+DeepSeek,immediate,ai models,9.74,933,1714,854
+DeepSeek,immediate,applications,9.73,886,1610,756
+DeepSeek,immediate,answers,9.69,713,1234,613
+DeepSeek,immediate,american,9.64,409,602,327
+DeepSeek,immediate,o3-mini,9.62,109,7,87
+DeepSeek,immediate,weights,9.58,342,473,269
+DeepSeek,long,agents,56.43,12256,3134,7559
+DeepSeek,long,agent,55.74,11132,2630,6086
+DeepSeek,long,claude,51.24,8835,1927,5738
+DeepSeek,long,code,46.65,24138,11210,12873
+DeepSeek,long,ai agents,33.33,5266,1612,4489
+DeepSeek,long,claude code,32.77,3229,117,2394
+DeepSeek,long,built,31.65,9195,3989,7134
+DeepSeek,long,slop,28.32,3859,1194,3135
+DeepSeek,long,mcp,27.42,2965,775,1581
+DeepSeek,long,cli,26.65,1837,196,1308
+DeepSeek,long,anthropic,26.08,2790,757,2109
+DeepSeek,long,coding,26.07,6720,2996,5107
+DeepSeek,long,runs,25.74,2361,553,2017
+DeepSeek,long,layer,23.03,2050,525,1570
+DeepSeek,long,ai coding,22.67,2169,604,1929
+DeepSeek,long,architecture,21.95,2799,979,2249
+DeepSeek,long,repo,21.67,1629,369,1313
+DeepSeek,long,review,21.64,3156,1196,2294
+DeepSeek,long,github,21.11,3256,1283,2453
+DeepSeek,long,ai agent,21.06,2868,1064,2529
+DeepSeek,long,ai slop,20.71,2086,650,1915
+DeepSeek,long,agentic,20.7,1986,597,1620
+DeepSeek,long,hn,20.31,10920,6255,8703
+DeepSeek,long,md,20.11,1039,87,691
+DeepSeek,long,vibe,19.94,1957,615,1537
+DeepSeek,long,happy answer,19.94,1020,90,1020
+DeepSeek,long,show hn,19.71,5637,2829,5483
+DeepSeek,long,memory,19.12,3022,1257,1811
+DeepSeek,long,spec,18.65,978,152,655
+DeepSeek,long,files,18.45,2353,903,1765
+DeepSeek,long,install,18.36,1311,338,991
+DeepSeek,long,prs,18.29,925,137,733
+DeepSeek,long,verification,18.28,1052,207,769
+DeepSeek,long,runtime,17.91,939,161,670
+DeepSeek,long,happy,17.87,2319,911,2238
+DeepSeek,long,coding agents,17.87,957,35,808
+DeepSeek,long,every,17.82,8095,4604,6419
+DeepSeek,long,git,17.75,1320,365,888
+DeepSeek,long,session,17.61,1059,235,746
+DeepSeek,long,answer questions,17.1,1044,245,1035
+DeepSeek,long,security,17.06,3178,1465,2295
+DeepSeek,long,production,17.01,2452,1030,1975
+DeepSeek,long,show,16.98,7135,4036,6689
+DeepSeek,long,local,16.97,3166,1463,2380
+DeepSeek,long,deterministic,16.93,907,180,694
+DeepSeek,long,skill,16.92,1738,623,1243
+DeepSeek,long,tokens,16.7,1897,722,1431
+DeepSeek,long,mcp server,16.54,782,127,619
+DeepSeek,long,file,16.45,2316,977,1628
+DeepSeek,long,pr,16.43,1277,390,918
+DeepSeek,long,api,16.41,4549,2372,3045
+DeepSeek,long,codex,16.4,1172,17,912
+DeepSeek,long,across,16.37,3474,1689,2908
+DeepSeek,long,audit,16.33,711,92,555
+DeepSeek,long,markdown,16.28,882,189,599
+DeepSeek,long,context,16.17,5021,2697,3513
+DeepSeek,long,opus,16.11,898,22,715
+DeepSeek,long,sessions,16.08,856,182,671
+DeepSeek,long,tests,16.04,2219,939,1535
+DeepSeek,long,via,15.98,2919,1366,2433
