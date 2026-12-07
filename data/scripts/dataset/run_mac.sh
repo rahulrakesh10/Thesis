@@ -2,7 +2,7 @@
 # Build the AI segment dataset and forecasts on Rahul's Mac.
 #   bash data/scripts/dataset/run_mac.sh test   # ~5 min: 1 subreddit, 2 months, all steps
 #   bash data/scripts/dataset/run_mac.sh full   # overnight: collection, then dataset, then forecast
-# Data goes to ~/thesis-data/reddit_ai (raw) and ~/thesis-data/ai_dataset (dataset), outside the repo.
+# Data goes to ~/thesis-data/reddit_ai_monthly (raw) and ~/thesis-data/ai_dataset (dataset), outside the repo.
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
 BASE="${THESIS_DATA:-$HOME/thesis-data}"
@@ -26,8 +26,8 @@ if [ "$MODE" = "test" ]; then
   exit 0
 fi
 
-$KEEP_AWAKE $PY "$HERE/collect_reddit_ai.py" --out "$BASE/reddit_ai"
-$KEEP_AWAKE $PY "$HERE/collect_reddit_ai.py" --out "$BASE/reddit_ai" --retry-errors
-$KEEP_AWAKE $PY "$HERE/build_segments.py" --in "$BASE/reddit_ai" --out "$BASE/ai_dataset"
+$KEEP_AWAKE $PY "$HERE/collect_reddit_ai.py" --out "$BASE/reddit_ai_monthly"
+$KEEP_AWAKE $PY "$HERE/collect_reddit_ai.py" --out "$BASE/reddit_ai_monthly" --retry-errors
+$KEEP_AWAKE $PY "$HERE/build_segments.py" --in "$BASE/reddit_ai_monthly" --out "$BASE/ai_dataset"
 $PY "$HERE/forecast_sentiment.py" --dataset "$BASE/ai_dataset/dataset.parquet" --end 2026-11
 echo "done: $BASE/ai_dataset"

@@ -27,7 +27,7 @@ bash data/scripts/dataset/run_mac.sh full    # overnight; resumable (run it agai
 ```
 
 The script makes its own Python environment in `~/thesis-data/.venv-dataset`. Raw data goes
-to `~/thesis-data/reddit_ai/`, the dataset to `~/thesis-data/ai_dataset/`, forecasts to
+to `~/thesis-data/reddit_ai_monthly/`, the dataset to `~/thesis-data/ai_dataset/`, forecasts to
 `~/thesis-data/ai_dataset/forecast/`. None of it is committed (the repo is public, and the
 data contains Reddit text).
 
@@ -35,22 +35,27 @@ data contains Reddit text).
 
 Collecting every AI post and comment is not realistic on a laptop: r/technology alone has
 millions of comments since 2022. The chosen scope gives a continuous monthly series for
-forecasting while staying around 0.3-0.5 million posts/comments (1-2 GB of CSV):
+forecasting while staying around 0.2-0.4 million posts/comments (under 1 GB of CSV):
 
 - **Subreddits (14):** technology, Futurology, artificial, singularity, MachineLearning,
   compsci, programming, cscareerquestions, baduk, Teachers, ChatGPT, LocalLLaMA, stocks,
   wallstreetbets (the planned subreddits for the three events).
 - **Period:** every month from January 2015 to November 2026, not only the event windows,
   because forecasting needs an unbroken series.
-- **Keywords:** "AI" and "artificial intelligence" (Yadira, 2026-10-20), in post title/text and
-  comment text. The strict rule is applied after download: "AI" as a capitalised whole word,
+- **Keywords:** posts: "AI" and "artificial intelligence" (Yadira, 2026-10-20), in title/text.
+  Comments: "AI" only, because comment keyword searches are the slowest and most rate-limited;
+  comments that say only "artificial intelligence" are therefore missed. The strict rule is applied after download: "AI" as a capitalised whole word,
   "A.I.", or "artificial intelligence".
-- **Sampling cap:** each month is split into 2 halves; per half and keyword, up to 50 posts
-  and 100 comments, taken as a run of consecutive items starting at a random time. Quiet
-  subreddits are therefore complete; busy ones are a sample. `coverage.csv` records where
-  the cap was hit. Caps are flags (`--posts-per-slice`, `--comments-per-slice`, `--slices`).
-- **Estimated run time:** about 16,000 API calls, 6-10 hours for collection; the models then
-  take roughly 1-3 hours on an Apple Silicon Mac, depending on how many segments are kept.
+- **Sampling cap:** per month and keyword, up to 100 posts and 100 comments, taken as a run
+  of consecutive items starting at a random time in the month. Quiet subreddits are
+  therefore complete; busy ones are a sample. When the archive times out on a busy
+  subreddit, the window is shortened and `coverage.csv` notes it (`narrowed_to`).
+  `coverage.csv` also records where the cap was hit. Caps are flags.
+- **Run time:** about 6,000 searches. The first attempt (2 half-months, both keywords for
+  comments) was rate-limited to about 11 months of r/technology per 50 minutes, about a
+  week in total, so the defaults were cut to the above. Expect about a day; the 8 core
+  subreddits run first, so a stopped run still covers the forecast series. The models then
+  take roughly 1-3 hours on an Apple Silicon Mac.
 
 Things to confirm with Yadira: whether this sampling is acceptable for "everything around AI",
 whether r/wallstreetbets and r/stocks should stay, and the subjectivity cut-off.
