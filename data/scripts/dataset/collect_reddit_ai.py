@@ -64,10 +64,14 @@ SUBREDDITS = ["technology", "Futurology", "artificial", "singularity", "MachineL
               "ChatGPT", "LocalLLaMA", "stocks", "wallstreetbets"]
 KEYWORDS = ["AI", "artificial intelligence"]
 
-POST_FIELDS = ["id", "subreddit", "created_utc", "author", "title", "selftext", "score",
-               "num_comments", "permalink"]
+# Arctic Shift rejects `permalink` as a field (HTTP 400); it is rebuilt from subreddit + id.
+POST_FIELDS = ["id", "subreddit", "created_utc", "author", "title", "selftext", "score", "num_comments"]
 COMMENT_FIELDS = ["id", "link_id", "parent_id", "subreddit", "created_utc", "author", "body", "score"]
-PARENT_FIELDS = ["id", "subreddit", "created_utc", "title", "score", "num_comments", "permalink"]
+PARENT_FIELDS = ["id", "subreddit", "created_utc", "title", "score", "num_comments"]
+
+
+def permalink(d):
+    return f"https://www.reddit.com/r/{d.get('subreddit', '')}/comments/{d.get('id', '')}/"
 COV_HEAD = ["subreddit", "month", "slice", "kind", "keyword", "after", "before", "returned", "hit_cap"]
 ERR_HEAD = ["subreddit", "month", "slice", "kind", "keyword", "error"]
 
@@ -175,7 +179,7 @@ def main():
     ap.add_argument("--comments-per-slice", type=int, default=100)
     ap.add_argument("--no-comments", action="store_true")
     ap.add_argument("--seed", type=int, default=42)
-    ap.add_argument("--pause", type=float, default=0.5, help="seconds between requests")
+    ap.add_argument("--pause", type=float, default=1.0, help="seconds between requests")
     ap.add_argument("--retry-errors", action="store_true", help="only retry rows listed in errors.csv")
     ap.add_argument("--skip-parents", action="store_true", help="do not look up parent posts of comments")
     a = ap.parse_args()
@@ -190,7 +194,7 @@ def main():
         print(f"retrying {len(retry)} failed requests")
     seen = {"posts": {r["id"] for r in read_csv(out / "posts.csv")},
             "comments": {r["id"] for r in read_csv(out / "comments.csv")}}
-    w = {"posts": Appender(out / "posts.csv", POST_FIELDS + ["keyword"]),
+    w = {"posts": Appender(out / "posts.csv", POST_FIELDS + ["permalink", "keyword"]),
          "comments": Appender(out / "comments.csv", COMMENT_FIELDS + ["keyword"])}
     cov = Appender(out / "coverage.csv", COV_HEAD)
     errs = Appender(out / "errors.csv", ERR_HEAD)
@@ -221,7 +225,8 @@ def main():
                             new = [it for it in items if it.get("id") not in seen[kind]]
                             seen[kind].update(it.get("id") for it in new)
                             fields = POST_FIELDS if kind == "posts" else COMMENT_FIELDS
-                            w[kind].rows([[it.get(f, "") for f in fields] + [kw] for it in new])
+                            extra = (lambda it: [permalink(it), kw]) if kind == "posts" else (lambda it: [kw])
+                            w[kind].rows([[it.get(f, "") for f in fields] + extra(it) for it in new])
                             cov.rows([[sub, month, si, kind, kw, s0, s1, len(items), int(len(items) >= cap[kind])]])
             print(f"{sub}: done ({len(seen['posts'])} posts, {len(seen['comments'])} comments so far, "
                   f"{calls} searches, {(time.time() - t_start) / 60:.0f} min)", flush=True)
@@ -238,7 +243,7 @@ def main():
     have = {r["id"] for r in read_csv(out / "parent_posts.csv")} | seen["posts"]
     need = sorted({(r["link_id"] or "").removeprefix("t3_") for r in read_csv(out / "comments.csv")} - have - {""})
     print(f"looking up {len(need)} parent posts")
-    pp = Appender(out / "parent_posts.csv", PARENT_FIELDS)
+    pp = Appender(out / "parent_posts.csv", PARENT_FIELDS + ["permalink"])
     perr = Appender(out / "errors.csv", ERR_HEAD)
     for i in range(0, len(need), 500):
         chunk = need[i:i + 500]
@@ -246,7 +251,7 @@ def main():
         if err:
             perr.rows([["", "", "", "parent_posts", f"ids {chunk[0]}..{chunk[-1]}", err]])
             continue
-        pp.rows([[d.get(f, "") for f in PARENT_FIELDS] for d in data.get("data") or []])
+        pp.rows([[d.get(f, "") for f in PARENT_FIELDS] + [permalink(d)] for d in data.get("data") or []])
     pp.close(); perr.close()
     print("done")
     return 0
