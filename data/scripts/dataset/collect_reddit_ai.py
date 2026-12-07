@@ -194,14 +194,20 @@ def _search_once(kind, sub, kw, after, before, limit, pause):
     return items[:limit], None
 
 
-def search(kind, sub, kw, after, before, limit, pause, min_window=6 * 3600):
-    """Like _search_once, but when the server times out (HTTP 422, common for keyword
-    search in very busy subreddits) the window is narrowed to its first quarter and
-    tried again, down to `min_window` seconds. Returns (items, error, window_end_used)."""
+def search(kind, sub, kw, after, before, limit, pause, min_window=3600):
+    """Like _search_once, but robust to server timeouts (HTTP 422, common for keyword
+    search in very busy subreddits): if some pages came back before the timeout they are
+    kept and the window is recorded as ending at the last item; if nothing came back the
+    window is narrowed to its first quarter and tried again, down to `min_window`
+    seconds. Returns (items, error, window_end_used)."""
     end = before
     while True:
         items, err = _search_once(kind, sub, kw, after, end, limit, pause)
-        if not err or "HTTP 422" not in err or items or end - after <= min_window:
+        if not err or "HTTP 422" not in err:
+            return items, err, end
+        if items:  # partial result: keep it as a sample up to the last item returned
+            return items, None, int(items[-1].get("created_utc") or after) + 1
+        if end - after <= min_window:
             return items, err, end
         end = after + max(min_window, (end - after) // 4)
 
