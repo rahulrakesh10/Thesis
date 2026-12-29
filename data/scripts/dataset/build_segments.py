@@ -232,13 +232,13 @@ def device():
 
 def run_model(name, seg, cache_dir, batch, chunk, max_length=128):
     """Run a text-classification model on seg (segment_id, text); cached in chunks. Returns a wide frame."""
-    from transformers import pipeline
     cache_dir.mkdir(parents=True, exist_ok=True)
     done = pd.concat([pd.read_parquet(f) for f in sorted(cache_dir.glob("part_*.parquet"))], ignore_index=True) \
         if any(cache_dir.glob("part_*.parquet")) else pd.DataFrame(columns=["segment_id"])
     todo = seg[~seg["segment_id"].isin(set(done["segment_id"]))]
     print(f"  {name}: {len(done)} cached, {len(todo)} to score", flush=True)
     if len(todo):
+        from transformers import pipeline
         clf = pipeline("text-classification", model=name, top_k=None, truncation=True,
                        max_length=max_length, device=device())
         n0 = len(list(cache_dir.glob("part_*.parquet")))
@@ -399,8 +399,11 @@ def main():
             "n_words", "reddit_score", "author_hash", "relevance", "ai_terms", "keyword"]
     extra = [c for c in ["p_negative", "p_neutral", "p_positive"] if c in kept.columns]
     kept = kept[cols + extra]
-    kept.to_parquet(out / "dataset.parquet", index=False)
-    kept.to_csv(out / "dataset.csv", index=False)
+    # write to a temp name, then rename, so a crash never leaves a half-written file
+    kept.to_parquet(out / "dataset.parquet.tmp", index=False)
+    (out / "dataset.parquet.tmp").replace(out / "dataset.parquet")
+    kept.to_csv(out / "dataset.csv.tmp", index=False)
+    (out / "dataset.csv.tmp").replace(out / "dataset.csv")
     pt = posts.rename(columns={"id": "post_id"}).copy()
     pt["date"] = pd.to_datetime(pd.to_numeric(pt["created_utc"], errors="coerce"), unit="s").dt.strftime("%Y-%m-%d")
     pt[pt["post_id"].isin(set(kept["post_id"]))].to_csv(out / "posts.csv", index=False)
