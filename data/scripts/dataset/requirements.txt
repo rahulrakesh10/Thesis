@@ -1,0 +1,10 @@
+# build_segments.py
+pandas>=2.0
+pyarrow
+textblob
+vaderSentiment
+transformers>=4.40
+torch            # Apple Silicon: uses the GPU (mps) automatically
+# forecast_sentiment.py
+statsmodels
+matplotlib
